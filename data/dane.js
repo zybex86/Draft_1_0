@@ -2577,7 +2577,7 @@ window.APP_DATA = {
     "rarity": "Rare",
     "tier": "F",
     "goldCost": 5,
-    "goldProd": 2,
+    "goldProd": 3,
     "attack": 3,
     "health": 3,
     "image": "",
