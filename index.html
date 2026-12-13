@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Might & Magic TCG — Draft Simulator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Cinzel', 'serif'] },
+          colors: { obsidian: '#0b0e17', slateCard: '#141927', slateElevated: '#1c2336', arcaneGold: '#d4af37' }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="antialiased selection:bg-amber-400/30 selection:text-amber-200">
+  <div class="arcane-orb w-80 h-80 sm:w-96 sm:h-96 bg-sky-600 -top-20 -left-20"></div>
+  <div class="arcane-orb w-80 h-80 sm:w-[30rem] sm:h-[30rem] bg-indigo-700 bottom-0 right-0"></div>
+  <div class="arcane-orb w-72 h-72 sm:w-80 sm:h-80 bg-amber-500/40 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
+
+  <div id="toast-container" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 pointer-events-none w-[calc(100%-2rem)] max-w-md"></div>
+  <div id="app" class="relative z-10 min-h-screen flex flex-col w-full"></div>
+  <div id="modal-root" class="relative z-40"></div>
+
+  <!-- 1. Konfiguracja, style i tłumaczenia PL/EN -->
+  <script src="./data/config.js"></script>
+  <!-- Dane startowe kart w folderze -->
+  <script src="./data/dane.js"></script>
+  <!-- 2. Stan aplikacji, localStorage, obrazki z folderu ./images/ i pomocnicze -->
+  <script src="./data/state.js"></script>
+  <!-- 3. Silnik Draftu (pule, okna tierów ±1/±2, ochrona przed samymi F, Refresh/Upgrade) -->
+  <script src="./data/draft.js"></script>
+  <!-- 4. Baza kart, zaawansowane filtrowanie/sortowanie, eksport/import z podglądem -->
+  <script src="./data/db.js"></script>
+  <!-- 5. Renderowanie komponentów kart, widoków i inicjalizacja -->
+  <script src="./data/ui.js"></script>
+  <!-- Narzędzia testowe dostępne w konsoli deweloperskiej -->
+  <script src="./data/test-tools.js"></script>
+</body>
+</html>
