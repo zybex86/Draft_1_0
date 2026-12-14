@@ -6,7 +6,8 @@ let searchDebounceTimer = null;
 let exportSelectedIds = new Set();
 let pendingMergeDiffItems = [];
 let importModalInitialCardNumber = null;
-let pendingCardUpdatePlan = null;
+let isCardDataUpdateMode = false;
+let pendingCardDataUpdateRevision = '';
 
 function getFactionSortRank(faction) {
   const idx = DEFAULT_FACTIONS.indexOf(faction || 'Neutral');
@@ -465,6 +466,8 @@ function handleJsonFileUpload(e) {
   const reader = new FileReader();
   reader.onload = (ev) => {
     try {
+      isCardDataUpdateMode = false;
+      pendingCardDataUpdateRevision = '';
       prepareMergePreviewFromJson(JSON.parse(ev.target.result));
     } catch (err) {
       showToast(currentLang === 'pl' ? 'Błąd składni pliku JSON!' : 'Invalid JSON file!', 'error');
@@ -478,6 +481,8 @@ function applyPastedJson() {
   const raw = document.getElementById('json-paste-area')?.value;
   if (!raw || !raw.trim()) return;
   try {
+    isCardDataUpdateMode = false;
+    pendingCardDataUpdateRevision = '';
     prepareMergePreviewFromJson(JSON.parse(raw));
   } catch (err) {
     showToast((currentLang === 'pl' ? 'Błąd JSON: ' : 'JSON Error: ') + err.message, 'error');
@@ -906,11 +911,12 @@ function prepareMergePreviewFromJson(parsed) {
     const isZeroAutoRequest = isZeroPlaceholderCardNumber(rawIncomingNum);
     const effectiveMatchNum = isZeroAutoRequest ? '' : rawIncomingNum;
 
-    const existingIdx = db.findIndex(c =>
-      (item.id && c.id === item.id) ||
-      (effectiveMatchNum && c.cardNumber && c.cardNumber === effectiveMatchNum) ||
-      (incoming.name && c.name.toLowerCase() === incoming.name.toLowerCase()) ||
-      (incoming.namePl && c.namePl && c.namePl.toLowerCase() === incoming.namePl.toLowerCase())
+    const existingIdx = db.findIndex(c => isCardDataUpdateMode
+      ? effectiveMatchNum && normalizeCardNumber(c.cardNumber) === effectiveMatchNum
+      : (item.id && c.id === item.id) ||
+        (effectiveMatchNum && c.cardNumber && c.cardNumber === effectiveMatchNum) ||
+        (incoming.name && c.name.toLowerCase() === incoming.name.toLowerCase()) ||
+        (incoming.namePl && c.namePl && c.namePl.toLowerCase() === incoming.namePl.toLowerCase())
     );
 
     let mergedCard;
@@ -923,15 +929,26 @@ function prepareMergePreviewFromJson(parsed) {
       isUpdate = true;
       const prev = db[existingIdx];
       existingSnapshot = normalizeCardRecord({ ...prev }, existingIdx);
-      const mergedImg = incoming.image || prev.image || '';
+      const mergedImg = isCardDataUpdateMode ? incoming.image : (incoming.image || prev.image || '');
       const mergedType = item.type && CARD_TYPES.includes(item.type) ? item.type : prev.type;
-      const mergedTier = item.tier ? normalizeTier(item.tier) : normalizeTier(prev.tier);
+      const mergedTier = isCardDataUpdateMode
+        ? normalizeTier(prev.tier)
+        : (item.tier ? normalizeTier(item.tier) : normalizeTier(prev.tier));
       const mergedNumber = isZeroAutoRequest
         ? allocateUniqueNumber()
         : (effectiveMatchNum || prev.cardNumber || allocateUniqueNumber());
       if (mergedNumber) reservedNumbers.add(mergedNumber);
 
-      mergedCard = applyCardRulesAndBalance({
+      mergedCard = applyCardRulesAndBalance(isCardDataUpdateMode ? {
+        ...incoming,
+        id: prev.id,
+        cardNumber: mergedNumber,
+        tier: mergedTier,
+        hidden: Boolean(prev.hidden),
+        sourceKey: mergedNumber,
+        sourceRevision: pendingCardDataUpdateRevision,
+        origin: 'source'
+      } : {
         ...prev,
         cardNumber: mergedNumber,
         name: (item.name && String(item.name).trim()) ? incoming.name : prev.name,
@@ -973,18 +990,19 @@ function prepareMergePreviewFromJson(parsed) {
       }
       mergedCard = applyCardRulesAndBalance({
         ...incoming,
-        origin: 'import',
-        sourceKey: '',
-        sourceRevision: '',
+        hidden: isCardDataUpdateMode ? false : Boolean(incoming.hidden),
+        origin: isCardDataUpdateMode ? 'source' : 'import',
+        sourceKey: isCardDataUpdateMode ? normalizeCardNumber(incoming.cardNumber) : '',
+        sourceRevision: isCardDataUpdateMode ? pendingCardDataUpdateRevision : '',
         sourceBaseline: null
       });
     }
 
-    pendingMergeDiffItems.push({
+    const itemRecord = {
       uid: 'diff_' + index + '_' + Math.random().toString(36).slice(2, 7),
       sourceIndex: index,
       rawIncomingId: item.id ? String(item.id) : '',
-      selected: true,
+      selected: isCardDataUpdateMode && isUpdate ? !Boolean(existingSnapshot.hidden) : true,
       isUpdate,
       existingIdx,
       existingCard: existingSnapshot,
@@ -992,7 +1010,36 @@ function prepareMergePreviewFromJson(parsed) {
       fieldDiffs,
       changedFields,
       warnings: validateCardWarnings(mergedCard)
-    });
+    };
+
+    if (isCardDataUpdateMode) {
+      const key = normalizeCardNumber(incoming.cardNumber);
+      const sourceIncoming = normalizeCardRecord({
+        ...item,
+        sourceKey: key,
+        sourceRevision: pendingCardDataUpdateRevision,
+        origin: 'source',
+        hidden: false
+      }, index);
+      itemRecord.sourceIncoming = sourceIncoming;
+      itemRecord.sourceConflict = false;
+      itemRecord.updateResolution = 'apply';
+      if (isUpdate) {
+        const baseline = existingSnapshot.sourceBaseline
+          ? normalizeCardRecord(existingSnapshot.sourceBaseline, index)
+          : existingSnapshot;
+        const baselineHash = stableCardSourceHash(baseline);
+        const sourceChanged = stableCardSourceHash(sourceIncoming) !== baselineHash;
+        const localChanged = stableCardSourceHash(existingSnapshot) !== baselineHash;
+        itemRecord.sourceConflict = Boolean(existingSnapshot.sourceBaseline && sourceChanged && localChanged);
+        if (itemRecord.sourceConflict) itemRecord.updateResolution = null;
+        itemRecord.fieldDiffs = itemRecord.fieldDiffs.filter(diff => diff.key !== 'tier');
+        itemRecord.changedFields = itemRecord.fieldDiffs.filter(diff => diff.isChanged).map(diff => diff.key);
+        if (!sourceChanged && !itemRecord.sourceConflict) return;
+      }
+    }
+
+    pendingMergeDiffItems.push(itemRecord);
   });
 
   syncJsonPasteAreaFromPending();
@@ -1041,6 +1088,9 @@ function openDiffCompareModal(uid) {
   }
 
   item.fieldDiffs = computeCardFieldDiffs(oldCard, newCard);
+  if (isCardDataUpdateMode) {
+    item.fieldDiffs = item.fieldDiffs.filter(diff => diff.key !== 'tier');
+  }
   item.changedFields = item.fieldDiffs.filter(d => d.isChanged).map(d => d.key);
 
   const visibleDiffs = diffCompareShowAllFields
@@ -1203,7 +1253,9 @@ function renderMergeDiffModal() {
 
   const updatesCount = pendingMergeDiffItems.filter(x => x.isUpdate).length;
   const newCount = pendingMergeDiffItems.filter(x => !x.isUpdate).length;
-  const warnCount = pendingMergeDiffItems.filter(x => x.warnings.length > 0 || isDuplicateNumberForPendingItem(x)).length;
+  const warnCount = isCardDataUpdateMode
+    ? pendingMergeDiffItems.filter(x => x.sourceConflict).length
+    : pendingMergeDiffItems.filter(x => x.warnings.length > 0 || isDuplicateNumberForPendingItem(x)).length;
   const selectedCount = pendingMergeDiffItems.filter(x => x.selected).length;
 
   modalRoot.innerHTML = `
@@ -1211,8 +1263,9 @@ function renderMergeDiffModal() {
       <div class="w-full max-w-4xl max-h-[90vh] glass-panel rounded-[24px] p-6 border border-emerald-400/50 flex flex-col">
         <div class="flex items-center justify-between pb-3 border-b border-slate-800 shrink-0">
           <div>
-            <h3 class="font-display text-xl font-bold text-emerald-300">${t('diffModalTitle')}</h3>
-            <p class="text-xs text-slate-400 mt-0.5">${t('diffClickHint')}</p>
+            <h3 class="font-display text-xl font-bold text-emerald-300">${t(isCardDataUpdateMode ? 'cardUpdatePreviewTitle' : 'diffModalTitle')}</h3>
+            <p class="text-xs text-slate-400 mt-0.5">${t(isCardDataUpdateMode ? 'cardUpdateImportHint' : 'diffClickHint')}</p>
+            ${isCardDataUpdateMode ? `<p class="text-[11px] text-slate-500 mt-1">${t('cardUpdateRevision')}: ${escapeHtml(loadFromStorage(STORAGE_KEYS.cardDataRevision, null, '') || (currentLang === 'pl' ? 'nieznana' : 'unknown'))} → ${escapeHtml(pendingCardDataUpdateRevision)}</p>` : ''}
           </div>
           <button onclick="closeModal()" class="p-2 rounded-xl bg-slate-800 text-slate-300">✕</button>
         </div>
@@ -1228,16 +1281,16 @@ function renderMergeDiffModal() {
           </div>
           <div class="p-3 rounded-2xl bg-amber-950/60 border border-amber-500/40 text-center">
             <div class="text-xl font-extrabold text-amber-300">${warnCount}</div>
-            <div class="text-xs text-slate-300">${t('diffWarnCount')}</div>
+            <div class="text-xs text-slate-300">${t(isCardDataUpdateMode ? 'cardUpdateConflictCount' : 'diffWarnCount')}</div>
           </div>
         </div>
 
         <div class="flex items-center justify-between gap-2 pb-2 border-b border-slate-800 shrink-0 text-xs">
           <div class="flex gap-2">
-            <button onclick="setAllDiffItemsSelection(true)" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold">${t('diffSelectAllBtn')}</button>
-            <button onclick="setAllDiffItemsSelection(false)" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold">${t('diffDeselectAllBtn')}</button>
+            <button onclick="setAllDiffItemsSelection(true)" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold">${t(isCardDataUpdateMode ? 'cardUpdateSelectAllVisible' : 'diffSelectAllBtn')}</button>
+            <button onclick="setAllDiffItemsSelection(false)" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold">${t(isCardDataUpdateMode ? 'cardUpdateHideAllFromDraft' : 'diffDeselectAllBtn')}</button>
           </div>
-          <span class="text-slate-400">${t('exportSelectedCount')}: <strong class="text-white">${selectedCount}</strong> / ${pendingMergeDiffItems.length}</span>
+          <span class="text-slate-400">${t(isCardDataUpdateMode ? 'cardUpdateVisibleCount' : 'exportSelectedCount')}: <strong class="text-white">${selectedCount}</strong> / ${pendingMergeDiffItems.length}</span>
         </div>
 
         <div id="diff-list-scroll" class="flex-1 overflow-y-auto py-3 space-y-2 pr-1">
@@ -1266,20 +1319,21 @@ function renderMergeDiffModal() {
                         </button>
                       ` : ''}
                       <span class="font-display text-sm font-bold text-white group-hover:text-amber-300 transition">${escapeHtml(getCardDisplayName(c))}</span>
-                      <span class="text-[11px] px-2 py-0.5 rounded-full border ${item.isUpdate ? 'bg-sky-500/20 border-sky-400/50 text-sky-200' : 'bg-emerald-500/20 border-emerald-400/50 text-emerald-200'}">
-                        ${item.isUpdate ? t('diffStatusUpdate') : t('diffStatusNew')}
+                      <span class="text-[11px] px-2 py-0.5 rounded-full border ${item.sourceConflict ? 'bg-amber-500/20 border-amber-400/50 text-amber-200' : (item.isUpdate ? 'bg-sky-500/20 border-sky-400/50 text-sky-200' : 'bg-emerald-500/20 border-emerald-400/50 text-emerald-200')}">
+                        ${item.sourceConflict ? t('cardUpdateConflictBadge') : (item.isUpdate ? t('diffStatusUpdate') : t('diffStatusNew'))}
                       </span>
                       <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">${tFaction(c.faction)} • ${tType(c.type)} • Tier ${normalizeTier(c.tier)}</span>
                     </div>
                     ${changedLabels.length > 0 ? `
                       <div class="text-[11px] text-sky-300/90 mt-1">${currentLang === 'pl' ? 'Zmienione pola' : 'Changed fields'} (${changedLabels.length}): ${escapeHtml(changedLabels.join(', '))}</div>
                     ` : ''}
+                    ${isCardDataUpdateMode && item.sourceConflict ? `<div class="text-[11px] text-amber-300 mt-1">${t('cardUpdateConflictHint')}</div>` : ''}
                     ${item.warnings.length > 0 ? `
                       <div class="text-[11px] text-amber-300 mt-1">⚠️ ${escapeHtml(item.warnings.join(' • '))}</div>
                     ` : ''}
                   </div>
                 </div>
-                <div class="flex items-center gap-1.5 shrink-0">
+                <div class="flex flex-wrap items-center justify-end gap-1.5 shrink-0">
                   ${item.isUpdate ? `
                     <button type="button" onclick="event.stopPropagation(); openDiffCompareModal('${item.uid}')" class="px-2.5 py-1.5 rounded-xl bg-sky-600/85 hover:bg-sky-500 text-white text-xs font-bold transition">
                       ${t('diffCompareBtn')}
@@ -1288,6 +1342,10 @@ function renderMergeDiffModal() {
                   <button type="button" onclick="event.stopPropagation(); openCardFormModal(null, { importUid: '${item.uid}', returnToCompare: false })" class="px-2.5 py-1.5 rounded-xl bg-slate-800 hover:bg-amber-400 text-slate-200 hover:text-slate-950 border border-slate-600/80 text-xs font-bold transition">
                     ${t('diffEditBtn')}
                   </button>
+                  ${isCardDataUpdateMode && item.sourceConflict ? `
+                    <button type="button" onclick="event.stopPropagation(); setCardDataConflictResolution('${item.uid}', 'keep')" class="px-2.5 py-1.5 rounded-xl ${item.updateResolution === 'keep' ? 'bg-slate-500 text-white' : 'bg-slate-800 text-slate-300'} text-xs font-bold">${t('cardUpdateKeepLocal')}</button>
+                    <button type="button" onclick="event.stopPropagation(); setCardDataConflictResolution('${item.uid}', 'apply')" class="px-2.5 py-1.5 rounded-xl ${item.updateResolution === 'apply' ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-amber-300'} text-xs font-bold">${t('cardUpdateApplySource')}</button>
+                  ` : ''}
                 </div>
               </div>
             `;
@@ -1296,7 +1354,7 @@ function renderMergeDiffModal() {
 
         <div class="pt-3 border-t border-slate-800 flex justify-end gap-2.5 shrink-0">
           <button onclick="closeModal()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold">${t('cancelBtn')}</button>
-          <button onclick="commitSelectedMergeDiff()" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-extrabold transition">${t('diffConfirmMergeBtn')} (${selectedCount})</button>
+          <button onclick="commitSelectedMergeDiff()" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-extrabold transition">${t(isCardDataUpdateMode ? 'cardUpdateApplyBtn' : 'diffConfirmMergeBtn')} (${selectedCount})</button>
         </div>
       </div>
     </div>
@@ -1306,7 +1364,19 @@ function renderMergeDiffModal() {
   if (scrollEl) scrollEl.scrollTop = prevScroll;
 }
 
+function setCardDataConflictResolution(uid, resolution) {
+  const item = pendingMergeDiffItems.find(entry => entry.uid === uid);
+  if (!item || !item.sourceConflict) return;
+  item.updateResolution = resolution;
+  renderMergeDiffModal();
+}
+
 function commitSelectedMergeDiff() {
+  if (isCardDataUpdateMode) {
+    commitCardDataUpdateDiff();
+    return;
+  }
+
   const selectedItems = pendingMergeDiffItems.filter(x => x.selected);
   if (selectedItems.length === 0) {
     showToast(t('diffNoChangesSelected'), 'warning');
@@ -1338,6 +1408,94 @@ function commitSelectedMergeDiff() {
   render();
 }
 
+function commitCardDataUpdateDiff() {
+  if (!pendingCardDataUpdateRevision) return;
+  if (pendingMergeDiffItems.some(item => item.sourceConflict && !item.updateResolution)) {
+    showToast(t('cardUpdateResolveConflicts'), 'warning');
+    return;
+  }
+
+  try {
+    createCardDataUpdateBackup();
+  } catch (error) {
+    console.error('Card data update backup failed:', error);
+    showToast(t('cardUpdateBackupFailedToast'), 'error');
+    return;
+  }
+  const nextDb = db.map(card => ({ ...card }));
+
+  pendingMergeDiffItems.forEach(item => {
+    const source = item.sourceIncoming || item.card;
+    const key = normalizeCardNumber(source.cardNumber);
+    const baseline = {
+      ...source,
+      sourceKey: key,
+      sourceRevision: pendingCardDataUpdateRevision,
+      sourceBaseline: null,
+      origin: 'source',
+      hidden: false
+    };
+
+    if (item.isUpdate && item.existingIdx >= 0 && nextDb[item.existingIdx]) {
+      const local = nextDb[item.existingIdx];
+      const useLocal = item.sourceConflict && item.updateResolution === 'keep';
+      nextDb[item.existingIdx] = {
+        ...(useLocal ? local : item.card),
+        id: local.id,
+        cardNumber: local.cardNumber,
+        tier: local.tier,
+        hidden: !item.selected,
+        sourceKey: key,
+        sourceRevision: pendingCardDataUpdateRevision,
+        sourceBaseline: baseline,
+        origin: 'source'
+      };
+    } else if (!item.isUpdate) {
+      nextDb.push({
+        ...item.card,
+        cardNumber: source.cardNumber,
+        hidden: !item.selected,
+        sourceKey: key,
+        sourceRevision: pendingCardDataUpdateRevision,
+        sourceBaseline: baseline,
+        origin: 'source'
+      });
+    }
+  });
+
+  const sourceByNumber = new Map(
+    readCardsFromDaneFile().map((source, index) => {
+      const normalized = normalizeCardRecord(source, index);
+      return [normalizeCardNumber(normalized.cardNumber), normalized];
+    })
+  );
+  nextDb.forEach(card => {
+    const key = normalizeCardNumber(card.sourceKey || card.cardNumber);
+    const source = sourceByNumber.get(key);
+    if (!source || (card.origin !== 'source' && !card.sourceKey)) return;
+    card.sourceKey = key;
+    card.sourceRevision = pendingCardDataUpdateRevision;
+    card.sourceBaseline = {
+      ...source,
+      sourceKey: key,
+      sourceRevision: pendingCardDataUpdateRevision,
+      sourceBaseline: null,
+      origin: 'source',
+      hidden: false
+    };
+    card.origin = 'source';
+  });
+
+  if (!persistCardDataUpdate(nextDb, pendingCardDataUpdateRevision, getSourceCardNumbers())) return;
+  db = nextDb;
+  pendingMergeDiffItems = [];
+  pendingCardDataUpdateRevision = '';
+  isCardDataUpdateMode = false;
+  closeModal();
+  showToast(t('cardUpdateAppliedToast'), 'success');
+  render();
+}
+
 const CARD_UPDATE_SOURCE_FIELDS = [
   'cardNumber', 'name', 'namePl', 'type', 'faction', 'magicSchools', 'tribe',
   'tribePl', 'rarity', 'goldCost', 'goldProd', 'attack', 'health', 'image',
@@ -1364,10 +1522,19 @@ function stableCardSourceHash(card) {
 function getCardDataUpdateStatus() {
   const sourceRevision = getSourceDataRevision();
   const localRevision = String(loadFromStorage(STORAGE_KEYS.cardDataRevision, null, '') || '').trim();
-  if (!sourceRevision) return { state: 'unknown', sourceRevision: '', localRevision };
-  if (!localRevision) return { state: 'old', sourceRevision, localRevision };
-  if (sourceRevision === localRevision) return { state: 'current', sourceRevision, localRevision };
-  return { state: 'old', sourceRevision, localRevision };
+  const sourceNumbers = getSourceCardNumbers();
+  const localNumbers = (loadFromStorage(STORAGE_KEYS.cardDataNumbers, null, []) || [])
+    .map(number => normalizeCardNumber(number))
+    .filter(Boolean);
+  const normalizedSource = [...new Set(sourceNumbers)].sort();
+  const normalizedLocal = [...new Set(localNumbers)].sort();
+  const numbersMatch = normalizedSource.length === normalizedLocal.length
+    && normalizedSource.every((number, index) => number === normalizedLocal[index]);
+
+  if (!sourceRevision) return { state: 'unknown', sourceRevision: '', localRevision, sourceNumbers: normalizedSource, localNumbers: normalizedLocal };
+  if (!localRevision || !normalizedLocal.length) return { state: 'old', sourceRevision, localRevision, sourceNumbers: normalizedSource, localNumbers: normalizedLocal };
+  if (sourceRevision === localRevision && numbersMatch) return { state: 'current', sourceRevision, localRevision, sourceNumbers: normalizedSource, localNumbers: normalizedLocal };
+  return { state: 'old', sourceRevision, localRevision, sourceNumbers: normalizedSource, localNumbers: normalizedLocal };
 }
 
 function prepareCardDataUpdate() {
@@ -1376,110 +1543,15 @@ function prepareCardDataUpdate() {
     showToast(currentLang === 'pl' ? 'Brak rewizji danych źródłowych.' : 'Source data revision is missing.', 'error');
     return;
   }
+  const sourceCards = readCardsFromDaneFile();
+  if (sourceCards.length === 0) {
+    showToast(currentLang === 'pl' ? 'Brak kart w danych źródłowych.' : 'Source data has no cards.', 'error');
+    return;
+  }
 
-  const sourceCards = readCardsFromDaneFile().map((card, index) =>
-    normalizeCardRecord(card, index)
-  );
-  const localByKey = new Map();
-  db.forEach(card => {
-    const key = card.sourceKey
-      ? normalizeCardNumber(card.sourceKey)
-      : (card.origin === 'source' ? normalizeCardNumber(card.cardNumber) : '');
-    if (key) localByKey.set(key, card);
-  });
-
-  const plan = {
-    sourceRevision,
-    items: [],
-    newCount: 0,
-    changedCount: 0,
-    conflictCount: 0,
-    removedCount: 0,
-    manualCount: 0
-  };
-
-  db.forEach(card => {
-    if (!card.sourceKey && card.origin !== 'source') plan.manualCount++;
-  });
-
-  sourceCards.forEach(sourceCard => {
-    const key = normalizeCardNumber(sourceCard.cardNumber);
-    if (!key) return;
-    const incoming = normalizeCardRecord({ ...sourceCard, sourceKey: key, sourceRevision, origin: 'source' });
-    const local = localByKey.get(key);
-
-    if (!local) {
-      plan.items.push({
-        type: 'new',
-        key,
-        local: null,
-        incoming,
-        baseline: null,
-        resolution: 'apply'
-      });
-      plan.newCount++;
-      return;
-    }
-
-    const baseline = local.sourceBaseline
-      ? normalizeCardRecord({ ...local.sourceBaseline, cardNumber: local.sourceKey || key, sourceKey: key, sourceBaseline: null }, 0)
-      : normalizeCardRecord({ ...incoming, tier: local.tier, sourceKey: key, sourceRevision: local.sourceRevision || '', sourceBaseline: null }, 0);
-    const localHash = stableCardSourceHash(local);
-    const baselineHash = stableCardSourceHash(baseline);
-    const incomingHash = stableCardSourceHash(incoming);
-    const locallyChanged = localHash !== baselineHash;
-    const sourceChanged = incomingHash !== baselineHash;
-
-    if (locallyChanged && sourceChanged) {
-      plan.items.push({
-        type: 'conflict',
-        key,
-        local,
-        incoming,
-        baseline,
-        resolution: null
-      });
-      plan.conflictCount++;
-    } else if (sourceChanged) {
-      plan.items.push({
-        type: 'changed',
-        key,
-        local,
-        incoming,
-        baseline,
-        resolution: 'apply'
-      });
-      plan.changedCount++;
-    }
-  });
-
-  db.forEach(card => {
-    const key = card.sourceKey
-      ? normalizeCardNumber(card.sourceKey)
-      : (card.origin === 'source' ? normalizeCardNumber(card.cardNumber) : '');
-    if (key && !sourceCards.some(sourceCard => normalizeCardNumber(sourceCard.cardNumber) === key)) {
-      plan.items.push({
-        type: 'removed',
-        key,
-        local: card,
-        incoming: null,
-        baseline: card.sourceBaseline || null,
-        resolution: 'keep'
-      });
-      plan.removedCount++;
-    }
-  });
-
-  pendingCardUpdatePlan = plan;
-  openCardDataUpdatePreviewModal();
-}
-
-function setCardUpdateResolution(key, resolution) {
-  if (!pendingCardUpdatePlan) return;
-  const item = pendingCardUpdatePlan.items.find(x => x.key === key);
-  if (!item) return;
-  item.resolution = resolution;
-  openCardDataUpdatePreviewModal();
+  isCardDataUpdateMode = true;
+  pendingCardDataUpdateRevision = sourceRevision;
+  prepareMergePreviewFromJson(sourceCards);
 }
 
 function createCardDataUpdateBackup() {
@@ -1490,174 +1562,42 @@ function createCardDataUpdateBackup() {
     revision: String(loadFromStorage(STORAGE_KEYS.cardDataRevision, null, '') || ''),
     cards: db.map(card => ({ ...card }))
   });
-  saveToStorage(STORAGE_KEYS.cardDataBackups, list.slice(0, 5));
-}
-
-function applyCardDataUpdate() {
-  if (!pendingCardUpdatePlan) return;
-  const unresolved = pendingCardUpdatePlan.items.filter(item =>
-    item.type === 'conflict' && !item.resolution
-  );
-  if (unresolved.length > 0) {
-    showToast(
-      currentLang === 'pl'
-        ? 'Rozwiąż wszystkie konflikty przed zastosowaniem aktualizacji.'
-        : 'Resolve every conflict before applying the update.',
-      'warning'
-    );
-    return;
+  const serialized = JSON.stringify(list.slice(0, 5));
+  localStorage.setItem(STORAGE_KEYS.cardDataBackups, serialized);
+  if (localStorage.getItem(STORAGE_KEYS.cardDataBackups) !== serialized) {
+    throw new Error('Card data backup could not be verified after writing.');
   }
-
-  createCardDataUpdateBackup();
-  const nextDb = db.map(card => ({ ...card }));
-
-  pendingCardUpdatePlan.items.forEach(item => {
-    if (item.type === 'new' && item.resolution === 'apply') {
-      nextDb.push({
-        ...item.incoming,
-        sourceKey: item.key,
-        sourceRevision: pendingCardUpdatePlan.sourceRevision,
-        sourceBaseline: { ...item.incoming, tier: undefined, sourceKey: item.key, sourceRevision: pendingCardUpdatePlan.sourceRevision, origin: 'source', sourceBaseline: null },
-        origin: 'source'
-      });
-      return;
-    }
-
-    if (item.type === 'changed' && item.resolution === 'apply') {
-      const index = nextDb.findIndex(card => normalizeCardNumber(card.sourceKey || card.cardNumber) === item.key);
-      if (index >= 0) {
-        const local = nextDb[index];
-        nextDb[index] = applyCardRulesAndBalance({
-          ...local,
-          ...item.incoming,
-          id: local.id,
-          cardNumber: local.cardNumber,
-          tier: local.tier,
-          sourceKey: item.key,
-          sourceRevision: pendingCardUpdatePlan.sourceRevision,
-          sourceBaseline: { ...item.incoming, tier: undefined, sourceKey: item.key, sourceRevision: pendingCardUpdatePlan.sourceRevision, origin: 'source', sourceBaseline: null },
-          origin: 'source'
-        });
-      }
-      return;
-    }
-
-    if (item.type === 'conflict') {
-      const index = nextDb.findIndex(card => normalizeCardNumber(card.sourceKey || card.cardNumber) === item.key);
-      if (index >= 0) {
-        const local = nextDb[index];
-        if (item.resolution === 'apply') {
-          nextDb[index] = applyCardRulesAndBalance({
-            ...local,
-            ...item.incoming,
-            id: local.id,
-            cardNumber: local.cardNumber,
-            tier: local.tier,
-            sourceKey: item.key,
-            sourceRevision: pendingCardUpdatePlan.sourceRevision,
-            sourceBaseline: { ...item.incoming, tier: undefined, sourceKey: item.key, sourceRevision: pendingCardUpdatePlan.sourceRevision, origin: 'source', sourceBaseline: null },
-            origin: 'source'
-          });
-        } else if (item.resolution === 'keep') {
-          nextDb[index] = {
-            ...local,
-            sourceKey: item.key,
-            sourceRevision: pendingCardUpdatePlan.sourceRevision,
-            sourceBaseline: { ...item.incoming, tier: undefined, sourceKey: item.key, sourceRevision: pendingCardUpdatePlan.sourceRevision, origin: 'source', sourceBaseline: null },
-            origin: 'source'
-          };
-        }
-      }
-    }
-  });
-
-  const removedKeysToDelete = pendingCardUpdatePlan.items
-    .filter(item => item.type === 'removed' && item.resolution === 'remove')
-    .map(item => item.key);
-  const finalDb = nextDb.filter(card => {
-    const key = card.sourceKey ? normalizeCardNumber(card.sourceKey) : '';
-    return !removedKeysToDelete.includes(key);
-  });
-
-  db = finalDb;
-  saveToStorage(STORAGE_KEYS.cards, db);
-  saveToStorage(STORAGE_KEYS.cardDataRevision, pendingCardUpdatePlan.sourceRevision);
-  pendingCardUpdatePlan = null;
-  closeModal();
-  showToast(
-    currentLang === 'pl'
-      ? 'Baza kart została zaktualizowana. Utworzono kopię zapasową.'
-      : 'Card database updated. A backup was created.',
-    'success'
-  );
-  render();
 }
 
-function openCardDataUpdatePreviewModal() {
-  if (!pendingCardUpdatePlan) return;
-  const plan = pendingCardUpdatePlan;
-  const status = getCardDataUpdateStatus();
-  const backupText = currentLang === 'pl'
-    ? 'Przed zastosowaniem zostanie utworzona kopia zapasowa bieżącej bazy.'
-    : 'A backup of the current database will be created before changes are applied.';
+function persistCardDataUpdate(cards, revision, cardNumbers) {
+  const writes = [
+    [STORAGE_KEYS.cards, JSON.stringify(cards)],
+    [STORAGE_KEYS.cardDataRevision, JSON.stringify(revision)],
+    [STORAGE_KEYS.cardDataNumbers, JSON.stringify(cardNumbers)]
+  ];
+  const previous = writes.map(([key]) => [key, localStorage.getItem(key)]);
 
-  document.getElementById('modal-root').innerHTML = `
-    <div class="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 z-50">
-      <div class="w-full max-w-4xl max-h-[90vh] glass-panel rounded-[24px] p-6 border border-sky-400/50 flex flex-col">
-        <div class="flex items-center justify-between pb-3 border-b border-slate-800 shrink-0">
-          <div>
-            <h3 class="font-display text-xl font-bold text-sky-300">${t('cardUpdatePreviewTitle')}</h3>
-            <p class="text-xs text-slate-400 mt-1">${t('cardUpdateRevision')}: ${escapeHtml(status.localRevision || (currentLang === 'pl' ? 'nieznana' : 'unknown'))} → ${escapeHtml(status.sourceRevision)}</p>
-          </div>
-          <button onclick="closeModal()" class="p-2 rounded-xl bg-slate-800 text-slate-300">✕</button>
-        </div>
-        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 my-4 shrink-0">
-          ${[
-            [plan.newCount, 'cardUpdateNewCount', 'text-emerald-300'],
-            [plan.changedCount, 'cardUpdateChangedCount', 'text-sky-300'],
-            [plan.conflictCount, 'cardUpdateConflictCount', 'text-amber-300'],
-            [plan.removedCount, 'cardUpdateRemovedCount', 'text-rose-300'],
-            [plan.manualCount, 'cardUpdateManualCount', 'text-slate-200']
-          ].map(([count, key, color]) => `
-            <div class="p-3 rounded-2xl bg-slate-950/80 border border-slate-800 text-center">
-              <div class="text-xl font-extrabold ${color}">${count}</div>
-              <div class="text-[11px] text-slate-300">${t(key)}</div>
-            </div>
-          `).join('')}
-        </div>
-        <p class="text-xs text-slate-400 mb-3">${escapeHtml(backupText)}</p>
-        <div class="flex-1 overflow-y-auto space-y-2 pr-1">
-          ${plan.items.map(item => `
-            <div class="p-3 rounded-2xl border ${item.type === 'conflict' ? 'border-amber-400/50 bg-amber-950/20' : 'border-slate-800 bg-slate-950/70'}">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div>
-                  <span class="font-mono text-xs text-amber-300">#${escapeHtml(item.key)}</span>
-                  <span class="ml-2 font-semibold text-sm text-white">${escapeHtml(getCardDisplayName(item.incoming || item.local))}</span>
-                  <span class="ml-2 text-[11px] text-slate-400">${t('cardUpdateType_' + item.type)}</span>
-                </div>
-                ${item.type === 'conflict' ? `
-                  <div class="flex flex-wrap gap-1.5">
-                    <button onclick="setCardUpdateResolution('${item.key}', 'keep')" class="px-2.5 py-1.5 rounded-lg ${item.resolution === 'keep' ? 'bg-slate-600 text-white' : 'bg-slate-800 text-slate-300'} text-xs font-bold">${t('cardUpdateKeepLocal')}</button>
-                    <button onclick="setCardUpdateResolution('${item.key}', 'apply')" class="px-2.5 py-1.5 rounded-lg ${item.resolution === 'apply' ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-amber-300'} text-xs font-bold">${t('cardUpdateApplySource')}</button>
-                  </div>
-                ` : item.type === 'removed' ? `
-                  <div class="flex gap-1.5">
-                    <button onclick="setCardUpdateResolution('${item.key}', 'keep')" class="px-2.5 py-1.5 rounded-lg ${item.resolution === 'keep' ? 'bg-slate-600 text-white' : 'bg-slate-800 text-slate-300'} text-xs font-bold">${t('cardUpdateKeepLocal')}</button>
-                    <button onclick="setCardUpdateResolution('${item.key}', 'remove')" class="px-2.5 py-1.5 rounded-lg ${item.resolution === 'remove' ? 'bg-rose-500 text-white' : 'bg-slate-800 text-rose-300'} text-xs font-bold">${t('cardUpdateRemoveSourceCard')}</button>
-                  </div>
-                ` : ''}
-              </div>
-              ${item.type === 'conflict' ? `<p class="text-xs text-amber-200/80 mt-2">${t('cardUpdateConflictHint')}</p>` : ''}
-            </div>
-          `).join('')}
-        </div>
-        <div class="pt-3 mt-3 border-t border-slate-800 flex justify-end gap-2.5 shrink-0">
-          <button onclick="closeModal()" class="px-4 py-2.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-semibold">${t('cancelBtn')}</button>
-          <button onclick="applyCardDataUpdate()" class="px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-extrabold">${t('cardUpdateApplyBtn')}</button>
-        </div>
-      </div>
-    </div>
-  `;
+  try {
+    writes.forEach(([key, value]) => {
+      localStorage.setItem(key, value);
+      if (localStorage.getItem(key) !== value) {
+        throw new Error(`Card data update write could not be verified: ${key}`);
+      }
+    });
+  } catch (error) {
+    previous.forEach(([key, value]) => {
+      try {
+        if (value === null) localStorage.removeItem(key);
+        else localStorage.setItem(key, value);
+      } catch (restoreError) {
+        console.error(`Card data update rollback failed for ${key}:`, restoreError);
+      }
+    });
+    console.error('Card data update persistence failed:', error);
+    showToast(t('cardUpdateSaveFailedToast'), 'error');
+    return false;
+  }
+  return true;
 }
 
 // --- CONFIRM CLEAR DATABASE MODAL ---

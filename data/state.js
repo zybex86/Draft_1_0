@@ -181,15 +181,30 @@ function normalizeCardRecord(raw, idx = 0) {
     sourceBaseline: raw.sourceBaseline && typeof raw.sourceBaseline === 'object'
       ? raw.sourceBaseline
       : null,
-    origin: raw.origin === 'manual' || raw.origin === 'import' ? raw.origin : (raw.origin === 'source' ? 'source' : '')
+    origin: raw.origin === 'manual' || raw.origin === 'import' ? raw.origin : (raw.origin === 'source' ? 'source' : ''),
+    hidden: Boolean(raw.hidden)
   });
   return normalized;
 }
 
 function getSourceDataRevision() {
+  if (window.CARD_DATA_MANIFEST) {
+    return String(window.CARD_DATA_MANIFEST.revision || window.CARD_DATA_MANIFEST.dataRevision || '').trim();
+  }
   const source = window.APP_DATA || window.CARDS_DATA || null;
   if (!source) return '';
   return String(source.dataRevision || source.revision || source.updatedAt || '').trim();
+}
+
+function getSourceCardNumbers() {
+  if (window.CARD_DATA_MANIFEST && Array.isArray(window.CARD_DATA_MANIFEST.cardNumbers)) {
+    return window.CARD_DATA_MANIFEST.cardNumbers
+      .map(number => normalizeCardNumber(number))
+      .filter(Boolean);
+  }
+  return readCardsFromDaneFile()
+    .map((card, index) => normalizeCardNumber(card.cardNumber ?? card.number ?? card.code ?? card.num ?? '', index))
+    .filter(Boolean);
 }
 
 function readCardsFromDaneFile() {
@@ -255,6 +270,7 @@ function initAppState() {
       saveToStorage(STORAGE_KEYS.cardDataRevision, '');
     } else if (daneCards.length > 0) {
       saveToStorage(STORAGE_KEYS.cardDataRevision, sourceRevision);
+      saveToStorage(STORAGE_KEYS.cardDataNumbers, getSourceCardNumbers());
     }
   }
   saveToStorage(STORAGE_KEYS.cards, db);
@@ -262,6 +278,7 @@ function initAppState() {
   activeDraft = loadFromStorage(STORAGE_KEYS.activeDraft, LEGACY_KEYS.activeDraft, null);
   if (activeDraft) {
     if (!Array.isArray(activeDraft.bannedCardIds)) activeDraft.bannedCardIds = [];
+    if (typeof activeDraft.skullUsed !== 'boolean') activeDraft.skullUsed = activeDraft.bannedCardIds.length > 0;
     if (typeof activeDraft.refreshUsed !== 'boolean') activeDraft.refreshUsed = false;
     if (typeof activeDraft.upgradeUsed !== 'boolean') activeDraft.upgradeUsed = false;
     if (typeof activeDraft.currentOfferCount !== 'number') {
