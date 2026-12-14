@@ -1553,6 +1553,18 @@ function renderDatabaseView() {
 
 function renderJsonImportExportPanel() {
   const { sideBackButtonHtml, mobileBackRowHtml } = renderBackToCollectionNav("uiState.dbTab='browse'; render();");
+  const updateStatus = getCardDataUpdateStatus();
+  const updateStatusText = updateStatus.state === 'current'
+    ? t('cardUpdateStatusCurrent')
+    : updateStatus.state === 'old'
+      ? t('cardUpdateStatusOld')
+      : t('cardUpdateStatusUnknown');
+  const updateStatusClass = updateStatus.state === 'current'
+    ? 'border-emerald-500/40 bg-emerald-950/30 text-emerald-200'
+    : 'border-amber-500/40 bg-amber-950/30 text-amber-200';
+  const updateButtonText = updateStatus.state === 'current'
+    ? t('cardUpdateCheckBtn')
+    : t('cardUpdateBtn');
   return `
     ${sideBackButtonHtml}
     <div class="max-w-3xl mx-auto glass-panel rounded-[24px] p-4 sm:p-7 border border-amber-400/30 space-y-5">
@@ -1560,6 +1572,16 @@ function renderJsonImportExportPanel() {
       <div>
         <h2 class="font-display text-xl sm:text-2xl font-bold text-white">${t('jsonPanelTitle')}</h2>
         <p class="text-xs sm:text-sm text-slate-400 mt-1">${t('jsonPanelDesc')}</p>
+      </div>
+      <div class="rounded-2xl border ${updateStatusClass} p-4 space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <div class="text-sm font-bold">${escapeHtml(updateStatusText)}</div>
+            <p class="text-xs opacity-80 mt-1">${t('cardUpdateExplanation')}</p>
+            <p class="text-[11px] opacity-70 mt-1">${t('cardUpdateRevision')}: ${escapeHtml(updateStatus.localRevision || (currentLang === 'pl' ? 'nieznana' : 'unknown'))} → ${escapeHtml(updateStatus.sourceRevision || '—')}</p>
+          </div>
+          <button onclick="prepareCardDataUpdate()" class="shrink-0 px-4 py-2.5 rounded-xl ${updateStatus.state === 'current' ? 'bg-slate-700 hover:bg-slate-600 text-white' : 'bg-amber-400 hover:bg-amber-300 text-slate-950'} text-xs font-extrabold">${updateButtonText}</button>
+        </div>
       </div>
       <div class="flex flex-col sm:flex-row flex-wrap gap-2.5 sm:gap-3">
         <button onclick="openExportWizardModal()" class="px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold transition">${t('exportJsonBtn')}</button>

@@ -156,7 +156,7 @@ function normalizeCardRecord(raw, idx = 0) {
   const tribePl = String(raw.tribePl || '').trim() || (TRIBE_PL_MAP[tribeEn] || '');
   const rawNum = raw.cardNumber ?? raw.number ?? raw.code ?? raw.num ?? '';
 
-  return applyCardRulesAndBalance({
+  const normalized = applyCardRulesAndBalance({
     id: raw.id || ('card_' + Date.now() + '_' + idx),
     cardNumber: normalizeCardNumber(rawNum, idx),
     name: String(raw.name || raw.namePl || 'Unnamed Card').trim(),
@@ -175,8 +175,21 @@ function normalizeCardRecord(raw, idx = 0) {
     image: imgVal,
     imageUrl: imgVal,
     effect: String(raw.effect || '').trim(),
-    effectPl: String(raw.effectPl || '').trim()
+    effectPl: String(raw.effectPl || '').trim(),
+    sourceKey: String(raw.sourceKey || '').trim(),
+    sourceRevision: String(raw.sourceRevision || '').trim(),
+    sourceBaseline: raw.sourceBaseline && typeof raw.sourceBaseline === 'object'
+      ? raw.sourceBaseline
+      : null,
+    origin: raw.origin === 'manual' || raw.origin === 'import' ? raw.origin : (raw.origin === 'source' ? 'source' : '')
   });
+  return normalized;
+}
+
+function getSourceDataRevision() {
+  const source = window.APP_DATA || window.CARDS_DATA || null;
+  if (!source) return '';
+  return String(source.dataRevision || source.revision || source.updatedAt || '').trim();
 }
 
 function readCardsFromDaneFile() {
@@ -191,6 +204,7 @@ function readCardsFromDaneFile() {
 function initAppState() {
   const loadedCards = loadFromStorage(STORAGE_KEYS.cards, LEGACY_KEYS.cards, null);
   const daneCards = readCardsFromDaneFile();
+  const sourceRevision = getSourceDataRevision();
 
   if (Array.isArray(loadedCards) && loadedCards.length > 0) {
     db = loadedCards.map((c, i) => normalizeCardRecord(c, i));
@@ -200,6 +214,50 @@ function initAppState() {
   } else {
     db = [];
   }
+
+  const sourceByNumber = new Map(
+    daneCards
+      .map((card, index) => [normalizeCardNumber(card.cardNumber ?? card.number ?? card.code ?? card.num ?? '', index), normalizeCardRecord(card, index)])
+      .filter(([number]) => number)
+  );
+
+  db = db.map(card => {
+    if (card.sourceKey && card.origin) return card;
+    const key = normalizeCardNumber(card.cardNumber);
+    const sourceCard = sourceByNumber.get(key);
+    if (sourceCard) {
+      return {
+        ...card,
+        sourceKey: key,
+        sourceRevision: '',
+        sourceBaseline: {
+          ...sourceCard,
+          tier: undefined,
+          sourceKey: key,
+          sourceRevision: sourceRevision,
+          sourceBaseline: null,
+          origin: 'source'
+        },
+        origin: 'source'
+      };
+    }
+    return {
+      ...card,
+      sourceKey: '',
+      sourceRevision: '',
+      sourceBaseline: null,
+      origin: card.origin || 'manual'
+    };
+  });
+
+  if (!loadFromStorage(STORAGE_KEYS.cardDataRevision, null, null)) {
+    if (Array.isArray(loadedCards) && loadedCards.length > 0) {
+      saveToStorage(STORAGE_KEYS.cardDataRevision, '');
+    } else if (daneCards.length > 0) {
+      saveToStorage(STORAGE_KEYS.cardDataRevision, sourceRevision);
+    }
+  }
+  saveToStorage(STORAGE_KEYS.cards, db);
 
   activeDraft = loadFromStorage(STORAGE_KEYS.activeDraft, LEGACY_KEYS.activeDraft, null);
   if (activeDraft) {

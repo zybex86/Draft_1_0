@@ -1,5 +1,6 @@
 // Plik z danymi kart – zaczytywany przy starcie aplikacji
 window.APP_DATA = {
+  dataRevision: "2026-12-14",
   updatedAt: "2026-12-10",
   cards: [
   {
