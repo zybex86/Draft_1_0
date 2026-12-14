@@ -1,6 +1,6 @@
 // Plik z danymi kart – zaczytywany przy starcie aplikacji
 window.APP_DATA = {
-  dataRevision: "2026-12-14",
+  dataRevision: "2026-12-14-3-new-cards",
   updatedAt: "2026-12-10",
   cards: [
   {
@@ -9786,6 +9786,71 @@ window.APP_DATA = {
     "imageUrl": "",
     "effect": "Ranged\nDeploy: Deal 2 damage to target entity.",
     "effectPl": "Atak z dystansu\nRozmieszczenie: zadajesz 2 pkt. obrażeń wybranemu bytowi."
+  },
+  {
+    "id": "unit_haven_angel_of_mercy",
+    "cardNumber": "457",
+    "name": "Angel of Mercy",
+    "namePl": "Anioł Miłosierdzia",
+    "type": "Unit",
+    "faction": "Haven",
+    "magicSchools": [],
+    "tribe": "Angel",
+    "tribePl": "Anioł",
+    "rarity": "Epic",
+    "tier": "F",
+    "goldCost": 7,
+    "goldProd": 2,
+    "attack": 4,
+    "health": 4,
+    "image": "./images/457.png",
+    "imageUrl": "",
+    "effect": "Deploy: For the rest of this game, every creature you draw gains +1/+1.",
+    "effectPl": "Rozmieszczenie: przez resztę tej gry każda istota dobrana przez ciebie zyskuje +1/+1."
+  },
+  {
+    "id": "unit_inferno_chamber_of_dementia",
+    "cardNumber": "458",
+    "name": "Chamber of Dementia",
+    "namePl": "Komnata Demencji",
+    "type": "Unit",
+    "faction": "Inferno",
+    "magicSchools": [],
+    "tribe": "Demon",
+    "tribePl": "Demon",
+    "rarity": "Epic",
+    "tier": "F",
+    "goldCost": 4,
+    "goldProd": 2,
+    "attack": 6,
+    "health": 6,
+    "image": "./images/458.png",
+    "imageUrl": "",
+    "effect": "Activate: Deal 1 damage to the enemy Hero for each card your opponent has in hand.",
+    "effectPl": "Aktywacja: zadaj 1 pkt. obrażeń wrogiemu Bohaterowi za każdą kartę w ręce przeciwnika."
+  },
+  {
+    "id": "skill_necropolis_contagion",
+    "cardNumber": "459",
+    "name": "Contagion",
+    "namePl": "Zakażenie",
+    "type": "Skill",
+    "faction": "Necropolis",
+    "magicSchools": [
+      "Dark"
+    ],
+    "tribe": "",
+    "tribePl": "",
+    "rarity": "Rare",
+    "tier": "F",
+    "goldCost": 6,
+    "goldProd": 2,
+    "attack": null,
+    "health": null,
+    "image": "./images/459.png",
+    "imageUrl": "",
+    "effect": "Deal 1 damage to target enemy creature, then chain to 2 other creatures. Repeat this effect.",
+    "effectPl": "Zadaj 1 pkt. obrażeń wybranej wrogiej istocie, następnie zadaj 2 pkt. obrażeń 2 innym istotom. Powtórz ten efekt."
   }
 ]
 };
