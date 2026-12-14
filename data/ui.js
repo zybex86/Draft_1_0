@@ -260,9 +260,10 @@ function renderMenu() {
     ${renderTopHeaderBar()}
     <main class="flex-1 flex flex-col items-center justify-center px-3 sm:px-4 py-7 sm:py-10 max-w-6xl mx-auto w-full">
       <div class="text-center mb-5 sm:mb-6">
-        <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-300 to-amber-500 drop-shadow">
-          ${t('mainTitle')}
-        </h1>
+        <div class="flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1">
+          <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-300 to-amber-500 drop-shadow">${t('mainTitle')}</h1>
+          <span class="px-2.5 py-1 rounded-full border border-amber-300/30 bg-slate-950/40 text-xs sm:text-sm font-bold tracking-wide text-amber-200">v${APP_UPDATES.appVersion}</span>
+        </div>
         <p class="text-slate-400 max-w-xl mx-auto mt-2.5 sm:mt-3 text-xs sm:text-base">${t('heroTagline')}</p>
       </div>
       <div class="mb-7 sm:mb-10">
@@ -346,7 +347,7 @@ function renderMenu() {
           </div>
         </button>
 
-        <button onclick="uiState.view='changelog'; render();" class="md:col-span-2 group text-left p-4 sm:px-7 sm:py-5 rounded-[20px] glass-panel border border-emerald-400/30 hover:border-emerald-300/80 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <button onclick="uiState.view='changelog'; render();" class="float-a md:col-span-2 group text-left p-4 sm:px-7 sm:py-5 rounded-[20px] glass-panel border border-emerald-400/30 hover:border-emerald-300/80 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div class="flex items-center gap-4 min-w-0">
             <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center text-slate-950 text-xl shadow-lg shrink-0">📝</div>
             <div class="min-w-0">
@@ -362,7 +363,7 @@ function renderMenu() {
 }
 
 function renderChangelog() {
-  const sections = I18N[currentLang].changelogSections;
+  const dateLocale = currentLang === 'pl' ? 'pl-PL' : 'en-US';
   const topLeftHtml = `
     <div class="flex flex-wrap items-center gap-2">
       <button onclick="uiState.view='menu'; render();" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600/60 text-slate-200 text-xs font-semibold transition">← ${t('menuShortBtn')}</button>
@@ -374,21 +375,22 @@ function renderChangelog() {
     ${renderTopHeaderBar(topLeftHtml)}
     <main class="max-w-4xl mx-auto px-3 sm:px-4 py-6 sm:py-10 w-full">
       <div class="glass-panel rounded-[24px] p-5 sm:p-8 mb-5 border border-emerald-400/30">
-        <div class="flex flex-wrap items-center gap-2 mb-3">
-          <span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-700 text-slate-300 text-xs font-bold">${t('changelogOriginalLabel')}</span>
-          <span class="text-emerald-300" aria-hidden="true">→</span>
-          <span class="px-3 py-1 rounded-full bg-emerald-400/15 border border-emerald-400/40 text-emerald-200 text-xs font-bold">${t('changelogCurrentLabel')}</span>
-        </div>
         <h1 class="font-display text-2xl sm:text-3xl font-bold text-white">${t('changelogTitle')}</h1>
         <p class="text-sm text-slate-400 mt-2 leading-relaxed">${t('changelogIntro')}</p>
       </div>
 
       <div class="space-y-4">
-        ${sections.map(section => `
+        ${APP_UPDATES.entries.map(entry => `
           <section class="glass-panel rounded-2xl p-5 sm:p-6">
-            <h2 class="font-display text-lg font-bold text-amber-300 mb-3">${section.title}</h2>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <h2 class="font-display text-lg font-bold text-amber-300">${entry.title[currentLang]}</h2>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="px-2.5 py-1 rounded-full bg-emerald-400/15 border border-emerald-400/30 text-emerald-200 font-bold">v${entry.version}</span>
+                <time datetime="${entry.date}" class="text-slate-400">${new Intl.DateTimeFormat(dateLocale, { year: 'numeric', month: 'long', day: 'numeric' }).format(new Date(`${entry.date}T12:00:00`))}</time>
+              </div>
+            </div>
             <ul class="space-y-2.5">
-              ${section.items.map(item => `
+              ${entry.content[currentLang].map(item => `
                 <li class="flex items-start gap-3 text-sm text-slate-300 leading-relaxed">
                   <span class="text-emerald-300 mt-0.5" aria-hidden="true">✦</span>
                   <span>${item}</span>

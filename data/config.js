@@ -155,42 +155,11 @@ const I18N = {
     tileDbAction: 'Otwórz bazę →',
 
     tileChangelogTitle: 'Co nowego?',
-    tileChangelogDesc: 'Zobacz, co zmieniło się od pierwszego szkicu aplikacji.',
+    tileChangelogDesc: 'Zobacz informacje o wydaniach aplikacji.',
     tileChangelogAction: 'Zobacz zmiany →',
     changelogTitle: 'Co się zmieniło',
-    changelogIntro: 'Porównanie oryginalnego szkicu z aktualną wersją aplikacji.',
-    changelogOriginalLabel: 'Oryginalny szkic',
-    changelogCurrentLabel: 'Aktualna wersja',
+    changelogIntro: 'Historia wydań i zmian w aplikacji.',
     changelogBackBtn: 'Wróć do menu',
-    changelogSections: [
-      {
-        title: 'Historia draftów',
-        items: [
-          'Ukończone drafty można oznaczać jako zapisane; pozostają w historii także po przekroczeniu limitu trzech najnowszych.',
-          'Oznaczenie zapisania jest zapamiętywane w pamięci przeglądarki między sesjami.'
-        ]
-      },
-      {
-        title: 'Grafiki kart',
-        items: [
-          'Podczas ładowania grafiki wyświetla się placeholder SVG, który jest zastępowany obrazem po jego załadowaniu.',
-          'Przy brakującym pliku aplikacja próbuje kolejnych rozszerzeń, linku zapisanego przy karcie, a na końcu grafiki zastępczej.'
-        ]
-      },
-      {
-        title: 'Eksport i publikacja',
-        items: [
-          'Ukończoną talię można pobrać jako plik TXT, oprócz kopiowania listy do schowka.',
-          'Style mają osobny plik styles.css, a projekt zawiera workflow do publikacji statycznej strony przez GitHub Pages.'
-        ]
-      },
-      {
-        title: 'Narzędzia utrzymaniowe',
-        items: [
-          'Dodano skrypt do pobierania grafik kart oraz narzędzia testowe dostępne w konsoli przeglądarki.'
-        ]
-      }
-    ],
 
     heroesCountLabel: 'Bohaterów',
     cardsCountLabel: 'Kart',
@@ -491,42 +460,11 @@ const I18N = {
     tileDbAction: 'Open Database →',
 
     tileChangelogTitle: 'What’s new?',
-    tileChangelogDesc: 'See what changed since the app’s original draft.',
+    tileChangelogDesc: 'Browse the application release notes.',
     tileChangelogAction: 'View changes →',
     changelogTitle: 'What changed',
-    changelogIntro: 'A comparison of the original draft with the current app.',
-    changelogOriginalLabel: 'Original draft',
-    changelogCurrentLabel: 'Current version',
+    changelogIntro: 'A history of application releases and changes.',
     changelogBackBtn: 'Back to menu',
-    changelogSections: [
-      {
-        title: 'Draft history',
-        items: [
-          'Completed drafts can now be marked as saved; saved drafts stay in history beyond the three most recent entries.',
-          'The saved marker persists in browser storage when you return later.'
-        ]
-      },
-      {
-        title: 'Card artwork',
-        items: [
-          'An SVG placeholder stays visible while card artwork loads, then gives way to the image once it is ready.',
-          'If an image file is missing, the app tries other file extensions, the card’s stored image link, and finally fallback artwork.'
-        ]
-      },
-      {
-        title: 'Export and publishing',
-        items: [
-          'Completed decklists can be downloaded as TXT files as well as copied to the clipboard.',
-          'Styles are in a standalone styles.css file, and the project includes a workflow for deploying the static site to GitHub Pages.'
-        ]
-      },
-      {
-        title: 'Maintenance tools',
-        items: [
-          'Added a card-art downloader script and browser test tools available in the developer console.'
-        ]
-      }
-    ],
 
     heroesCountLabel: 'Heroes',
     cardsCountLabel: 'Cards',
