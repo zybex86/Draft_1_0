@@ -18,7 +18,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/360.png",
     "imageUrl": "",
     "effect": "Stealth\nRanged\nWhen attacking a Hero, gain +2 Attack.",
     "effectPl": "Ukrycie\nAtak z dystansu\nPodczas ataku na Bohatera zyskaj +2 do ataku."
@@ -39,7 +39,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 6,
-    "image": "",
+    "image": "./images/245.png",
     "imageUrl": "",
     "effect": "Deploy: Summon the 2 creatures with the highest cost from your Graveyard.",
     "effectPl": "Rozmieszczenie: Przywołaj 2 istoty o najwyższym koszcie ze swojego cmentarza."
@@ -60,7 +60,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 8,
     "health": 6,
-    "image": "",
+    "image": "./images/246.png",
     "imageUrl": "",
     "effect": "Deploy: Destroy target enemy creature.",
     "effectPl": "Rozmieszczenie: niszczysz wybraną istotę wroga."
@@ -81,7 +81,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 4,
-    "image": "",
+    "image": "./images/247.png",
     "imageUrl": "",
     "effect": "Deploy: Destroy all other creatures. Gain +1 Attack for each creature destroyed.",
     "effectPl": "Rozmieszczenie: niszczy wszystkie inne istoty. Zyskujesz +1 do ataku za każdą zniszczoną istotę."
@@ -102,7 +102,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/248.png",
     "imageUrl": "",
     "effect": "Death: Deal 1 damage to a random enemy entity.",
     "effectPl": "Śmierć: zadaje 1 pkt obrażeń losowemu wrogiemu bytowi."
@@ -123,7 +123,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/249.png",
     "imageUrl": "",
     "effect": "Spellpower +1",
     "effectPl": "Moc zaklęć +1"
@@ -144,7 +144,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/250.png",
     "imageUrl": "",
     "effect": "Deploy: Increase the cost of a random spell in your opponent's hand by 1.",
     "effectPl": "Rozmieszczenie: zwiększasz o 1 koszt losowego zaklęcia w ręce przeciwnika."
@@ -165,7 +165,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/251.png",
     "imageUrl": "",
     "effect": "Deploy: Add 1 Lightning Bolt to your hand.",
     "effectPl": "Rozmieszczenie: dodajesz 1 błyskawicę do kart w ręce."
@@ -186,7 +186,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 1,
-    "image": "",
+    "image": "./images/252.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -207,7 +207,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/253.png",
     "imageUrl": "",
     "effect": "Death: Deal 1 damage to all entities.",
     "effectPl": "Śmierć: zadajesz 1 pkt. obrażeń wszystkim bytom."
@@ -228,7 +228,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/254.png",
     "imageUrl": "",
     "effect": "Your opponent's spells cost 2 more.",
     "effectPl": "Zwiększa koszt zaklęć przeciwnika o 2."
@@ -249,7 +249,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/255.png",
     "imageUrl": "",
     "effect": "Deploy: Draw the top spell card from your opponent's graveyard.",
     "effectPl": "Rozmieszczenie: dobierasz wierzchnią kartę zaklęcia z cmentarza przeciwnika."
@@ -270,7 +270,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/256.png",
     "imageUrl": "",
     "effect": "Protector",
     "effectPl": "Obrońca"
@@ -291,7 +291,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/257.png",
     "imageUrl": "",
     "effect": "Whenever you cast a spell, draw the top spell card from opponent's graveyard.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, dobierz wierzchnią kartę zaklęcia z cmentarza przeciwnika."
@@ -312,7 +312,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/258.png",
     "imageUrl": "",
     "effect": "Fly\nAfter a spell is cast, this card returns to your hand.",
     "effectPl": "Lot\nPo rzuceniu zaklęcia ta karta wraca na twoją rękę."
@@ -333,7 +333,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/259.png",
     "imageUrl": "",
     "effect": "Strike: Shelve 1 card.",
     "effectPl": "Uderzenie: odłóż 1 kartę."
@@ -354,7 +354,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/260.png",
     "imageUrl": "",
     "effect": "Fly\nAt the start of the fight phase, create 1 Forgotten Spell in your hand.",
     "effectPl": "Lot\nNa początku fazy walki stwórz w ręce 1 Zapomniane Zaklęcie."
@@ -375,7 +375,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/261.png",
     "imageUrl": "",
     "effect": "Ranged\nStrike: Create 1 Forgotten Spell in your hand.",
     "effectPl": "Atak z dystansu\nUderzenie: stwórz w ręce 1 Zapomniane Zaklęcie."
@@ -396,7 +396,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 2,
-    "image": "",
+    "image": "./images/262.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -417,7 +417,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/263.png",
     "imageUrl": "",
     "effect": "Whenever an enemy creature dies, Shelve 1 card.",
     "effectPl": "Za każdym razem, gdy zginie wroga istota, odłóż 1 kartę."
@@ -438,7 +438,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 1,
-    "image": "",
+    "image": "./images/264.png",
     "imageUrl": "",
     "effect": "Ranged\nDeploy: Deal 3 damage to a random enemy creature.\nSlay: Return this card to your hand.",
     "effectPl": "Atak z dystansu\nRozstawienie: zadaj 3 pkt. obrażeń losowej wrogiej istocie.\nUśmiercenie: zwróć tę kartę na swoją rękę."
@@ -459,7 +459,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/265.png",
     "imageUrl": "",
     "effect": "Death: Shelve a Construct.",
     "effectPl": "Śmierć: odłóż Konstrukt."
@@ -480,7 +480,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 5,
-    "image": "",
+    "image": "./images/266.png",
     "imageUrl": "",
     "effect": "Protector\nImmune to Spells",
     "effectPl": "Obrońca\nOdporność na zaklęcia"
@@ -501,7 +501,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/267.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -522,7 +522,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/268.png",
     "imageUrl": "",
     "effect": "Whenever your Hero gains XP, gain +2/+2.",
     "effectPl": "Za każdym razem, gdy twój Bohater zyska PD, zyskaj +2/+2."
@@ -543,7 +543,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/269.png",
     "imageUrl": "",
     "effect": "Whenever you cast a spell, gain +1/+1.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, zyskaj +1/+1."
@@ -564,7 +564,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 2,
-    "image": "",
+    "image": "./images/270.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -585,7 +585,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/271.png",
     "imageUrl": "",
     "effect": "Fly",
     "effectPl": "Lot"
@@ -606,7 +606,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/272.png",
     "imageUrl": "",
     "effect": "Your Hero has Immune to Spells.",
     "effectPl": "Twój Bohater ma Odporność na zaklęcia."
@@ -627,7 +627,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/273.png",
     "imageUrl": "",
     "effect": "Deploy: Dispel target creature.",
     "effectPl": "Rozstawienie: rozprosz efekty wybranej istoty."
@@ -648,7 +648,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 8,
-    "image": "",
+    "image": "./images/274.png",
     "imageUrl": "",
     "effect": "Can't attack.",
     "effectPl": "Nie może atakować."
@@ -669,7 +669,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/275.png",
     "imageUrl": "",
     "effect": "At the start of the combat phase, add a random 1-cost spell to your hand.",
     "effectPl": "Na początku fazy walki dodaj do ręki losowe zaklęcie o koszcie 1."
@@ -690,7 +690,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/276.png",
     "imageUrl": "",
     "effect": "Deploy: Shelve 1 spell card.",
     "effectPl": "Rozstawienie: odłóż 1 kartę zaklęcia."
@@ -711,7 +711,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/277.png",
     "imageUrl": "",
     "effect": "Fly\nSpellpower +1",
     "effectPl": "Lot\nMoc Zaklęć +1"
@@ -732,7 +732,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/278.png",
     "imageUrl": "",
     "effect": "Before attacking, gain +1/+1 for each spell cards in your hand, then Banish those cards.",
     "effectPl": "Przed atakiem zyskaj +1/+1 za każdą kartę zaklęcia w ręce, a następnie wygnaj te karty."
@@ -753,7 +753,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 4,
-    "image": "",
+    "image": "./images/279.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
@@ -774,7 +774,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/280.png",
     "imageUrl": "",
     "effect": "Fly\nYour Air spells cost 1 less to play.",
     "effectPl": "Lot\nTwoje zaklęcia Powietrza kosztują o 1 mniej."
@@ -795,7 +795,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 6,
-    "image": "",
+    "image": "./images/281.png",
     "imageUrl": "",
     "effect": "Protector",
     "effectPl": "Obrońca"
@@ -816,7 +816,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/282.png",
     "imageUrl": "",
     "effect": "Death: Shelve 3 cards.",
     "effectPl": "Śmierć: odłóż 3 karty."
@@ -837,7 +837,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 5,
-    "image": "",
+    "image": "./images/283.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Deal 1 damage to all enemy entities for each friendly artifact on the board.",
     "effectPl": "Lot\nRozstawienie: zadaj 1 pkt. obrażeń wszystkim wrogim bytom za każdy sojuszniczy artefakt na planszy."
@@ -858,7 +858,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/284.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Gain 1 XP.",
     "effectPl": "Lot\nRozstawienie: zyskaj 1 PD."
@@ -879,7 +879,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 7,
-    "image": "",
+    "image": "./images/285.png",
     "imageUrl": "",
     "effect": "Protector\nWhenever your opponent casts a spell, Shelve 1 card.",
     "effectPl": "Obrońca\nZa każdym razem, gdy przeciwnik rzuci zaklęcie, odłóż 1 kartę."
@@ -900,7 +900,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/286.png",
     "imageUrl": "",
     "effect": "Deploy: Gain +2/+2 for each spell card of a different school in your Graveyard.",
     "effectPl": "Rozstawienie: zyskaj +2/+2 za każdą kartę zaklęcia z innej szkoły na twoim cmentarzu."
@@ -921,7 +921,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 6,
-    "image": "",
+    "image": "./images/287.png",
     "imageUrl": "",
     "effect": "Deploy: Add 5 random 1-cost spells to your hand.",
     "effectPl": "Rozstawienie: dodaj do ręki 5 losowych zaklęć o koszcie 1."
@@ -942,7 +942,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 7,
     "health": 7,
-    "image": "",
+    "image": "./images/288.png",
     "imageUrl": "",
     "effect": "Deploy: If you have 7 or more Construct cards in your graveyard, gain Cleave, Holy Shield and Spell Immunity.",
     "effectPl": "Rozstawienie: jeśli na twoim cmentarzu znajduje się 7 lub więcej kart Konstruktów, zyskaj Rozpłatanie, Świętą Tarczę i Odporność na zaklęcia."
@@ -963,7 +963,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/289.png",
     "imageUrl": "",
     "effect": "Fly\nSpellpower +3",
     "effectPl": "Lot\nMoc Zaklęć +3"
@@ -984,7 +984,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 6,
-    "image": "",
+    "image": "./images/290.png",
     "imageUrl": "",
     "effect": "Whenever you cast a spell, gains +1/+3.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, zyskuje +1/+3."
@@ -1005,7 +1005,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 6,
-    "image": "",
+    "image": "./images/291.png",
     "imageUrl": "",
     "effect": "Ranged\nDeploy: Deal 5 damage to a random enemy creature.",
     "effectPl": "Atak z dystansu\nRozstawienie: zadaj 5 pkt. obrażeń losowej wrogiej istocie."
@@ -1026,7 +1026,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 8,
-    "image": "",
+    "image": "./images/292.png",
     "imageUrl": "",
     "effect": "Immune to retaliation\nCleave",
     "effectPl": "Odporność na kontratak\nRozpłatanie"
@@ -1047,7 +1047,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 6,
-    "image": "",
+    "image": "./images/293.png",
     "imageUrl": "",
     "effect": "Deploy: Prime spells in your hand cost 0 until end of round.",
     "effectPl": "Rozstawienie: główne zaklęcia w twojej ręce kosztują 0 do końca rundy."
@@ -1068,7 +1068,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/294.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -1089,7 +1089,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/295.png",
     "imageUrl": "",
     "effect": "Deploy: Draw 1 card.",
     "effectPl": "Rozstawienie: dobierz 1 kartę."
@@ -1110,7 +1110,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/296.png",
     "imageUrl": "",
     "effect": "Deploy: Give +1 Attack to adjacent Orcs.",
     "effectPl": "Rozstawienie: daj +1 do ataku sąsiadującym Orkom."
@@ -1131,7 +1131,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/297.png",
     "imageUrl": "",
     "effect": "Ranged\nFlanking: Gain +3 Attack",
     "effectPl": "Atak z dystansu\nFlankowanie: zyskaj +3 do ataku."
@@ -1152,7 +1152,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 3,
     "health": 1,
-    "image": "",
+    "image": "./images/298.png",
     "imageUrl": "",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
@@ -1173,7 +1173,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/299.png",
     "imageUrl": "",
     "effect": "Death: Gain 1 XP.",
     "effectPl": "Śmierć: zyskaj 1 PD."
@@ -1194,7 +1194,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/300.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -1215,7 +1215,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/301.png",
     "imageUrl": "",
     "effect": "At end of round, friendly creatures gain +1/+1.",
     "effectPl": "Na koniec rundy sojusznicze istoty zyskują +1/+1."
@@ -1236,7 +1236,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/302.png",
     "imageUrl": "",
     "effect": "Deploy: Destroy your lowest-Attack creature. Your creatures gain that much Attack.",
     "effectPl": "Rozstawienie: zniszcz swoją istotę o najniższym ataku. Twoje istoty zyskują tyle samo ataku."
@@ -1257,7 +1257,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/303.png",
     "imageUrl": "",
     "effect": "Deploy: Target character instantly Enrage.",
     "effectPl": "Rozstawienie: wybrana postać natychmiast wpada w Szał."
@@ -1278,7 +1278,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/304.png",
     "imageUrl": "",
     "effect": "Lifeleech",
     "effectPl": "Wysysanie życia"
@@ -1299,7 +1299,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/305.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -1320,7 +1320,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/306.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Give +1/+1 to other friendly Flying creatures.",
     "effectPl": "Lot\nRozstawienie: daj +1/+1 innym sojuszniczym istotom z Lotem."
@@ -1341,7 +1341,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 2,
-    "image": "",
+    "image": "./images/307.png",
     "imageUrl": "",
     "effect": "Enrage: Gain +1/+1",
     "effectPl": "Szał: zyskaj +1/+1."
@@ -1362,7 +1362,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 1,
-    "image": "",
+    "image": "./images/308.png",
     "imageUrl": "",
     "effect": "Stealth",
     "effectPl": "Ukrycie"
@@ -1383,7 +1383,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/309.png",
     "imageUrl": "",
     "effect": "Fly\nStrike: Give +1 Attack to friendly Beasts.",
     "effectPl": "Lot\nUderzenie: daj +1 do ataku sojuszniczym Bestiom."
@@ -1404,7 +1404,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 5,
     "health": 6,
-    "image": "",
+    "image": "./images/310.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -1425,7 +1425,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/311.png",
     "imageUrl": "",
     "effect": "After attacking, destroy this creature. If the attacked card was a creature, destroy it as well.",
     "effectPl": "Po ataku zniszcz tę istotę. Jeśli zaatakowana karta była istotą, również ją zniszcz."
@@ -1446,7 +1446,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 3,
-    "image": "",
+    "image": "./images/312.png",
     "imageUrl": "",
     "effect": "Immune to spells",
     "effectPl": "Odporność na zaklęcia"
@@ -1467,7 +1467,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/313.png",
     "imageUrl": "",
     "effect": "Friendly creatures have Immune to spell during combat phase.",
     "effectPl": "Sojusznicze istoty mają Odporność na zaklęcia podczas fazy walki."
@@ -1488,7 +1488,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 6,
-    "image": "",
+    "image": "./images/314.png",
     "imageUrl": "",
     "effect": "Whenever a character Enrage, deal 2 damage to a random enemy character.",
     "effectPl": "Za każdym razem, gdy postać wpadnie w Szał, zadaj 2 pkt. obrażeń losowej wrogiej postaci."
@@ -1509,7 +1509,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/315.png",
     "imageUrl": "",
     "effect": "Death: Friendly Orcs gain Attack equal to this creature's Attack.",
     "effectPl": "Śmierć: sojusznicze Orki zyskują atak równy atakowi tej istoty."
@@ -1530,7 +1530,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/316.png",
     "imageUrl": "",
     "effect": "Ranged\nFlanking: Draw 1 Beast and give it +1/+1.",
     "effectPl": "Atak z dystansu\nFlankowanie: dobierz 1 Bestię i daj jej +1/+1."
@@ -1551,7 +1551,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 7,
     "health": 6,
-    "image": "",
+    "image": "./images/317.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -1572,7 +1572,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/318.png",
     "imageUrl": "",
     "effect": "When this creature attack, damages chain to 3 other targets.",
     "effectPl": "Gdy ta istota atakuje, obrażenia przeskakują na 3 inne cele."
@@ -1593,7 +1593,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/319.png",
     "imageUrl": "",
     "effect": "Stealth\nAt start of round, summon a Pao Scout.",
     "effectPl": "Ukrycie\nNa początku rundy przywołaj Zwiadowcę Pao."
@@ -1614,7 +1614,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 6,
-    "image": "",
+    "image": "./images/320.png",
     "imageUrl": "",
     "effect": "Whenever another friendly creature attacks, give it +2 Attack for this attack.",
     "effectPl": "Za każdym razem, gdy inna sojusznicza istota atakuje, daj jej +2 do ataku podczas tego ataku."
@@ -1635,7 +1635,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/321.png",
     "imageUrl": "",
     "effect": "Enrage: Gain +1/+1",
     "effectPl": "Szał: zyskaj +1/+1."
@@ -1656,7 +1656,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 6,
-    "image": "",
+    "image": "./images/322.png",
     "imageUrl": "",
     "effect": "Protector\nCan't attack",
     "effectPl": "Obrońca\nNie może atakować"
@@ -1677,7 +1677,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 6,
-    "image": "",
+    "image": "./images/323.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: If a friendly creature died in the previous round, gain +3 Attack.",
     "effectPl": "Lot\nRozstawienie: jeśli sojusznicza istota zginęła w poprzedniej rundzie, zyskaj +3 do ataku."
@@ -1698,7 +1698,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 6,
-    "image": "",
+    "image": "./images/324.png",
     "imageUrl": "",
     "effect": "Deploy: Friendly characters instantly Enrage, twice.",
     "effectPl": "Rozstawienie: sojusznicze postacie natychmiast wpadają w Szał, dwukrotnie."
@@ -1719,7 +1719,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 8,
-    "image": "",
+    "image": "./images/325.png",
     "imageUrl": "",
     "effect": "Whenever your opponent casts a spell, gain +2 Attack.",
     "effectPl": "Za każdym razem, gdy przeciwnik rzuci zaklęcie, zyskaj +2 do ataku."
@@ -1740,7 +1740,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/326.png",
     "imageUrl": "",
     "effect": "Double Attack\nIf your Hero is level 3 or more, has +3 Attack.",
     "effectPl": "Podwójny atak\nJeśli twój Bohater ma poziom 3 lub wyższy, ma +3 do ataku."
@@ -1761,7 +1761,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/327.png",
     "imageUrl": "",
     "effect": "Ranged\nEnrage: Reduce by 1 the cost of Beasts in your hand.",
     "effectPl": "Atak z dystansu\nSzał: zmniejsz o 1 koszt Bestii w swojej ręce."
@@ -1782,7 +1782,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/328.png",
     "imageUrl": "",
     "effect": "Ranged\nDeploy: Deal 4 damage to a random enemy creature.",
     "effectPl": "Atak z dystansu\nRozstawienie: zadaj 4 pkt. obrażeń losowej wrogiej istocie."
@@ -1803,7 +1803,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 7,
-    "image": "",
+    "image": "./images/329.png",
     "imageUrl": "",
     "effect": "Fly\nRanged",
     "effectPl": "Lot\nAtak z dystansu"
@@ -1824,7 +1824,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 7,
     "health": 7,
-    "image": "",
+    "image": "./images/330.png",
     "imageUrl": "",
     "effect": "Enrage: Gain +2/+2",
     "effectPl": "Szał: zyskaj +2/+2."
@@ -1845,7 +1845,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 5,
-    "image": "",
+    "image": "./images/331.png",
     "imageUrl": "",
     "effect": "Enrage: Draw the top creature of your Graveyard.",
     "effectPl": "Szał: dobierz wierzchnią istotę ze swojego cmentarza."
@@ -1866,7 +1866,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 5,
-    "image": "",
+    "image": "./images/332.png",
     "imageUrl": "",
     "effect": "Ranged\nEnrage: Gain +2/+2",
     "effectPl": "Atak z dystansu\nSzał: zyskaj +2/+2."
@@ -1887,7 +1887,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 7,
-    "image": "",
+    "image": "./images/333.png",
     "imageUrl": "",
     "effect": "Enrage: Gain Cleave until end of round.",
     "effectPl": "Szał: zyskaj Rozpłatanie do końca rundy."
@@ -1908,7 +1908,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 8,
-    "image": "",
+    "image": "./images/334.png",
     "imageUrl": "",
     "effect": "Fly\nEnrage: Gain +2/+2",
     "effectPl": "Lot\nSzał: zyskaj +2/+2."
@@ -1929,7 +1929,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 6,
-    "image": "",
+    "image": "./images/335.png",
     "imageUrl": "",
     "effect": "Adjacent characters gain an extra attack.",
     "effectPl": "Sąsiadujące postacie zyskują dodatkowy atak."
@@ -1950,7 +1950,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 9,
-    "image": "",
+    "image": "./images/336.png",
     "imageUrl": "",
     "effect": "Double Attack",
     "effectPl": "Podwójny atak"
@@ -1971,7 +1971,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 7,
     "health": 13,
-    "image": "",
+    "image": "./images/337.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -1992,7 +1992,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/338.png",
     "imageUrl": "",
     "effect": "Fly\nImmune to Retaliation",
     "effectPl": "Lot\nOdporność na kontratak"
@@ -2013,7 +2013,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/339.png",
     "imageUrl": "",
     "effect": "Deploy: Draw an Elf.",
     "effectPl": "Rozstawienie: dobierz Elfa."
@@ -2034,7 +2034,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/340.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -2055,7 +2055,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/341.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -2076,7 +2076,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/342.png",
     "imageUrl": "",
     "effect": "Ranged\nOther friendly Ranged creatures have +1 Attack when attacking.",
     "effectPl": "Atak z dystansu\nInne sojusznicze istoty z Atakiem z dystansu mają +1 do ataku podczas ataku."
@@ -2097,7 +2097,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/343.png",
     "imageUrl": "",
     "effect": "Fly\nImmune to Retaliation\nCleave",
     "effectPl": "Lot\nOdporność na kontratak\nRozpłatanie"
@@ -2118,7 +2118,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/344.png",
     "imageUrl": "",
     "effect": "Stealth\nStuns the first creature your opponent summons each round.",
     "effectPl": "Ukrycie\nOgłusza pierwszą istotę przywołaną przez przeciwnika w każdej rundzie."
@@ -2139,7 +2139,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/345.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -2160,7 +2160,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/346.png",
     "imageUrl": "",
     "effect": "Ranged\nStrike: Shelve 1 Earth spell.",
     "effectPl": "Atak z dystansu\nUderzenie: odłóż 1 zaklęcie Ziemi."
@@ -2181,7 +2181,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/347.png",
     "imageUrl": "",
     "effect": "Holy Shield\nAdjacent Beasts have +1 Attack.",
     "effectPl": "Święta Tarcza\nSąsiadujące Bestie mają +1 do ataku."
@@ -2202,7 +2202,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/348.png",
     "imageUrl": "",
     "effect": "Deploy: Draw 1 Earth spell and reduce its cost by 1.",
     "effectPl": "Rozstawienie: dobierz 1 zaklęcie Ziemi i zmniejsz jego koszt o 1."
@@ -2223,7 +2223,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/349.png",
     "imageUrl": "",
     "effect": "Deploy: Give +2 Health to adjacent Elemental creatures.",
     "effectPl": "Rozstawienie: daj +2 do zdrowia sąsiadującym istotom typu Żywiołak."
@@ -2244,7 +2244,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 1,
-    "image": "",
+    "image": "./images/350.png",
     "imageUrl": "",
     "effect": "Stealth\nRanged",
     "effectPl": "Ukrycie\nAtak z dystansu"
@@ -2265,7 +2265,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/351.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation\nAfter attacking, gain Holy Shield.",
     "effectPl": "Odporność na kontratak\nPo ataku zyskaj Świętą Tarczę."
@@ -2286,7 +2286,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/352.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation\nStrike: Gain +1/+1.",
     "effectPl": "Odporność na kontratak\nUderzenie: zyskaj +1/+1."
@@ -2307,7 +2307,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/353.png",
     "imageUrl": "",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
@@ -2328,7 +2328,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 5,
-    "image": "",
+    "image": "./images/354.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -2349,7 +2349,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 3,
     "health": 6,
-    "image": "",
+    "image": "./images/355.png",
     "imageUrl": "",
     "effect": "Spellpower +1\nDuring the combat phase, your Earth spells cost 1 less.",
     "effectPl": "Moc Zaklęć +1\nPodczas fazy walki twoje zaklęcia Ziemi kosztują o 1 mniej."
@@ -2370,7 +2370,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/356.png",
     "imageUrl": "",
     "effect": "Ranged\nDouble Attack",
     "effectPl": "Atak z dystansu\nPodwójny atak"
@@ -2391,7 +2391,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/357.png",
     "imageUrl": "",
     "effect": "Whenever another friendly Elemental receives damage, restore 1 Health to it.",
     "effectPl": "Za każdym razem, gdy inny sojuszniczy Żywiołak otrzyma obrażenia, przywróć mu 1 pkt. zdrowia."
@@ -2412,7 +2412,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/358.png",
     "imageUrl": "",
     "effect": "Deploy: Draw a Beast.\nWhenever you summon a Beast, give it +1/+1 and Immune to Spells.",
     "effectPl": "Rozstawienie: dobierz Bestię.\nZa każdym razem, gdy przywołasz Bestię, daj jej +1/+1 i Odporność na zaklęcia."
@@ -2433,7 +2433,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/359.png",
     "imageUrl": "",
     "effect": "Before attacking, summon a random 3-cost Beast.",
     "effectPl": "Przed atakiem przywołaj losową Bestię o koszcie 3."
@@ -2454,7 +2454,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/361.png",
     "imageUrl": "",
     "effect": "Destiny",
     "effectPl": "Przeznaczenie"
@@ -2475,7 +2475,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 0,
     "health": 6,
-    "image": "",
+    "image": "./images/362.png",
     "imageUrl": "",
     "effect": "Protector\nEnrage: Gain +3 Attack until end of round.",
     "effectPl": "Obrońca\nSzał: zyskaj +3 do ataku do końca rundy."
@@ -2496,7 +2496,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/363.png",
     "imageUrl": "",
     "effect": "Whenever you cast an Earth spell, enemy characters lose 1 Attack this round.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie Ziemi, wrogie postacie tracą 1 pkt. ataku w tej rundzie."
@@ -2517,7 +2517,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/364.png",
     "imageUrl": "",
     "effect": "Protector\nDeploy: Give Protector to target friendly creature.",
     "effectPl": "Obrońca\nRozstawienie: daj Obrońcę wybranej sojuszniczej istocie."
@@ -2538,7 +2538,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 6,
-    "image": "",
+    "image": "./images/365.png",
     "imageUrl": "",
     "effect": "Protector\nDeploy: Give Protector to target friendly creatures.",
     "effectPl": "Obrońca\nRozmieszczenie: Nadajesz status Obrońcy wybranej sojuszniczej istocie."
@@ -2559,7 +2559,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/366.png",
     "imageUrl": "",
     "effect": "Whenever you cast an Earth spell, gains +2/+2.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie Ziemi, zyskuje +2/+2."
@@ -2580,7 +2580,7 @@ window.APP_DATA = {
     "goldProd": 3,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/367.png",
     "imageUrl": "",
     "effect": "Immune to spells\nDeploy: Give Holy Shield to target friendly creature.",
     "effectPl": "Odporność na zaklęcia\nRozstawienie: daj Świętą Tarczę wybranej sojuszniczej istocie."
@@ -2601,7 +2601,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 9,
-    "image": "",
+    "image": "./images/368.png",
     "imageUrl": "",
     "effect": "Slay: Gain Stealth.",
     "effectPl": "Uśmiercenie: zyskaj Ukrycie."
@@ -2622,7 +2622,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/369.png",
     "imageUrl": "",
     "effect": "Stealth\nImmune to Retaliation",
     "effectPl": "Ukrycie\nOdporność na kontratak"
@@ -2643,7 +2643,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 7,
-    "image": "",
+    "image": "./images/370.png",
     "imageUrl": "",
     "effect": "At the start of the combat phase, draw the bottom Earth spell of your deck. It costs 0.",
     "effectPl": "Na początku fazy walki dobierz zaklęcie Ziemi ze spodu swojej talii. Kosztuje ono 0."
@@ -2664,7 +2664,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/371.png",
     "imageUrl": "",
     "effect": "Ranged\nAt the start of the fight phase, gains Stealth.\nFlanking: Gains Double Attack this round.",
     "effectPl": "Atak z dystansu\nNa początku fazy walki zyskuje Ukrycie.\nFlankowanie: zyskuje Podwójny atak w tej rundzie."
@@ -2685,7 +2685,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 6,
-    "image": "",
+    "image": "./images/372.png",
     "imageUrl": "",
     "effect": "Fly\nAfter each combat turn, restore 1 Health to itself.",
     "effectPl": "Lot\nPo każdej turze walki przywróć sobie 1 pkt. zdrowia."
@@ -2706,7 +2706,7 @@ window.APP_DATA = {
     "goldProd": 3,
     "attack": 4,
     "health": 5,
-    "image": "",
+    "image": "./images/373.png",
     "imageUrl": "",
     "effect": "Immune to spells\nAdjacent characters have Immune to Spells",
     "effectPl": "Odporność na zaklęcia\nSąsiadujące postacie mają Odporność na zaklęcia"
@@ -2727,7 +2727,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 7,
     "health": 7,
-    "image": "",
+    "image": "./images/374.png",
     "imageUrl": "",
     "effect": "Deploy: Set all enemy creatures Health to 1.",
     "effectPl": "Rozstawienie: ustaw zdrowie wszystkich wrogich istot na 1."
@@ -2748,7 +2748,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 7,
-    "image": "",
+    "image": "./images/375.png",
     "imageUrl": "",
     "effect": "At end of round, fully heal all friendly creatures with Protector.",
     "effectPl": "Na koniec rundy ulecz do pełna wszystkie sojusznicze istoty z Obrońcą."
@@ -2769,7 +2769,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 5,
-    "image": "",
+    "image": "./images/376.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation\nStealth\nCleave",
     "effectPl": "Odporność na kontratak\nUkrycie\nRozpłatanie"
@@ -2790,7 +2790,7 @@ window.APP_DATA = {
     "goldProd": 3,
     "attack": 4,
     "health": 5,
-    "image": "",
+    "image": "./images/377.png",
     "imageUrl": "",
     "effect": "Before Attacking, give Holy Shield to adjacent characters.",
     "effectPl": "Przed atakiem daj Świętą Tarczę sąsiadującym postaciom."
@@ -2811,7 +2811,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/378.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -2832,7 +2832,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/379.png",
     "imageUrl": "",
     "effect": "Deploy: Add a random spell to your hand.",
     "effectPl": "Rozstawienie: dodaj do ręki losowe zaklęcie."
@@ -2853,7 +2853,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/380.png",
     "imageUrl": "",
     "effect": "Gold Production +1",
     "effectPl": "Produkcja złota +1"
@@ -2874,7 +2874,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/381.png",
     "imageUrl": "",
     "effect": "Fly\nStrike: Give -1 Attack to target character.",
     "effectPl": "Lot\nUderzenie: daj -1 do ataku wybranej postaci."
@@ -2895,7 +2895,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/382.png",
     "imageUrl": "",
     "effect": "Fly",
     "effectPl": "Lot"
@@ -2916,7 +2916,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/383.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -2937,7 +2937,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/384.png",
     "imageUrl": "",
     "effect": "Deploy: Restore 1 Health to adjacent characters.",
     "effectPl": "Rozstawienie: przywróć 1 pkt. zdrowia sąsiadującym postaciom."
@@ -2958,7 +2958,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/385.png",
     "imageUrl": "",
     "effect": "Strike: Dispel target creature.",
     "effectPl": "Uderzenie: rozprosz efekty wybranej istoty."
@@ -2979,7 +2979,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/386.png",
     "imageUrl": "",
     "effect": "Deploy: Shelve 1 card.",
     "effectPl": "Rozstawienie: odłóż 1 kartę."
@@ -3000,7 +3000,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/387.png",
     "imageUrl": "",
     "effect": "Ranged\nCleave",
     "effectPl": "Atak z dystansu\nRozpłatanie"
@@ -3021,7 +3021,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/388.png",
     "imageUrl": "",
     "effect": "Ranged\nFlanking: Gain +2 Attack for this attack.",
     "effectPl": "Atak z dystansu\nFlankowanie: zyskaj +2 do ataku podczas tego ataku."
@@ -3042,7 +3042,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 1,
-    "image": "",
+    "image": "./images/389.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -3063,7 +3063,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/390.png",
     "imageUrl": "",
     "effect": "Whenever you summon a creature, give it +1/+1.",
     "effectPl": "Za każdym razem, gdy przywołasz istotę, daj jej +1/+1."
@@ -3084,7 +3084,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/391.png",
     "imageUrl": "",
     "effect": "At the end of the round, gain +1/+1 for each unspent gold.",
     "effectPl": "Na koniec rundy zyskaj +1/+1 za każde niewydane złoto."
@@ -3105,7 +3105,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/392.png",
     "imageUrl": "",
     "effect": "Deploy: Dispel target creature with cost 5 or lower.",
     "effectPl": "Rozstawienie: rozprosz efekty wybranej istoty o koszcie 5 lub mniejszym."
@@ -3126,7 +3126,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/393.png",
     "imageUrl": "",
     "effect": "Deploy: Shelve 1 building card.",
     "effectPl": "Rozstawienie: odłóż kartę budowli."
@@ -3147,7 +3147,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/394.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
@@ -3168,7 +3168,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/395.png",
     "imageUrl": "",
     "effect": "Double attack\nImmune to Retaliation\nAfter attacking, gain Fly this round.",
     "effectPl": "Podwójny atak\nOdporność na kontratak\nPo ataku zyskaj Lot w tej rundzie."
@@ -3189,7 +3189,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/396.png",
     "imageUrl": "",
     "effect": "Spellpower +1",
     "effectPl": "Moc Zaklęć +1"
@@ -3210,7 +3210,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/397.png",
     "imageUrl": "",
     "effect": "After attacking, gain Protector until end of round.",
     "effectPl": "Po ataku zyskaj Obrońcę do końca rundy."
@@ -3231,7 +3231,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/398.png",
     "imageUrl": "",
     "effect": "Deploy: Deal 2 damage to a random enemy entity.",
     "effectPl": "Rozstawienie: zadaj 2 pkt. obrażeń losowemu wrogiemu bytowi."
@@ -3252,7 +3252,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/399.png",
     "imageUrl": "",
     "effect": "Ranged\nStrike: Destroy target if it is a building.",
     "effectPl": "Atak z dystansu\nUderzenie: zniszcz cel, jeśli jest budowlą."
@@ -3273,7 +3273,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 4,
     "health": 2,
-    "image": "",
+    "image": "./images/400.png",
     "imageUrl": "",
     "effect": "Deploy: Destroy target creature with 3 or less Attack.",
     "effectPl": "Rozstawienie: zniszcz wybraną istotę o ataku 3 lub mniejszym."
@@ -3294,7 +3294,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 7,
     "health": 7,
-    "image": "",
+    "image": "./images/401.png",
     "imageUrl": "",
     "effect": "Deploy: Stun your Hero.",
     "effectPl": "Rozstawienie: ogłusz swojego Bohatera."
@@ -3315,7 +3315,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/402.png",
     "imageUrl": "",
     "effect": "Fly\nAt the end of the round, double this creature's Attack and Health.",
     "effectPl": "Lot\nNa koniec rundy podwój atak i zdrowie tej istoty."
@@ -3336,7 +3336,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/403.png",
     "imageUrl": "",
     "effect": "Deploy: Give +1 Health to friendly characters.",
     "effectPl": "Rozstawienie: daj +1 do zdrowia sojuszniczym postaciom."
@@ -3357,7 +3357,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/404.png",
     "imageUrl": "",
     "effect": "Fly\nSlay: Shelve the targeted creature.",
     "effectPl": "Lot\nUśmiercenie: odłóż wybraną istotę."
@@ -3378,7 +3378,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 6,
-    "image": "",
+    "image": "./images/405.png",
     "imageUrl": "",
     "effect": "Whenever this creature is damaged, gain +2 Attack and Fly.",
     "effectPl": "Za każdym razem, gdy ta istota otrzyma obrażenia, zyskaj +2 do ataku i Lot."
@@ -3399,7 +3399,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 7,
-    "image": "",
+    "image": "./images/406.png",
     "imageUrl": "",
     "effect": "Protector",
     "effectPl": "Obrońca"
@@ -3420,7 +3420,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 6,
-    "image": "",
+    "image": "./images/407.png",
     "imageUrl": "",
     "effect": "Protector\nImmune to Retaliation",
     "effectPl": "Obrońca\nOdporność na kontratak"
@@ -3441,7 +3441,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/408.png",
     "imageUrl": "",
     "effect": "Deploy: Summon a random common weapon.",
     "effectPl": "Rozstawienie: przywołaj losową zwykłą broń."
@@ -3462,7 +3462,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 3,
-    "image": "",
+    "image": "./images/409.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
@@ -3483,7 +3483,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/410.png",
     "imageUrl": "",
     "effect": "Deploy: Banish target opponent creature.",
     "effectPl": "Rozstawienie: wygnaj wybraną istotę przeciwnika."
@@ -3504,7 +3504,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/411.png",
     "imageUrl": "",
     "effect": "Fly\nAfter each combat turn, gain +1 Attack until end of round.",
     "effectPl": "Lot\nPo każdej turze walki zyskaj +1 do ataku do końca rundy."
@@ -3525,7 +3525,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 9,
-    "image": "",
+    "image": "./images/412.png",
     "imageUrl": "",
     "effect": "Protector\nAt the end of round, restore all of its Health.",
     "effectPl": "Obrońca\nNa koniec rundy przywróć mu całe zdrowie."
@@ -3546,7 +3546,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 6,
-    "image": "",
+    "image": "./images/413.png",
     "imageUrl": "",
     "effect": "Fly, Cleave\nDeploy: Gain the Initiative.",
     "effectPl": "Lot, Rozpłatanie\nRozstawienie: zyskaj Inicjatywę."
@@ -3567,7 +3567,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 7,
-    "image": "",
+    "image": "./images/414.png",
     "imageUrl": "",
     "effect": "Deploy & Death: Destroy the enemy entity with the lowest cost.",
     "effectPl": "Rozstawienie i Śmierć: zniszcz wrogi byt o najniższym koszcie."
@@ -3588,7 +3588,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 6,
     "health": 6,
-    "image": "",
+    "image": "./images/415.png",
     "imageUrl": "",
     "effect": "Fly\nDeath: This creature is revived Stunned, or Banish it if it already died this round.",
     "effectPl": "Lot\nŚmierć: ta istota zostaje wskrzeszona jako Ogłuszona lub wygnana, jeśli zginęła już w tej rundzie."
@@ -3612,7 +3612,7 @@ window.APP_DATA = {
     "goldProd": 0,
     "attack": 2,
     "health": 24,
-    "image": "",
+    "image": "./images/001.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
@@ -3636,7 +3636,7 @@ window.APP_DATA = {
     "goldProd": 0,
     "attack": 2,
     "health": 24,
-    "image": "",
+    "image": "./images/002.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -3661,7 +3661,7 @@ window.APP_DATA = {
     "goldProd": 0,
     "attack": 1,
     "health": 20,
-    "image": "",
+    "image": "./images/003.png",
     "imageUrl": "",
     "effect": "Lifeleech",
     "effectPl": "Wysysanie życia"
@@ -3686,7 +3686,7 @@ window.APP_DATA = {
     "goldProd": 0,
     "attack": 2,
     "health": 20,
-    "image": "",
+    "image": "./images/004.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -3711,7 +3711,7 @@ window.APP_DATA = {
     "goldProd": 0,
     "attack": 1,
     "health": 24,
-    "image": "",
+    "image": "./images/005.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -3735,7 +3735,7 @@ window.APP_DATA = {
     "goldProd": 0,
     "attack": 2,
     "health": 24,
-    "image": "",
+    "image": "./images/006.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -3759,7 +3759,7 @@ window.APP_DATA = {
     "goldProd": 0,
     "attack": 2,
     "health": 24,
-    "image": "",
+    "image": "./images/007.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
@@ -3783,7 +3783,7 @@ window.APP_DATA = {
     "goldProd": 0,
     "attack": 2,
     "health": 24,
-    "image": "",
+    "image": "./images/008.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
@@ -3804,7 +3804,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/009.png",
     "imageUrl": "",
     "effect": "Whenever a friendly character receives damage, restore 1 Health to it.",
     "effectPl": "Za każdym razem, gdy sojusznicza postać otrzyma obrażenia, przywróć jej 1 pkt. zdrowia."
@@ -3825,7 +3825,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 2,
-    "image": "",
+    "image": "./images/010.png",
     "imageUrl": "",
     "effect": "Your Hero has +2 Attack.",
     "effectPl": "Twój Bohater ma +2 do ataku."
@@ -3846,7 +3846,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 2,
-    "image": "",
+    "image": "./images/011.png",
     "imageUrl": "",
     "effect": "At the start of the round, draw 2 cards.",
     "effectPl": "Na początku rundy dobierz 2 karty."
@@ -3867,7 +3867,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": 2,
-    "image": "",
+    "image": "./images/012.png",
     "imageUrl": "",
     "effect": "Your Hero has +1 Attack and Strike: Stun.",
     "effectPl": "Twój Bohater ma +1 do ataku oraz Uderzenie: Ogłuszenie."
@@ -3888,7 +3888,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/013.png",
     "imageUrl": "",
     "effect": "Whenever you summon an Elf, draw 1 Card.",
     "effectPl": "Za każdym razem, gdy przywołasz Elfa, dobierz 1 kartę."
@@ -3909,7 +3909,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/014.png",
     "imageUrl": "",
     "effect": "Whenever your Hero attacks, restore 3 Health to it and adjacent creatures.",
     "effectPl": "Za każdym razem, gdy twój Bohater atakuje, przywróć mu oraz sąsiadującym istotom 3 pkt. zdrowia."
@@ -3930,7 +3930,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/015.png",
     "imageUrl": "",
     "effect": "Friendly creatures have +1 Attack.",
     "effectPl": "Sojusznicze istoty mają +1 do ataku."
@@ -3951,7 +3951,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/016.png",
     "imageUrl": "",
     "effect": "Gold Production +2",
     "effectPl": "Produkcja złota +2"
@@ -3972,7 +3972,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/017.png",
     "imageUrl": "",
     "effect": "Whenever a friendly Beast receives damage, restore 2 Health to it.",
     "effectPl": "Za każdym razem, gdy sojusznicza Bestia otrzyma obrażenia, przywróć jej 2 pkt. zdrowia."
@@ -3993,7 +3993,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/018.png",
     "imageUrl": "",
     "effect": "Friendly Ranged characters have +1 Attack.",
     "effectPl": "Sojusznicze postacie z Atakiem z dystansu mają +1 do ataku."
@@ -4014,7 +4014,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/019.png",
     "imageUrl": "",
     "effect": "Your Dark spells cost 1 less.Whenever you cast a Dark spell, Shelve 1 card.",
     "effectPl": "Twoje zaklęcia Ciemności kosztują o 1 mniej.Za każdym razem, gdy rzucisz zaklęcie Ciemności, odłóż kartę."
@@ -4035,7 +4035,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/020.png",
     "imageUrl": "",
     "effect": "Whenever you cast a Fire spell, deal 1 damage to 2 different random enemy entities.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie Ognia, zadaj 1 pkt. obrażeń 2 różnym losowym wrogim bytom."
@@ -4056,7 +4056,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 2,
-    "image": "",
+    "image": "./images/021.png",
     "imageUrl": "",
     "effect": "Your Hero has +3 Attack.",
     "effectPl": "Twój Bohater ma +3 do ataku."
@@ -4077,7 +4077,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/022.png",
     "imageUrl": "",
     "effect": "Whenever you summon an Undead creature, give it +2 Attack.",
     "effectPl": "Za każdym razem, gdy przywołasz istotę typu Nieumarły, daj jej +2 do ataku."
@@ -4098,7 +4098,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 2,
-    "image": "",
+    "image": "./images/023.png",
     "imageUrl": "",
     "effect": "Your Hero has Cleave.",
     "effectPl": "Twój Bohater ma Rozpłatanie."
@@ -4119,7 +4119,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/024.png",
     "imageUrl": "",
     "effect": "At the start of the fight, give Holy Shield to your Hero.",
     "effectPl": "Na początku walki daj swojemu Bohaterowi Świętą Tarczę."
@@ -4140,7 +4140,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/025.png",
     "imageUrl": "",
     "effect": "At the end of the round, if you have no cards in hand, Shelve 2 cards.",
     "effectPl": "Na koniec rundy, jeśli nie masz kart na ręce, odłóż 2 karty."
@@ -4161,7 +4161,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 4,
-    "image": "",
+    "image": "./images/026.png",
     "imageUrl": "",
     "effect": "Whenever a non-Necropolis creature dies, summon a Skeleton.",
     "effectPl": "Za każdym razem, gdy zginie istota nienależąca do Nekropolii, przywołaj Szkielet."
@@ -4182,7 +4182,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 4,
-    "image": "",
+    "image": "./images/027.png",
     "imageUrl": "",
     "effect": "Whenever you deal damage to the enemy Hero by card effect, draw 1 card and reduce its cost by 1.",
     "effectPl": "Za każdym razem, gdy zadasz obrażenia wrogiemu Bohaterowi efektem karty, dobierz 1 kartę i zmniejsz jej koszt o 1."
@@ -4203,7 +4203,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 4,
-    "image": "",
+    "image": "./images/028.png",
     "imageUrl": "",
     "effect": "Whenever a friendly creature is summoned, give it Immune to Spells until end of round.",
     "effectPl": "Za każdym razem, gdy przywołana zostanie sojusznicza istota, daj jej Odporność na zaklęcia do końca rundy."
@@ -4224,7 +4224,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/029.png",
     "imageUrl": "",
     "effect": "Earth Spellpower +2.",
     "effectPl": "Moc Zaklęć Ziemi +2."
@@ -4245,7 +4245,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/030.png",
     "imageUrl": "",
     "effect": "Spellpower +1",
     "effectPl": "Moc Zaklęć +1"
@@ -4266,7 +4266,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/031.png",
     "imageUrl": "",
     "effect": "Whenever you summon a creature, give it +2 Health.",
     "effectPl": "Za każdym razem, gdy przywołasz istotę, daj jej +2 do zdrowia."
@@ -4287,7 +4287,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 6,
-    "image": "",
+    "image": "./images/032.png",
     "imageUrl": "",
     "effect": "Whenever a friendly creature attacks, other friendly creatures gain +1 Attack this round.",
     "effectPl": "Za każdym razem, gdy sojusznicza istota atakuje, inne sojusznicze istoty zyskują +1 do ataku w tej rundzie."
@@ -4308,7 +4308,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/033.png",
     "imageUrl": "",
     "effect": "At the start of the fight, the highest-Attack enemy creature can't attack this turn.",
     "effectPl": "Na początku walki wroga istota o najwyższym ataku nie może atakować w tej turze."
@@ -4329,7 +4329,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 4,
-    "image": "",
+    "image": "./images/034.png",
     "imageUrl": "",
     "effect": "Your Hero has Lifeleech.",
     "effectPl": "Twój Bohater ma Wysysanie życia."
@@ -4350,7 +4350,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/035.png",
     "imageUrl": "",
     "effect": "Your Hero has +4 Attack.",
     "effectPl": "Twój Bohater ma +4 do ataku."
@@ -4371,7 +4371,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/036.png",
     "imageUrl": "",
     "effect": "Whenever you summon a Demon, summon a copy of it.",
     "effectPl": "Za każdym razem, gdy przywołasz Demona, przywołaj jego kopię."
@@ -4392,7 +4392,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/037.png",
     "imageUrl": "",
     "effect": "Your hero has Slay: If the target is a creature, summon it.",
     "effectPl": "Twój Bohater ma Uśmiercenie: jeśli celem jest istota, przywołaj ją."
@@ -4413,7 +4413,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/038.png",
     "imageUrl": "",
     "effect": "Whenever you cast a spell, summon a random Elemental based on the cost of that spell.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, przywołaj losowego Żywiołaka na podstawie kosztu tego zaklęcia."
@@ -4434,7 +4434,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 4,
-    "image": "",
+    "image": "./images/039.png",
     "imageUrl": "",
     "effect": "If your Hero has Ranged, it has Double Attack.",
     "effectPl": "Jeśli twój Bohater ma Atak z dystansu, ma również Podwójny atak."
@@ -4457,7 +4457,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/040.png",
     "imageUrl": "",
     "effect": "Reduce the gold production of all cards in your opponent's hand by 1.",
     "effectPl": "Zmniejsz produkcję złota wszystkich kart w ręce przeciwnika o 1."
@@ -4480,7 +4480,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/041.png",
     "imageUrl": "",
     "effect": "Give the Initiative to target Hero.",
     "effectPl": "Daj Inicjatywę wybranemu Bohaterowi."
@@ -4503,7 +4503,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/042.png",
     "imageUrl": "",
     "effect": "Target creature without Fly can't attack this round.",
     "effectPl": "Wybrana istota bez Lotu nie może atakować w tej rundzie."
@@ -4526,7 +4526,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/043.png",
     "imageUrl": "",
     "effect": "Shelve 1 creature card.",
     "effectPl": "Odłóż 1 kartę istoty."
@@ -4549,7 +4549,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/044.png",
     "imageUrl": "",
     "effect": "Restore 3 Health to target character.",
     "effectPl": "Przywróć 3 pkt. zdrowia wybranej postaci."
@@ -4572,7 +4572,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/045.png",
     "imageUrl": "",
     "effect": "Shelve 1 card.",
     "effectPl": "Odłóż 1 kartę."
@@ -4595,7 +4595,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/046.png",
     "imageUrl": "",
     "effect": "Gain 1 XP.",
     "effectPl": "Zyskaj 1 PD."
@@ -4618,7 +4618,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/047.png",
     "imageUrl": "",
     "effect": "Deal 2 damage to target entity.",
     "effectPl": "Zadaj 2 pkt. obrażeń wybranemu bytowi."
@@ -4641,7 +4641,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/048.png",
     "imageUrl": "",
     "effect": "Reduce the cost of all spells in your hand by 1.",
     "effectPl": "Zmniejsz koszt wszystkich zaklęć w swojej ręce o 1."
@@ -4664,7 +4664,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/049.png",
     "imageUrl": "",
     "effect": "Destroy target building or artifact.",
     "effectPl": "Zniszcz wybraną budowlę lub artefakt."
@@ -4687,7 +4687,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/050.png",
     "imageUrl": "",
     "effect": "Draw the top card of your Graveyard.",
     "effectPl": "Dobierz wierzchnią kartę ze swojego cmentarza."
@@ -4710,7 +4710,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/051.png",
     "imageUrl": "",
     "effect": "Shelve 1 artifact card.",
     "effectPl": "Odłóż 1 kartę artefaktu."
@@ -4733,7 +4733,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/052.png",
     "imageUrl": "",
     "effect": "Give +2 Attack to your Hero until end of round.\nGain the Initiative.",
     "effectPl": "Daj swojemu Bohaterowi +2 do ataku do końca rundy.\nZyskaj Inicjatywę."
@@ -4756,7 +4756,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/053.png",
     "imageUrl": "",
     "effect": "Summon a copy of target friendly creature.",
     "effectPl": "Przywołaj kopię wybranej sojuszniczej istoty."
@@ -4779,7 +4779,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/054.png",
     "imageUrl": "",
     "effect": "Target friendly creature deals damage to all enemy entities equal to its Attack, then destroy it.",
     "effectPl": "Wybrana sojusznicza istota zadaje wszystkim wrogim bytom obrażenia równe swojemu atakowi, a następnie zostaje zniszczona."
@@ -4802,7 +4802,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/055.png",
     "imageUrl": "",
     "effect": "Deal 1 damage to target creature. It gains +2 Attack until end of round.",
     "effectPl": "Zadaj 1 pkt. obrażeń wybranej istocie. Zyskuje ona +2 do ataku do końca rundy."
@@ -4825,7 +4825,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/056.png",
     "imageUrl": "",
     "effect": "Deal 1 damage to target entity.",
     "effectPl": "Zadaj 1 pkt. obrażeń wybranemu bytowi."
@@ -4848,7 +4848,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/057.png",
     "imageUrl": "",
     "effect": "Stun target character.",
     "effectPl": "Ogłusz wybraną postać."
@@ -4871,7 +4871,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/058.png",
     "imageUrl": "",
     "effect": "Give +2/+1 to target creature.",
     "effectPl": "Daj +2/+1 wybranej istocie."
@@ -4894,7 +4894,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/059.png",
     "imageUrl": "",
     "effect": "Deal 1 damage to target entity and adjacent entities.",
     "effectPl": "Zadaj 1 pkt. obrażeń wybranemu bytowi i sąsiadującym bytom."
@@ -4917,7 +4917,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/060.png",
     "imageUrl": "",
     "effect": "Deal 5 damage to target creature without Fly.",
     "effectPl": "Zadaj 5 pkt. obrażeń wybranej istocie bez Lotu."
@@ -4940,7 +4940,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/061.png",
     "imageUrl": "",
     "effect": "Deal 1 damage 6 times randomly split among all entities.",
     "effectPl": "Zadaj 1 pkt. obrażeń 6 razy, losowo rozdzielonych między wszystkie byty."
@@ -4963,7 +4963,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/062.png",
     "imageUrl": "",
     "effect": "Give Cleave to target Creature. Set its Health to 1.",
     "effectPl": "Daj Rozpłatanie wybranej istocie. Ustaw jej zdrowie na 1."
@@ -4986,7 +4986,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/063.png",
     "imageUrl": "",
     "effect": "Deal 4 damage to the enemy Hero.",
     "effectPl": "Zadaj 4 pkt. obrażeń wrogiemu Bohaterowi."
@@ -5009,7 +5009,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/064.png",
     "imageUrl": "",
     "effect": "Deal 4 damage to target entity and 1 damage to adjacent entities.",
     "effectPl": "Zadaj 4 pkt. obrażeń wybranemu bytowi i 1 pkt. obrażeń sąsiadującym bytom."
@@ -5032,7 +5032,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/065.png",
     "imageUrl": "",
     "effect": "Deal 6 damage to all entities.",
     "effectPl": "Zadaj 6 pkt. obrażeń wszystkim bytom."
@@ -5055,7 +5055,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/066.png",
     "imageUrl": "",
     "effect": "Target creature deals damage to adjacent entities equal to its Attack.",
     "effectPl": "Wybrana istota zadaje sąsiadującym bytom obrażenia równe swojemu atakowi."
@@ -5078,7 +5078,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/067.png",
     "imageUrl": "",
     "effect": "Deal 1 damage to target creature for each spell in your Graveyard",
     "effectPl": "Zadaj 1 pkt. obrażeń wybranej istocie za każde zaklęcie na twoim cmentarzu."
@@ -5101,7 +5101,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/068.png",
     "imageUrl": "",
     "effect": "Set target creature's Attack to 1 until end of round.",
     "effectPl": "Ustaw atak wybranej istoty na 1 do końca rundy."
@@ -5124,7 +5124,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/069.png",
     "imageUrl": "",
     "effect": "Destroy target creature that costs 3 or less.",
     "effectPl": "Zniszcz wybraną istotę o koszcie 3 lub mniejszym."
@@ -5147,7 +5147,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/070.png",
     "imageUrl": "",
     "effect": "Destroy target friendly creature to draw 2 cards.",
     "effectPl": "Zniszcz wybraną sojuszniczą istotę, aby dobrać 2 karty."
@@ -5170,7 +5170,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/071.png",
     "imageUrl": "",
     "effect": "Target a friendly creature. Destroy it and a random enemy creature of equal cost or less.",
     "effectPl": "Wybierz sojuszniczą istotę. Zniszcz ją oraz losową wrogą istotę o równym lub mniejszym koszcie."
@@ -5193,7 +5193,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/072.png",
     "imageUrl": "",
     "effect": "Summon 3 Undead that cost 2 or less at random from your Graveyard.",
     "effectPl": "Przywołaj 3 losowych Nieumarłych o koszcie 2 lub mniejszym ze swojego cmentarza."
@@ -5216,7 +5216,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/073.png",
     "imageUrl": "",
     "effect": "Set all enemy creatures' Attack to 1 until end of round.",
     "effectPl": "Ustaw atak wszystkich wrogich istot na 1 do końca rundy."
@@ -5239,7 +5239,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/074.png",
     "imageUrl": "",
     "effect": "Summon a copy of target creature. Set its Health to 1.",
     "effectPl": "Przywołaj kopię wybranej istoty. Ustaw jej zdrowie na 1."
@@ -5262,7 +5262,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/075.png",
     "imageUrl": "",
     "effect": "Summon a copy of target enemy creature.",
     "effectPl": "Przywołaj kopię wybranej wrogiej istoty."
@@ -5285,7 +5285,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/076.png",
     "imageUrl": "",
     "effect": "Summon a Lingering Ghost for each creature in your Graveyard.",
     "effectPl": "Przywołaj Zwlekającego Ducha za każdą istotę na twoim cmentarzu."
@@ -5308,7 +5308,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/077.png",
     "imageUrl": "",
     "effect": "Deal 2 damage to all enemy characters. Restore that much Health to your Hero.",
     "effectPl": "Zadaj 2 pkt. obrażeń wszystkim wrogim postaciom. Przywróć swojemu Bohaterowi tyle samo zdrowia."
@@ -5331,7 +5331,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/078.png",
     "imageUrl": "",
     "effect": "Give +3 Attack to target character until end of round.",
     "effectPl": "Daj wybranej postaci +3 do ataku do końca rundy."
@@ -5354,7 +5354,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/079.png",
     "imageUrl": "",
     "effect": "Give +1/+3 to target creature.",
     "effectPl": "Daj +1/+3 wybranej istocie."
@@ -5375,7 +5375,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 7,
-    "image": "",
+    "image": "./images/200.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Give Holy Shield to your Hero.",
     "effectPl": "Lot\nRozmieszczenie: przyznaje Świętą Tarczę twojemu Bohaterowi."
@@ -5398,7 +5398,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/081.png",
     "imageUrl": "",
     "effect": "Give Protector to your Hero until end of round.",
     "effectPl": "Daj swojemu Bohaterowi Obrońcę do końca rundy."
@@ -5421,7 +5421,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/082.png",
     "imageUrl": "",
     "effect": "Restore 3 Health to target friendly character. Then chain to two other characters, restoring 2 and 1 Health.",
     "effectPl": "Przywróć 3 pkt. zdrowia wybranej sojuszniczej postaci. Następnie przeskocz na dwie inne postacie, przywracając 2 i 1 pkt. zdrowia."
@@ -5444,7 +5444,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/083.png",
     "imageUrl": "",
     "effect": "Give +1/+1 to your creatures.",
     "effectPl": "Daj +1/+1 swoim istotom."
@@ -5467,7 +5467,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/084.png",
     "imageUrl": "",
     "effect": "Give +1/+1 to target friendly creature for each friendly Human on the board.",
     "effectPl": "Daj +1/+1 wybranej sojuszniczej istocie za każdego sojuszniczego Człowieka na planszy."
@@ -5490,7 +5490,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/085.png",
     "imageUrl": "",
     "effect": "Deal 3 damage to enemy Hero and adjacent creatures.",
     "effectPl": "Zadaj 3 pkt. obrażeń wrogiemu Bohaterowi i sąsiadującym istotom."
@@ -5513,7 +5513,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/086.png",
     "imageUrl": "",
     "effect": "Restore 10 Health to target character and give it Holy shield.",
     "effectPl": "Przywróć 10 pkt. zdrowia wybranej postaci i daj jej Świętą Tarczę."
@@ -5536,7 +5536,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/087.png",
     "imageUrl": "",
     "effect": "Summon the last friendly creature that died.",
     "effectPl": "Przywołaj ostatnią sojuszniczą istotę, która zginęła."
@@ -5559,7 +5559,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/088.png",
     "imageUrl": "",
     "effect": "Give target damaged friendly creature +7/+7.",
     "effectPl": "Daj wybranej rannej sojuszniczej istocie +7/+7."
@@ -5582,7 +5582,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/089.png",
     "imageUrl": "",
     "effect": "Give Ranged to target creature.",
     "effectPl": "Daj Atak z dystansu wybranej istocie."
@@ -5605,7 +5605,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/090.png",
     "imageUrl": "",
     "effect": "Give -2 Attack to all enemy Ranged characters until end of round.",
     "effectPl": "Daj wszystkim wrogim postaciom z Atakiem z dystansu -2 do ataku do końca rundy."
@@ -5628,7 +5628,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/091.png",
     "imageUrl": "",
     "effect": "Destroy target creature with Fly.",
     "effectPl": "Zniszcz wybraną istotę z Lotem."
@@ -5651,7 +5651,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/092.png",
     "imageUrl": "",
     "effect": "Deal 3 damage to target entity.",
     "effectPl": "Zadaj 3 pkt. obrażeń wybranemu bytowi."
@@ -5674,7 +5674,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/093.png",
     "imageUrl": "",
     "effect": "Return target creature to its owner's hand.",
     "effectPl": "Zwróć wybraną istotę na rękę jej właściciela."
@@ -5697,7 +5697,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/094.png",
     "imageUrl": "",
     "effect": "Give Double Attack to target creature.",
     "effectPl": "Daj Podwójny atak wybranej istocie."
@@ -5720,7 +5720,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/095.png",
     "imageUrl": "",
     "effect": "Stun target character and adjacent characters.",
     "effectPl": "Ogłusz wybraną postać i sąsiadujące postacie."
@@ -5743,7 +5743,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/096.png",
     "imageUrl": "",
     "effect": "Deal 3 damage to target entity and adjacent entities.",
     "effectPl": "Zadaj 3 pkt. obrażeń wybranemu bytowi i sąsiadującym bytom."
@@ -5766,7 +5766,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/097.png",
     "imageUrl": "",
     "effect": "Deal 5 damage to target entity. Then chain to two other entities, dealing 4 and 3 damage.",
     "effectPl": "Zadaj 5 pkt. obrażeń wybranemu bytowi. Następnie przeskocz na dwa inne byty, zadając 4 i 3 pkt. obrażeń."
@@ -5789,7 +5789,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/098.png",
     "imageUrl": "",
     "effect": "Spend all your Gold. Summon a random Creature with a cost based on Gold spent.",
     "effectPl": "Wydaj całe swoje złoto. Przywołaj losową Istotę o koszcie zależnym od wydanego złota."
@@ -5812,7 +5812,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/099.png",
     "imageUrl": "",
     "effect": "Give Immune to Spells to target character this round.",
     "effectPl": "Daj Odporność na zaklęcia wybranej postaci w tej rundzie."
@@ -5835,7 +5835,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/100.png",
     "imageUrl": "",
     "effect": "Draw 1 card. Draw a random Might spell from your Graveyard.",
     "effectPl": "Dobierz 1 kartę. Dobierz losowe zaklęcie Potęgi ze swojego cmentarza."
@@ -5858,7 +5858,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/101.png",
     "imageUrl": "",
     "effect": "Dispel target creature.",
     "effectPl": "Rozprosz efekty wybranej istoty."
@@ -5881,7 +5881,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/102.png",
     "imageUrl": "",
     "effect": "Target creature can't attack this round.",
     "effectPl": "Wybrana istota nie może atakować w tej rundzie."
@@ -5904,7 +5904,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/103.png",
     "imageUrl": "",
     "effect": "Dispel target enemy creature. All effects dispelled this way goes to a random friendly creature.",
     "effectPl": "Rozprosz efekty wybranej wrogiej istoty. Wszystkie rozproszone w ten sposób efekty trafiają do losowej sojuszniczej istoty."
@@ -5927,7 +5927,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/104.png",
     "imageUrl": "",
     "effect": "Banish target creature.",
     "effectPl": "Wygnaj wybraną istotę."
@@ -5950,7 +5950,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/105.png",
     "imageUrl": "",
     "effect": "Enemy creatures can't attack until end of round.",
     "effectPl": "Wrogie istoty nie mogą atakować do końca rundy."
@@ -5973,7 +5973,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/106.png",
     "imageUrl": "",
     "effect": "Deal 10 damage to target entity.",
     "effectPl": "Zadaj 10 pkt. obrażeń wybranemu bytowi."
@@ -5996,7 +5996,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/107.png",
     "imageUrl": "",
     "effect": "Restore 2 Health to target character.",
     "effectPl": "Przywróć 2 pkt. zdrowia wybranej postaci."
@@ -6019,7 +6019,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/108.png",
     "imageUrl": "",
     "effect": "Deal 1 damage to target creature. If it has Fly, it can't attack this round.",
     "effectPl": "Zadaj 1 pkt. obrażeń wybranej istocie. Jeśli ma Lot, nie może atakować w tej rundzie."
@@ -6042,7 +6042,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/109.png",
     "imageUrl": "",
     "effect": "Give +4 Health to target creature.",
     "effectPl": "Daj +4 do zdrowia wybranej istocie."
@@ -6065,7 +6065,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/110.png",
     "imageUrl": "",
     "effect": "Summon 2 Rock Wall that can't attack for your opponent.",
     "effectPl": "Przywołaj 2 Skalne Mury, które nie mogą atakować, dla przeciwnika."
@@ -6088,7 +6088,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/111.png",
     "imageUrl": "",
     "effect": "Your Hero gains +2 Health.",
     "effectPl": "Twój Bohater zyskuje +2 do zdrowia."
@@ -6111,7 +6111,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/112.png",
     "imageUrl": "",
     "effect": "Destroy target building, deal 2 damage to adjacent entities.",
     "effectPl": "Zniszcz wybraną budowlę i zadaj 2 pkt. obrażeń sąsiadującym bytom."
@@ -6134,7 +6134,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/113.png",
     "imageUrl": "",
     "effect": "Give Protector and Can't Attack to target creature.",
     "effectPl": "Daj Obrońcę i brak możliwości ataku wybranej istocie."
@@ -6157,7 +6157,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/114.png",
     "imageUrl": "",
     "effect": "Set target Creature's Health to 1.",
     "effectPl": "Ustaw zdrowie wybranej istoty na 1."
@@ -6180,7 +6180,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/115.png",
     "imageUrl": "",
     "effect": "Deal 1 damage to all non-Flying enemy entities.",
     "effectPl": "Zadaj 1 pkt. obrażeń wszystkim wrogim bytom bez Lotu."
@@ -6203,7 +6203,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/116.png",
     "imageUrl": "",
     "effect": "Stun target creature. Create a Wasp Swarm in your hand.",
     "effectPl": "Ogłusz wybraną istotę.Stwórz w ręce Rój Os."
@@ -6226,7 +6226,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/117.png",
     "imageUrl": "",
     "effect": "Restore 4 Health to target character and adjacent characters.",
     "effectPl": "Przywróć 4 pkt. zdrowia wybranej postaci i sąsiadującym postaciom."
@@ -6249,7 +6249,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/118.png",
     "imageUrl": "",
     "effect": "Summon 2 Dire Wolves. Give +1/+1 to all friendly Beasts.",
     "effectPl": "Przywołaj 2 Olbrzymie Wilki. Daj +1/+1 wszystkim sojuszniczym Bestiom."
@@ -6272,7 +6272,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/119.png",
     "imageUrl": "",
     "effect": "Double the attack value of friendly creatures until end of round.",
     "effectPl": "Podwój wartość ataku sojuszniczych istot do końca rundy."
@@ -6295,7 +6295,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": null,
-    "image": "",
+    "image": "./images/120.png",
     "imageUrl": "",
     "effect": "Target enemy creature can't attack this round. Chain to 2 other characters.",
     "effectPl": "Wybrana wroga istota nie może atakować w tej rundzie. Przeskakuje na 2 inne postacie."
@@ -6316,7 +6316,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/121.png",
     "imageUrl": "",
     "effect": "Activate: Your hero has +3 Attack until end of round.",
     "effectPl": "Aktywacja: twój Bohater ma +3 do ataku do końca rundy."
@@ -6337,7 +6337,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/122.png",
     "imageUrl": "",
     "effect": "Activate: Restore 3 Health to target character.",
     "effectPl": "Aktywacja: przywróć 3 pkt. zdrowia wybranej postaci."
@@ -6358,7 +6358,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/123.png",
     "imageUrl": "",
     "effect": "Activate: Summon a copy of target friendly Human with cost 3 or less.",
     "effectPl": "Aktywacja: przywołaj kopię wybranego sojuszniczego Człowieka o koszcie 3 lub mniejszym."
@@ -6379,7 +6379,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 6,
-    "image": "",
+    "image": "./images/124.png",
     "imageUrl": "",
     "effect": "Activate: Reduce the cost of all friendly Angels by 1 for the rest of this game.",
     "effectPl": "Aktywacja: zmniejsz koszt wszystkich sojuszniczych Aniołów o 1 do końca tej gry."
@@ -6400,7 +6400,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 6,
-    "image": "",
+    "image": "./images/125.png",
     "imageUrl": "",
     "effect": "Gold Production +1. Activate: Increase this building Gold Production by 1.",
     "effectPl": "Produkcja złota +1. Aktywacja: zwiększ Produkcję złota tej budowli o 1."
@@ -6421,7 +6421,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/126.png",
     "imageUrl": "",
     "effect": "Activate: Summon a random creature that cost 3 or less from your Graveyard.",
     "effectPl": "Aktywacja: przywołaj losową istotę o koszcie 3 lub mniejszym ze swojego cmentarza."
@@ -6442,7 +6442,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 7,
-    "image": "",
+    "image": "./images/127.png",
     "imageUrl": "",
     "effect": "Activate: Deal 1 damage to the opponent hero and adjacent entities for each creature card in your graveyard. Then, Banish those cards.",
     "effectPl": "Aktywacja: zadaj 1 pkt. obrażeń bohaterowi przeciwnika i sąsiadującym bytom za każdą kartę istoty na twoim cmentarzu. Następnie wygnaj te karty."
@@ -6463,7 +6463,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 6,
-    "image": "",
+    "image": "./images/128.png",
     "imageUrl": "",
     "effect": "Activate: Give +2/+2 to target friendly Vampire.",
     "effectPl": "Aktywacja: daj wybranemu sojuszniczemu Wampirowi +2/+2."
@@ -6484,7 +6484,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/129.png",
     "imageUrl": "",
     "effect": "Activate: Destroy a random creature for both players.",
     "effectPl": "Aktywacja: zniszcz losową istotę u obu graczy."
@@ -6505,7 +6505,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 8,
-    "image": "",
+    "image": "./images/130.png",
     "imageUrl": "",
     "effect": "Activate: Summon a random Spider.",
     "effectPl": "Aktywacja: przywołaj losowego Pająka."
@@ -6526,7 +6526,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 4,
-    "image": "",
+    "image": "./images/131.png",
     "imageUrl": "",
     "effect": "Activate: Deal 1 damage to your Hero, give it +1 Attack.",
     "effectPl": "Aktywacja: zadaj 1 pkt. obrażeń swojemu Bohaterowi i daj mu +1 do ataku."
@@ -6547,7 +6547,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/132.png",
     "imageUrl": "",
     "effect": "Activate: Draw 1 card, then if you have less cards in hand than your opponent, increase the cost of their spells by 2.",
     "effectPl": "Aktywacja: dobierz 1 kartę, a jeśli masz mniej kart na ręce niż przeciwnik, zwiększ koszt jego zaklęć o 2."
@@ -6568,7 +6568,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 8,
-    "image": "",
+    "image": "./images/133.png",
     "imageUrl": "",
     "effect": "Activate: Add a random Fire spell to your hand. Deal 2 damage to your Hero.",
     "effectPl": "Aktywacja: dodaj losowe zaklęcie Ognia do ręki. Zadaj 2 pkt. obrażeń swojemu Bohaterowi."
@@ -6589,7 +6589,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 4,
-    "image": "",
+    "image": "./images/134.png",
     "imageUrl": "",
     "effect": "Activate: Summon 2 Breeder Larva.",
     "effectPl": "Aktywacja: przywołaj 2 Larwy Reproduktora."
@@ -6610,7 +6610,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/135.png",
     "imageUrl": "",
     "effect": "Activate: Set both heroes' health to the lower of the two.",
     "effectPl": "Aktywacja: ustaw zdrowie obu bohaterów na niższą z tych wartości."
@@ -6631,7 +6631,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/136.png",
     "imageUrl": "",
     "effect": "Activate: Spellpower +2 until end of round.",
     "effectPl": "Aktywacja: Moc Zaklęć +2 do końca rundy."
@@ -6652,7 +6652,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/137.png",
     "imageUrl": "",
     "effect": "Fly\nActivate: Add a random Wizard to your Shelve.",
     "effectPl": "Lot\nAktywacja: dodaj losowego Czarodzieja."
@@ -6673,7 +6673,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/138.png",
     "imageUrl": "",
     "effect": "Activate: Destroy target friendly artifact. Summon a random Construct.",
     "effectPl": "Aktywacja: zniszcz wybrany sojuszniczy artefakt. Przywołaj losowy Konstrukt."
@@ -6694,7 +6694,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/139.png",
     "imageUrl": "",
     "effect": "Deploy & Activate: Create 1 Forgotten Spell in your hand.",
     "effectPl": "Rozstawienie i Aktywacja: stwórz w ręce 1 Zapomniane Zaklęcie."
@@ -6715,7 +6715,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/140.png",
     "imageUrl": "",
     "effect": "Fly\nActivate: Deal 1 damage to target creature. Then chain to two other creatures, dealing 2 and 3 damage.",
     "effectPl": "Lot\nAktywacja: zadaj 1 pkt. obrażeń wybranej istocie. Następnie przeskocz na dwie inne istoty, zadając 2 i 3 pkt. obrażeń."
@@ -6736,7 +6736,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/141.png",
     "imageUrl": "",
     "effect": "Activate: Give +2 Attack to target creature.",
     "effectPl": "Aktywacja: daj wybranej istocie +2 do ataku."
@@ -6757,7 +6757,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 4,
-    "image": "",
+    "image": "./images/142.png",
     "imageUrl": "",
     "effect": "Activate: Destroy all damaged enemy creatures.",
     "effectPl": "Aktywacja: zniszcz wszystkie ranne wrogie istoty."
@@ -6778,7 +6778,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 6,
-    "image": "",
+    "image": "./images/143.png",
     "imageUrl": "",
     "effect": "Deploy & Activate: Highest-Attack creatures of both sides deal damage to each other.",
     "effectPl": "Rozstawienie i Aktywacja: istoty o najwyższym ataku po obu stronach zadają sobie nawzajem obrażenia."
@@ -6799,7 +6799,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 6,
-    "image": "",
+    "image": "./images/144.png",
     "imageUrl": "",
     "effect": "Activate: Shelve an Orc.",
     "effectPl": "Aktywacja: odłóż Orka."
@@ -6820,7 +6820,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 6,
-    "image": "",
+    "image": "./images/145.png",
     "imageUrl": "",
     "effect": "Activate: Summon a random Neutral Creature with a cost based on your opponent's Gold.",
     "effectPl": "Aktywacja: przywołaj losową Neutralną Istotę o koszcie zależnym od złota przeciwnika."
@@ -6841,7 +6841,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 4,
-    "image": "",
+    "image": "./images/146.png",
     "imageUrl": "",
     "effect": "Activate: Give the Initiative to target Hero.",
     "effectPl": "Aktywacja: daj Inicjatywę wybranemu Bohaterowi."
@@ -6862,7 +6862,7 @@ window.APP_DATA = {
     "goldProd": 3,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/147.png",
     "imageUrl": "",
     "effect": "Activate: Gain 4 Gold.",
     "effectPl": "Aktywacja: zyskaj 4 szt. złota."
@@ -6883,7 +6883,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 6,
-    "image": "",
+    "image": "./images/148.png",
     "imageUrl": "",
     "effect": "Deploy & Activate: Give Stealth to all friendly creatures.",
     "effectPl": "Rozstawienie i Aktywacja: daj Ukrycie wszystkim sojuszniczym istotom."
@@ -6904,7 +6904,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 5,
-    "image": "",
+    "image": "./images/149.png",
     "imageUrl": "",
     "effect": "Activate: Deal 4 damage to target creature or building.",
     "effectPl": "Aktywacja: zadaj 4 pkt. obrażeń wybranej istocie lub budowli."
@@ -6925,7 +6925,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 6,
-    "image": "",
+    "image": "./images/150.png",
     "imageUrl": "",
     "effect": "Activate: Return target friendly creature to your hand.",
     "effectPl": "Aktywacja: zwróć wybraną sojuszniczą istotę na rękę."
@@ -6946,7 +6946,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/151.png",
     "imageUrl": "",
     "effect": "Adjacent characters have +1 Attack.\nActivate: Increase this bonus by 1 until end of round.",
     "effectPl": "Sąsiadujące postacie mają +1 do ataku.\nAktywacja: zwiększ ten bonus o 1 do końca rundy."
@@ -6967,7 +6967,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/152.png",
     "imageUrl": "",
     "effect": "Deploy & Activate: Give Protector to adjacent creatures.",
     "effectPl": "Rozstawienie i Aktywacja: daj Obrońcę sąsiadującym istotom."
@@ -6988,7 +6988,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 4,
-    "image": "",
+    "image": "./images/153.png",
     "imageUrl": "",
     "effect": "Activate: Shelve 1 card.",
     "effectPl": "Aktywacja: odłóż 1 kartę."
@@ -7009,7 +7009,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 8,
-    "image": "",
+    "image": "./images/154.png",
     "imageUrl": "",
     "effect": "Activate: Target Creature cannot attack this round.",
     "effectPl": "Aktywacja: wybrana istota nie może atakować w tej rundzie."
@@ -7030,7 +7030,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/155.png",
     "imageUrl": "",
     "effect": "Deploy & Activate: Give +2 Health to adjacent characters.",
     "effectPl": "Rozstawienie i Aktywacja: daj +2 do zdrowia sąsiadującym postaciom."
@@ -7051,7 +7051,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 6,
-    "image": "",
+    "image": "./images/156.png",
     "imageUrl": "",
     "effect": "Activate: Give +1/+1 to your Hero.",
     "effectPl": "Aktywacja: daj swojemu Bohaterowi +1/+1."
@@ -7072,7 +7072,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": null,
     "health": 3,
-    "image": "",
+    "image": "./images/157.png",
     "imageUrl": "",
     "effect": "Adjacent characters have Immune to Spells.\nActivate: Destroy this building and make the bonus permanent.",
     "effectPl": "Sąsiadujące postacie mają Odporność na zaklęcia.\nAktywacja: zniszcz tę budowlę i spraw, by bonus był stały."
@@ -7093,7 +7093,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/158.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -7114,7 +7114,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/159.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -7135,7 +7135,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/160.png",
     "imageUrl": "",
     "effect": "Deploy: Give +1/+1 to the next 2 creatures you draw.",
     "effectPl": "Rozmieszczenie: dodajesz +1/+1 następnym 2 istotom, które dobierzesz."
@@ -7156,7 +7156,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/161.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -7177,7 +7177,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/162.png",
     "imageUrl": "",
     "effect": "Deploy: Restore 3 Health to target character.",
     "effectPl": "Rozmieszczenie: przywracasz 3 pkt zdrowia wybranej postaci."
@@ -7198,7 +7198,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/163.png",
     "imageUrl": "",
     "effect": "Protector \nHoly Shield",
     "effectPl": "Obrońca \nŚwięta Tarcza"
@@ -7219,7 +7219,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 12,
     "health": 12,
-    "image": "",
+    "image": "./images/202.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Restore 3 Health to friendly characters.",
     "effectPl": "Lot\nRozmieszczenie: przywracasz 3 pkt. zdrowia sojuszniczym postaciom."
@@ -7240,7 +7240,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 7,
     "health": 7,
-    "image": "",
+    "image": "./images/203.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Give +7/+7 to your Hero.",
     "effectPl": "Lot\nRozmieszczenie: przyznaje +7/+7 twojemu Bohaterowi."
@@ -7261,7 +7261,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/204.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -7282,7 +7282,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/205.png",
     "imageUrl": "",
     "effect": "Fly",
     "effectPl": "Lot"
@@ -7303,7 +7303,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/206.png",
     "imageUrl": "",
     "effect": "Protector",
     "effectPl": "Obrońca"
@@ -7324,7 +7324,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/207.png",
     "imageUrl": "",
     "effect": "Death: Reduce the cost of a random Vampire in your hand by 2.",
     "effectPl": "Śmierć: Zmniejsza koszt losowego wampira w twojej ręce o 2."
@@ -7345,7 +7345,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/208.png",
     "imageUrl": "",
     "effect": "Enemy Hero has -1 Attack.",
     "effectPl": "Wrogi Bohater traci 1 do ataku."
@@ -7366,7 +7366,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/209.png",
     "imageUrl": "",
     "effect": "Lifeleech",
     "effectPl": "Wysysanie życia"
@@ -7387,7 +7387,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/210.png",
     "imageUrl": "",
     "effect": "Deploy: Give -2 Attack to a random enemy creature.",
     "effectPl": "Rozmieszczenie: odbiera -2 pkt. ataku losowej istocie przeciwnika."
@@ -7408,7 +7408,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 1,
-    "image": "",
+    "image": "./images/211.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -7429,7 +7429,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/212.png",
     "imageUrl": "",
     "effect": "Enemy creatures have -1 Attack.",
     "effectPl": "Istoty przeciwnika tracą 1 pkt. ataku."
@@ -7450,7 +7450,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/213.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -7471,7 +7471,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/214.png",
     "imageUrl": "",
     "effect": "Death: Stun a random enemy character.",
     "effectPl": "Śmierć: ogłuszenie losowej postaci przeciwnika."
@@ -7492,7 +7492,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/215.png",
     "imageUrl": "",
     "effect": "Death: This creature is revived next turn.\nDeploy: Gain +1 Attack for each time a friendly Living Nightmare has died this game.",
     "effectPl": "Śmierć: ta istota zostaje wskrzeszona w następnej turze.\nRozmieszczenie: zyskujesz +1 do ataku za każdy raz, gdy w tej rozgrywce zginie sojuszniczy Żywy Koszmar."
@@ -7513,7 +7513,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/216.png",
     "imageUrl": "",
     "effect": "Whenever your opponent summons a creature with Fly, Stun it.",
     "effectPl": "Za każdym razem, gdy przeciwnik przywoła istotę z umiejętnością Lotu, ogłuszasz ją."
@@ -7534,7 +7534,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/217.png",
     "imageUrl": "",
     "effect": "Deploy: Summon a random creature that costs 2 or less from your Graveyard.",
     "effectPl": "Rozmieszczenie: ze swojego cmentarza przywołujesz losową istotę, której koszt przywołania wynosi maksymalnie 2."
@@ -7555,7 +7555,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/218.png",
     "imageUrl": "",
     "effect": "Your Undead creatures cost 1 less.",
     "effectPl": "Zmniejsza koszt twoich nieumarłych o 1."
@@ -7576,7 +7576,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/219.png",
     "imageUrl": "",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
@@ -7597,7 +7597,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/220.png",
     "imageUrl": "",
     "effect": "Whenever a creature dies, gain +1 Attack.",
     "effectPl": "Za każdą śmierć istoty zyskujesz +1 do ataku."
@@ -7618,7 +7618,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/221.png",
     "imageUrl": "",
     "effect": "Death: Summon a Rotting Zombie.",
     "effectPl": "Śmierć: przywołuje Gnijącego Zombie."
@@ -7639,7 +7639,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/222.png",
     "imageUrl": "",
     "effect": "Whenever your opponent summons a creature, deal 1 damage to it.",
     "effectPl": "Za każdym razem, gdy przeciwnik przywoła istotę, zadajesz jej 1 pkt. obrażeń."
@@ -7660,7 +7660,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/223.png",
     "imageUrl": "",
     "effect": "Deploy: Stun a random enemy creature.",
     "effectPl": "Rozmieszczenie: ogłuszenie losowej istoty wroga."
@@ -7681,7 +7681,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/224.png",
     "imageUrl": "",
     "effect": "Deploy: Summon 2 Skeletons.",
     "effectPl": "Rozmieszczenie: przywołujesz 2 szkielety."
@@ -7702,7 +7702,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/225.png",
     "imageUrl": "",
     "effect": "Death: Summon 2 random Undead that cost 2.",
     "effectPl": "Śmierć: przywołuje 2 losowych nieumarłych, których koszt przywołania wynosi 2."
@@ -7723,7 +7723,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/226.png",
     "imageUrl": "",
     "effect": "Whenever a friendly creature dies, Shelve 1 card.",
     "effectPl": "Za każdym razem, gdy sojusznicza istota zginie, odkładasz 1 kartę."
@@ -7744,7 +7744,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/227.png",
     "imageUrl": "",
     "effect": "Fly",
     "effectPl": "Lot"
@@ -7765,7 +7765,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/228.png",
     "imageUrl": "",
     "effect": "Protector",
     "effectPl": "Obrońca"
@@ -7786,7 +7786,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/229.png",
     "imageUrl": "",
     "effect": "Fly\nStrike: Stun",
     "effectPl": "Lot\nUderzenie: ogłuszenie"
@@ -7807,7 +7807,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 8,
-    "image": "",
+    "image": "./images/230.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -7828,7 +7828,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/231.png",
     "imageUrl": "",
     "effect": "Deploy: Summon a Skeleton. It gains +1/+1 for each Skeleton in your Graveyard.",
     "effectPl": "Rozmieszczenie: przywołujesz Szkielet. Zyskuje on +1/+1 za każdy Szkielet na twoim cmentarzu."
@@ -7849,7 +7849,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/232.png",
     "imageUrl": "",
     "effect": "Ranged\nSlay: Gain +2/+2.",
     "effectPl": "Atak z dystansu\nUśmiercenie: zyskujesz +2/+2."
@@ -7870,7 +7870,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/233.png",
     "imageUrl": "",
     "effect": "Deploy: Destroy target enemy creature.",
     "effectPl": "Rozmieszczenie: niszczysz wybraną istotę wroga."
@@ -7891,7 +7891,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/234.png",
     "imageUrl": "",
     "effect": "Fly\nLifeleech\nImmune to Retaliation",
     "effectPl": "Lot\nWysysanie życia\nOdporność na kontratak"
@@ -7912,7 +7912,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/235.png",
     "imageUrl": "",
     "effect": "Ranged\nCleave",
     "effectPl": "Atak z dystansu\nRozpłatanie"
@@ -7933,7 +7933,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 5,
-    "image": "",
+    "image": "./images/236.png",
     "imageUrl": "",
     "effect": "Death: This creature is revived Stunned, or Banish it if it already died this round.",
     "effectPl": "Śmierć: ożywiona istota jest ogłuszona lub zostaje przepędzona, jeżeli już zginęła w tej rundzie."
@@ -7954,7 +7954,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/237.png",
     "imageUrl": "",
     "effect": "Deploy: Destroy target friendly creature with cost 5 or less, then revive it.",
     "effectPl": "Rozmieszczenie: niszczysz wybraną sojuszniczą istotę o koszcie 5 lub mniejszym, a następnie ją wskrzeszasz."
@@ -7975,7 +7975,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 7,
     "health": 5,
-    "image": "",
+    "image": "./images/238.png",
     "imageUrl": "",
     "effect": "Fly\nStrike: Stun",
     "effectPl": "Lot\nUderzenie: ogłuszenie"
@@ -7996,7 +7996,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 8,
-    "image": "",
+    "image": "./images/239.png",
     "imageUrl": "",
     "effect": "Double Attack\nWhenever a spell is cast, gain +1 Attack.",
     "effectPl": "Podwójny atak\nZa każdym razem, gdy rzucane jest zaklęcie, zyskujesz +1 do ataku."
@@ -8017,7 +8017,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 6,
-    "image": "",
+    "image": "./images/240.png",
     "imageUrl": "",
     "effect": "After each of your combat turn, give -1 Attack and deal 1 damage to all non-Undead creatures.",
     "effectPl": "Po każdej turze starcia wszystkie istoty niebędące nieumarłymi tracą 1 pkt. ataku i odnoszą 1 pkt. obrażeń."
@@ -8038,7 +8038,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 7,
-    "image": "",
+    "image": "./images/241.png",
     "imageUrl": "",
     "effect": "Enemy creatures have -1 Attack.",
     "effectPl": "Istoty przeciwnika tracą 1 pkt. ataku."
@@ -8059,7 +8059,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 0,
     "health": 8,
-    "image": "",
+    "image": "./images/242.png",
     "imageUrl": "",
     "effect": "Protector\nDeploy: Gain +1 Attack for each creature in your Graveyard.",
     "effectPl": "Obrońca\nRozmieszczenie: zyskujesz +1 do ataku za każdą istotę na swoim cmentarzu."
@@ -8080,7 +8080,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 6,
-    "image": "",
+    "image": "./images/243.png",
     "imageUrl": "",
     "effect": "Protector\nLifeleech",
     "effectPl": "Obrońca\nWysysanie życia"
@@ -8101,7 +8101,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 7,
-    "image": "",
+    "image": "./images/244.png",
     "imageUrl": "",
     "effect": "Fly\nLifeleech\nImmune to Retaliation",
     "effectPl": "Lot\nWysysanie życia\nOdporność na kontratak"
@@ -8122,7 +8122,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/164.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -8143,7 +8143,7 @@ window.APP_DATA = {
     "goldProd": 3,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/165.png",
     "imageUrl": "",
     "effect": "Gold Production +1",
     "effectPl": "Produkcja złota +1"
@@ -8164,7 +8164,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 3,
-    "image": "",
+    "image": "./images/166.png",
     "imageUrl": "",
     "effect": "At the end of the round, restore 2 Health to friendly characters.",
     "effectPl": "Na koniec rundy przywracasz 2 pkt zdrowia sojuszniczym postaciom."
@@ -8185,7 +8185,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/167.png",
     "imageUrl": "",
     "effect": "Adjacent Beasts gain Protector.",
     "effectPl": "Sąsiadujące bestie zyskują Obrońcę."
@@ -8206,7 +8206,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/169.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -8227,7 +8227,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 4,
-    "image": "",
+    "image": "./images/170.png",
     "imageUrl": "",
     "effect": "Deploy: Give Holy Shield to target character.",
     "effectPl": "Rozmieszczenie: przyznajesz Świętą Tarczę wybranej postaci."
@@ -8248,7 +8248,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/171.png",
     "imageUrl": "",
     "effect": "Fly",
     "effectPl": "Lot"
@@ -8269,7 +8269,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/172.png",
     "imageUrl": "",
     "effect": "Ranged\nWhenever your opponent summons a creature during the combat phase, deal 2 damage to it.",
     "effectPl": "Atak z dystansu\nZa każdym razem, gdy przeciwnik przywoła istotę w fazie walki, zadajesz jej 2 pkt. obrażeń."
@@ -8290,7 +8290,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/173.png",
     "imageUrl": "",
     "effect": "Deploy: Target friendly creature gains +1/+1.",
     "effectPl": "Rozmieszczenie: wybrana sojusznicza istota zyskuje +1/+1."
@@ -8311,7 +8311,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/174.png",
     "imageUrl": "",
     "effect": "Whenever a friendly character is healed, gain +1/+1.",
     "effectPl": "Za każdym razem, gdy sojusznicza postać zostanie uleczona, zyskujesz +1/+1."
@@ -8332,7 +8332,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/175.png",
     "imageUrl": "",
     "effect": "Whenever a friendly creature is summoned, give it Holy Shield.",
     "effectPl": "Za każdym razem, gdy przywołasz sojuszniczą istotę, przyznajesz jej Świętą Tarczę."
@@ -8353,7 +8353,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/176.png",
     "imageUrl": "",
     "effect": "Adjacent characters have +2 Attack.",
     "effectPl": "Sąsiadujące postacie zyskują +2 do ataku."
@@ -8374,7 +8374,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/177.png",
     "imageUrl": "",
     "effect": "At the end of the round, restore all of its Health.",
     "effectPl": "Na koniec rundy odzyskuje całe zdrowie."
@@ -8395,7 +8395,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/178.png",
     "imageUrl": "",
     "effect": "Protector\nDeploy: Gain +1/+1 for each friendly artifact on the board.",
     "effectPl": "Obrońca\nRozmieszczenie: zyskujesz +1/+1 za każdy przyjazny artefakt na planszy."
@@ -8416,7 +8416,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/179.png",
     "imageUrl": "",
     "effect": "Fly\nFlanking: Other friendly characters gain +2 Attack until end of round.",
     "effectPl": "Lot\nFlankowanie: do końca rundy inne sojusznicze postacie zyskują +2 do ataku."
@@ -8437,7 +8437,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/180.png",
     "imageUrl": "",
     "effect": "Other friendly creatures have +1 Attack.",
     "effectPl": "Inne sojusznicze istoty zyskują +1 do ataku."
@@ -8458,7 +8458,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/181.png",
     "imageUrl": "",
     "effect": "Fly\nImmune to Retaliation",
     "effectPl": "Lot\nOdporność na kontratak"
@@ -8479,7 +8479,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/182.png",
     "imageUrl": "",
     "effect": "Flanking: Gain Double Attack until end of round.",
     "effectPl": "Flankowanie: do końca rundy zyskujesz podwójny atak."
@@ -8500,7 +8500,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/183.png",
     "imageUrl": "",
     "effect": "Flanking: Gain +2 Attack for this attack.",
     "effectPl": "Flankowanie: podczas tego ataku zyskujesz +2 do ataku."
@@ -8521,7 +8521,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 5,
-    "image": "",
+    "image": "./images/184.png",
     "imageUrl": "",
     "effect": "Gold Production +2",
     "effectPl": "Produkcja złota +2"
@@ -8542,7 +8542,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 5,
-    "image": "",
+    "image": "./images/185.png",
     "imageUrl": "",
     "effect": "Deploy: Gain Holy Shield and Protector if a friendly creature died this round.",
     "effectPl": "Rozmieszczenie: zyskuje Świętą Tarczę i Obrońcę, jeśli sojusznicza istota zginęła w tej rundzie."
@@ -8563,7 +8563,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/186.png",
     "imageUrl": "",
     "effect": "Deploy: Give +1/+1 to adjacent characters.",
     "effectPl": "Rozmieszczenie: przyznaje +1/+1 sąsiadującym postaciom."
@@ -8584,7 +8584,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/187.png",
     "imageUrl": "",
     "effect": "Deploy: Gain the Initiative.",
     "effectPl": "Rozmieszczenie: zyskujesz inicjatywę."
@@ -8605,7 +8605,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/188.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Give +2 Health to adjacent characters.",
     "effectPl": "Lot\nRozmieszczenie: przyznajesz +2 pkt. zdrowia sąsiadującym postaciom."
@@ -8626,7 +8626,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/189.png",
     "imageUrl": "",
     "effect": "Ranged\nDouble Attack",
     "effectPl": "Atak z dystansu\nPodwójny atak"
@@ -8647,7 +8647,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 5,
-    "image": "",
+    "image": "./images/190.png",
     "imageUrl": "",
     "effect": "Flanking: Gain +3 Attack for this attack.",
     "effectPl": "Flankowanie: podczas tego ataku zyskujesz +3 do ataku."
@@ -8668,7 +8668,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 5,
-    "image": "",
+    "image": "./images/191.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -8689,7 +8689,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 6,
-    "image": "",
+    "image": "./images/192.png",
     "imageUrl": "",
     "effect": "Deploy: Give Immune to Spells to target creature.",
     "effectPl": "Rozmieszczenie: przyznajesz wybranej istocie odporność na zaklęcia."
@@ -8710,7 +8710,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/193.png",
     "imageUrl": "",
     "effect": "Deploy: Summon 2 Dire Wolves.",
     "effectPl": "Rozmieszczenie: przywołujesz 2 Olbrzymie Wilki."
@@ -8731,7 +8731,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/194.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Restore 1 Health to your Hero for each creature in your Graveyard.",
     "effectPl": "Lot\nRozmieszczenie: przywraca Bohaterowi 1 pkt. zdrowia za każdą istotę na twoim cmentarzu."
@@ -8752,7 +8752,7 @@ window.APP_DATA = {
     "goldProd": 3,
     "attack": 3,
     "health": 4,
-    "image": "",
+    "image": "./images/195.png",
     "imageUrl": "",
     "effect": "Protector",
     "effectPl": "Obrońca"
@@ -8773,7 +8773,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 5,
     "health": 5,
-    "image": "",
+    "image": "./images/196.png",
     "imageUrl": "",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
@@ -8794,7 +8794,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 6,
-    "image": "",
+    "image": "./images/197.png",
     "imageUrl": "",
     "effect": "Fly",
     "effectPl": "Lot"
@@ -8815,7 +8815,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/198.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Give +2/+2 to all friendly creatures.",
     "effectPl": "Lot\nRozmieszczenie: przyznaje +2/+2 wszystkim sojuszniczym istotom."
@@ -8836,7 +8836,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 6,
-    "image": "",
+    "image": "./images/199.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Gain the Initiative.",
     "effectPl": "Lot\nRozmieszczenie: zyskujesz inicjatywę."
@@ -8857,7 +8857,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 8,
     "health": 8,
-    "image": "",
+    "image": "./images/201.png",
     "imageUrl": "",
     "effect": "Fly\nHoly Shield",
     "effectPl": "Lot\nŚwięta Tarcza"
@@ -8878,7 +8878,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/080.png",
     "imageUrl": "",
     "effect": "Ranged\nAdjacent Beasts have +1 Attack.",
     "effectPl": "Atak z dystansu\nSąsiadujące bestie zyskują +1 do ataku."
@@ -8903,7 +8903,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 2,
-    "image": "",
+    "image": "./images/168.png",
     "imageUrl": "",
     "effect": "Death: Create 2 Forgotten Spells in your hand.",
     "effectPl": "Śmierć: tworzysz 2 zapomniane zaklęcia w swojej ręce."
@@ -8928,7 +8928,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/416.png",
     "imageUrl": "",
     "effect": "Deploy: If you have the initiative, draw 2 cards.",
     "effectPl": "Rozmieszczenie: jeśli masz inicjatywę, dobierasz 2 karty."
@@ -8953,7 +8953,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/417.png",
     "imageUrl": "",
     "effect": "Flanking: Gain +2 Attack for this attack.",
     "effectPl": "Flankowanie: podczas tego ataku zyskujesz +2 do ataku."
@@ -8977,7 +8977,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 1,
-    "image": "",
+    "image": "./images/418.png",
     "imageUrl": "",
     "effect": "Stealth\nWhenever you cast a spell, give -1 Attack to a random enemy creature.",
     "effectPl": "Ukrycie:\nZa każdym razem, gdy rzucasz zaklęcie, odbierasz -1 pkt. ataku losowej wrogiej istocie."
@@ -9001,7 +9001,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/419.png",
     "imageUrl": "",
     "effect": "Deploy: Give +1 charge to each friendly artifact on the board.",
     "effectPl": "Rozmieszczenie: przyznajesz +1 ładunek za każdy przyjazny artefakt na planszy."
@@ -9025,7 +9025,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/420.png",
     "imageUrl": "",
     "effect": "Deploy: If you've cast a spell this round, deal 1 damage to 3 random enemy characters.",
     "effectPl": "Rozmieszczenie: jeśli w tej rundzie udało ci się już rzucić zaklęcie, zadajesz 1 pkt. obrażeń 3 losowym postaciom przeciwnika."
@@ -9046,7 +9046,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/421.png",
     "imageUrl": "",
     "effect": "Whenever another character attacks, gain +1 Attack until end of round.",
     "effectPl": "Za każdym razem, gdy inna postać atakuje, zyskujesz +1 do ataku do końca rundy."
@@ -9067,7 +9067,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 5,
-    "image": "",
+    "image": "./images/422.png",
     "imageUrl": "",
     "effect": "Whenever you summon a creature during the fight phase, give it +1/+1.",
     "effectPl": "Za każdym razem, gdy przywołujesz istotę w fazie walki, zyskujesz +1/+1."
@@ -9088,7 +9088,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/423.png",
     "imageUrl": "",
     "effect": "Adjacent characters have +1 Attack.",
     "effectPl": "Sąsiadujące postaci zyskują +1 do ataku."
@@ -9109,7 +9109,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/424.png",
     "imageUrl": "",
     "effect": "Flanking: Gain +3 Attack for this attack.",
     "effectPl": "Flankowanie: podczas tego ataku zyskujesz +3 do ataku."
@@ -9130,7 +9130,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/425.png",
     "imageUrl": "",
     "effect": "Ranged\nDeploy: Shelve 1 Fire spell card from your Graveyard.",
     "effectPl": "Atak z dystansu\nRozmieszczenie: odkładasz 1 kartę zaklęcia ognia ze swojego cmentarza."
@@ -9151,7 +9151,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/426.png",
     "imageUrl": "",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
@@ -9172,7 +9172,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/427.png",
     "imageUrl": "",
     "effect": "Whenever a friendly creature is summoned, deal 1 damage to it and it gain +2 Attack.",
     "effectPl": "Za każdym razem, gdy przywoływana jest sojusznicza istota, zadajesz jej 1 pkt. obrażeń, a ono zyskuje +2 do ataku."
@@ -9193,7 +9193,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 3,
-    "image": "",
+    "image": "./images/428.png",
     "imageUrl": "",
     "effect": "Deploy: If you control 2 or more other creatures, gain +2/+1.",
     "effectPl": "Rozmieszczenie: jeśli kontrolujesz co najmniej 2 istoty, zyskujesz +2/+1."
@@ -9214,7 +9214,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/429.png",
     "imageUrl": "",
     "effect": "Whenever you cast a spell, gain +1 Attack.",
     "effectPl": "Za każdym razem, gdy rzucasz zaklęcie, zyskujesz +1 do ataku."
@@ -9235,7 +9235,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/430.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
@@ -9256,7 +9256,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/431.png",
     "imageUrl": "",
     "effect": "Whenever this creature is damaged, summon a Breeder Larva.",
     "effectPl": "Za każdym razem, gdy istota odnosi obrażenia, przywołujesz Larwę Reproduktora."
@@ -9277,7 +9277,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 1,
-    "image": "",
+    "image": "./images/432.png",
     "imageUrl": "",
     "effect": "Deploy: Shelve 2 spells cards. Deal 3 damage to your Hero.",
     "effectPl": "Rozmieszczenie: dobierasz 2 karty zaklęć. Twój Bohater odnosi 3 pkt. obrażeń."
@@ -9298,7 +9298,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 6,
-    "image": "",
+    "image": "./images/433.png",
     "imageUrl": "",
     "effect": "Fly\nAt the end of the round, inflict 1 damage to both Heroes for each creature on the board.",
     "effectPl": "Lot\nNa koniec rundy zadajesz obu Bohaterom po 1 punkcie obrażeń za każdą istotę na planszy."
@@ -9319,7 +9319,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 2,
-    "image": "",
+    "image": "./images/434.png",
     "imageUrl": "",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
@@ -9340,7 +9340,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 4,
-    "image": "",
+    "image": "./images/435.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -9361,7 +9361,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 1,
     "health": 5,
-    "image": "",
+    "image": "./images/436.png",
     "imageUrl": "",
     "effect": "Your Fire spells cost 0 during combat phase.",
     "effectPl": "Koszt twoich zaklęć ognia w fazie walki wynosi 0."
@@ -9382,7 +9382,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 2,
-    "image": "",
+    "image": "./images/437.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation\nStrike: Stun",
     "effectPl": "Odporność na kontratak\nUderzenie: ogłuszenie"
@@ -9403,7 +9403,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/438.png",
     "imageUrl": "",
     "effect": "Fly",
     "effectPl": "Lot"
@@ -9424,7 +9424,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 4,
-    "image": "",
+    "image": "./images/439.png",
     "imageUrl": "",
     "effect": "Whenever your opponent casts a spell, Shelve 1 card.",
     "effectPl": "Za każdym razem, gdy twój przeciwnik rzuci zaklęcie, odkładasz 1 kartę."
@@ -9445,7 +9445,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 7,
     "health": 4,
-    "image": "",
+    "image": "./images/440.png",
     "imageUrl": "",
     "effect": "",
     "effectPl": ""
@@ -9466,7 +9466,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/441.png",
     "imageUrl": "",
     "effect": "Deploy: Destroy target enemy artifact.",
     "effectPl": "Rozmieszczenie: niszczysz wybrany artefakt wroga."
@@ -9487,7 +9487,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 5,
-    "image": "",
+    "image": "./images/442.png",
     "imageUrl": "",
     "effect": "Before attacking, summon a random 2-cost Demon.",
     "effectPl": "Przed atakiem przywołujesz losowego demona za 2 pkt."
@@ -9508,7 +9508,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 3,
-    "image": "",
+    "image": "./images/443.png",
     "imageUrl": "",
     "effect": "Protector",
     "effectPl": "Obrońca"
@@ -9529,7 +9529,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 6,
-    "image": "",
+    "image": "./images/444.png",
     "imageUrl": "",
     "effect": "Stealth\nWhenever you deal damage to the enemy Hero, give +1 Attack to all 1-cost friendly creatures.",
     "effectPl": "Ukrycie\nZa każdym razem, gdy zadajesz obrażenia wrogiemu Bohaterowi, przyznajesz +1 do ataku wszystkim sojuszniczym istotom o koszcie 1."
@@ -9550,7 +9550,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 4,
-    "image": "",
+    "image": "./images/445.png",
     "imageUrl": "",
     "effect": "Fly\nSlay: deal 1 damage to all enemy characters.",
     "effectPl": "Lot\nUśmiercenie: zadaje 1 pkt. obrażeń wszystkim postaciom przeciwnika."
@@ -9571,7 +9571,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 3,
     "health": 3,
-    "image": "",
+    "image": "./images/446.png",
     "imageUrl": "",
     "effect": "Ranged\nCleave",
     "effectPl": "Atak z dystansu\nRozpłatanie"
@@ -9592,7 +9592,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 7,
-    "image": "",
+    "image": "./images/447.png",
     "imageUrl": "",
     "effect": "Whenever this creature is damaged, gain +2 Attack.",
     "effectPl": "Za każdym razem, gdy ta istota odniesie obrażenia, zyskuje +2 do ataku."
@@ -9613,7 +9613,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 4,
     "health": 3,
-    "image": "",
+    "image": "./images/448.png",
     "imageUrl": "",
     "effect": "Immune to retaliation\nCleave",
     "effectPl": "Odporność na kontratak\nRozpłatanie"
@@ -9634,7 +9634,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 3,
-    "image": "",
+    "image": "./images/449.png",
     "imageUrl": "",
     "effect": "Death: Deal 3 damage to the enemy Hero.",
     "effectPl": "Śmierć: zadaje 3 pkt obrażeń wrogiemu Bohaterowi."
@@ -9655,7 +9655,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 6,
-    "image": "",
+    "image": "./images/450.png",
     "imageUrl": "",
     "effect": "Deploy: Destroy a random enemy building.",
     "effectPl": "Rozmieszczenie: niszczysz losowy budynek przeciwnika."
@@ -9676,7 +9676,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 2,
     "health": 2,
-    "image": "",
+    "image": "./images/451.png",
     "imageUrl": "",
     "effect": "Fly\nDeploy: Summon 2 copies of itself.",
     "effectPl": "Lot\nRozmieszczenie: przywołuje 2 swoje kopie."
@@ -9697,7 +9697,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 6,
     "health": 5,
-    "image": "",
+    "image": "./images/452.png",
     "imageUrl": "",
     "effect": "Adjacent characters have Cleave.",
     "effectPl": "Sąsiadujące postaci zyskują Rozpłatanie."
@@ -9718,7 +9718,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 5,
     "health": 7,
-    "image": "",
+    "image": "./images/453.png",
     "imageUrl": "",
     "effect": "Before attacking, summon a random 3-cost Demon.",
     "effectPl": "Przed atakiem przywołujesz losowego demona za 3 pkt."
@@ -9739,7 +9739,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 7,
     "health": 4,
-    "image": "",
+    "image": "./images/454.png",
     "imageUrl": "",
     "effect": "Protector\nDeploy: Destroy all enemy buildings.",
     "effectPl": "Obrońca\nRozmieszczenie: niszczysz wszystkie wrogie budynki."
@@ -9760,7 +9760,7 @@ window.APP_DATA = {
     "goldProd": 2,
     "attack": 7,
     "health": 6,
-    "image": "",
+    "image": "./images/455.png",
     "imageUrl": "",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
@@ -9781,7 +9781,7 @@ window.APP_DATA = {
     "goldProd": 1,
     "attack": 3,
     "health": 2,
-    "image": "",
+    "image": "./images/456.png",
     "imageUrl": "",
     "effect": "Ranged\nDeploy: Deal 2 damage to target entity.",
     "effectPl": "Atak z dystansu\nRozmieszczenie: zadajesz 2 pkt. obrażeń wybranemu bytowi."
