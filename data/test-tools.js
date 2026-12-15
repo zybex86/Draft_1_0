@@ -53,3 +53,41 @@ window.generateRandomDrafts = function generateRandomDrafts(count = 1) {
 
   return generated;
 };
+
+window.testGoldProductionAnalytics = function testGoldProductionAnalytics() {
+  const cardsWithProduction = db.filter(card => Number(card.goldProd) > 0);
+  if (cardsWithProduction.length === 0) {
+    throw new Error('The database has no cards with gold production.');
+  }
+
+  const card = cardsWithProduction[0];
+  const production = Number(card.goldProd);
+  const assert = (condition, message) => {
+    if (!condition) throw new Error(message);
+  };
+
+  const empty = analyzeDeck([], null);
+  assert(empty.goldProductionCards === 0, 'Empty deck card production must be 0.');
+  assert(empty.goldProductionHero === 0, 'Empty deck hero production must be 0.');
+  assert(empty.goldProductionTotal === 0, 'Empty deck total production must be 0.');
+
+  const oneCopy = analyzeDeck([card.id], null);
+  assert(oneCopy.goldProductionCards === production, 'One copy must contribute its goldProd value.');
+
+  const twoCopies = analyzeDeck([card.id, card.id], null);
+  assert(twoCopies.goldProductionCards === production * 2, 'Two copies must contribute twice the goldProd value.');
+
+  const hero = { ...card, id: 'test_hero_gold_prod', type: 'Hero', goldProd: 1 };
+  const withHero = analyzeDeck([card.id, card.id], hero);
+  assert(withHero.goldProductionHero === 1, 'Hero gold production must be read as 1.');
+  assert(withHero.goldProductionTotal === production * 2 + 1, 'Hero and card production must be added together.');
+
+  return {
+    cardNumber: card.cardNumber,
+    goldProdPerCopy: production,
+    empty,
+    oneCopy: oneCopy.goldProductionCards,
+    twoCopies: twoCopies.goldProductionCards,
+    withHero: withHero.goldProductionTotal
+  };
+};

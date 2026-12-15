@@ -221,7 +221,7 @@ function initAppState() {
   const daneCards = readCardsFromDaneFile();
   const sourceRevision = getSourceDataRevision();
 
-  if (Array.isArray(loadedCards) && loadedCards.length > 0) {
+  if (Array.isArray(loadedCards)) {
     db = loadedCards.map((c, i) => normalizeCardRecord(c, i));
   } else if (daneCards.length > 0) {
     db = daneCards.map((c, i) => normalizeCardRecord(c, i));
@@ -268,6 +268,9 @@ function initAppState() {
   if (!loadFromStorage(STORAGE_KEYS.cardDataRevision, null, null)) {
     if (Array.isArray(loadedCards) && loadedCards.length > 0) {
       saveToStorage(STORAGE_KEYS.cardDataRevision, '');
+    } else if (Array.isArray(loadedCards) && loadedCards.length === 0) {
+      saveToStorage(STORAGE_KEYS.cardDataRevision, '');
+      saveToStorage(STORAGE_KEYS.cardDataNumbers, []);
     } else if (daneCards.length > 0) {
       saveToStorage(STORAGE_KEYS.cardDataRevision, sourceRevision);
       saveToStorage(STORAGE_KEYS.cardDataNumbers, getSourceCardNumbers());

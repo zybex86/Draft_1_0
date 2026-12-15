@@ -53,11 +53,12 @@ function renderTopHeaderBar(leftHtml = '', rightExtraHtml = '') {
 }
 
 // --- DECK ANALYTICS & MODALS ---
-function analyzeDeck(cardIds) {
+function analyzeDeck(cardIds, hero = null) {
   const cards = cardIds.map(id => db.find(c => c.id === id)).filter(Boolean);
   const costCurve = { 0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, '7+': 0 };
   const typeCounts = { Unit: 0, Building: 0, Skill: 0, Artifact: 0 };
   const rarityCounts = { Common: 0, Rare: 0, Epic: 0, Legendary: 0 };
+  let goldProductionCards = 0;
 
   cards.forEach(c => {
     const cost = Number(c.goldCost) || 0;
@@ -65,6 +66,10 @@ function analyzeDeck(cardIds) {
     costCurve[key] = (costCurve[key] || 0) + 1;
     if (typeCounts[c.type] !== undefined) typeCounts[c.type]++;
     if (rarityCounts[c.rarity] !== undefined) rarityCounts[c.rarity]++;
+    const cardProduction = Number(c.goldProd);
+    if (Number.isFinite(cardProduction) && cardProduction > 0) {
+      goldProductionCards += cardProduction;
+    }
   });
 
   const groupedMap = new Map();
@@ -73,7 +78,23 @@ function analyzeDeck(cardIds) {
     groupedMap.get(c.id).count++;
   });
 
-  return { total: cards.length, cards, grouped: Array.from(groupedMap.values()), costCurve, typeCounts, rarityCounts };
+  const resolvedHero = typeof resolveLiveCard === 'function' ? resolveLiveCard(hero) : (hero || null);
+  const heroProductionValue = resolvedHero ? Number(resolvedHero.goldProd) : 0;
+  const goldProductionHero = Number.isFinite(heroProductionValue) && heroProductionValue > 0
+    ? heroProductionValue
+    : 0;
+
+  return {
+    total: cards.length,
+    cards,
+    grouped: Array.from(groupedMap.values()),
+    costCurve,
+    typeCounts,
+    rarityCounts,
+    goldProductionCards,
+    goldProductionHero,
+    goldProductionTotal: goldProductionCards + goldProductionHero
+  };
 }
 
 function getRemainingScheduleRarities() {
@@ -179,10 +200,11 @@ function openPickedCardsModal(cardIds = null, hero = null) {
   `;
 }
 
-function openDeckStatsModal(cardIds = null) {
+function openDeckStatsModal(cardIds = null, hero = null) {
   const isLiveDraft = !cardIds && Boolean(activeDraft);
   const targetIds = cardIds || (activeDraft ? activeDraft.pickedCardIds : []);
-  const stats = analyzeDeck(targetIds);
+  const targetHero = resolveLiveCard(hero || (isLiveDraft ? activeDraft.selectedHero : null));
+  const stats = analyzeDeck(targetIds, targetHero);
   const maxVal = Math.max(1, ...Object.values(stats.costCurve));
   const remainingRarities = isLiveDraft ? getRemainingScheduleRarities() : null;
   const orderedRarities = ['Common', 'Rare', 'Epic', 'Legendary'];
@@ -204,6 +226,20 @@ function openDeckStatsModal(cardIds = null) {
               <div class="text-xs text-slate-400 mt-1">${tTypePlural(tp)}</div>
             </div>
           `).join('')}
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3 mb-4">
+          <div class="p-3 sm:p-3.5 rounded-2xl bg-slate-900/90 border border-amber-400/30 text-center">
+            <div class="text-xl sm:text-2xl font-extrabold text-amber-300">${stats.goldProductionCards}</div>
+            <div class="text-xs text-slate-400 mt-1">${t('goldProductionCards')}</div>
+          </div>
+          <div class="p-3 sm:p-3.5 rounded-2xl bg-slate-900/90 border border-slate-700/70 text-center">
+            <div class="text-xl sm:text-2xl font-extrabold text-white">${stats.goldProductionHero}</div>
+            <div class="text-xs text-slate-400 mt-1">${t('goldProductionHero')}</div>
+          </div>
+          <div class="p-3 sm:p-3.5 rounded-2xl bg-slate-900/90 border border-emerald-400/30 text-center">
+            <div class="text-xl sm:text-2xl font-extrabold text-emerald-300">${stats.goldProductionTotal}</div>
+            <div class="text-xs text-slate-400 mt-1">${t('goldProductionTotal')}</div>
+          </div>
         </div>
         <div class="p-3 sm:p-4 rounded-2xl bg-slate-950/85 border border-slate-800 overflow-x-auto">
           <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-3 sm:mb-4">${t('goldCurveTitle')}</h4>
@@ -260,7 +296,9 @@ function renderMenu() {
   const cardDataStatus = getCardDataUpdateStatus();
   const cardDataStatusLabel = cardDataStatus.state === 'current'
     ? t('cardDataStatusCurrent')
-    : t('cardDataStatusOld');
+    : cardDataStatus.state === 'empty'
+      ? t('cardDataStatusEmpty')
+      : t('cardDataStatusOld');
   const cardDataStatusClass = cardDataStatus.state === 'current'
     ? 'border-emerald-300/40 bg-emerald-950/50 text-emerald-200'
     : 'border-amber-300/50 bg-amber-950/50 text-amber-200';
@@ -1004,7 +1042,7 @@ function renderDeckSummaryView(record, isHistoryMode = false) {
         </button>
         <button
           type="button"
-          onclick="openDeckStatsModal(draftHistory[${historyIdx}].cardIds)"
+          onclick="openDeckStatsModal(draftHistory[${historyIdx}].cardIds, draftHistory[${historyIdx}].hero)"
           title="${t('statsBtn')}"
           class="flex items-center gap-2 pl-3 pr-4 py-3.5 rounded-r-2xl bg-slate-900/95 hover:bg-amber-400 text-amber-300 hover:text-slate-950 border-y-2 border-r-2 border-amber-400/70 hover:border-amber-300 shadow-[0_12px_32px_rgba(0,0,0,0.8)] backdrop-blur-md font-display text-xs sm:text-sm font-extrabold tracking-wide transition-all duration-200 hover:pl-5 group">
           <span class="text-base sm:text-lg transition-transform group-hover:scale-110">📊</span>
@@ -1033,7 +1071,7 @@ function renderDeckSummaryView(record, isHistoryMode = false) {
           <span>⬇️</span>
           <span>${t('downloadDeckBtn')}</span>
         </button>
-        <button type="button" onclick="openDeckStatsModal(draftHistory[${historyIdx}].cardIds)" title="${t('statsBtn')}" class="w-full py-2.5 px-3 rounded-xl bg-slate-900/95 border border-amber-400/50 text-amber-300 text-xs font-extrabold flex items-center justify-center gap-1.5">
+        <button type="button" onclick="openDeckStatsModal(draftHistory[${historyIdx}].cardIds, draftHistory[${historyIdx}].hero)" title="${t('statsBtn')}" class="w-full py-2.5 px-3 rounded-xl bg-slate-900/95 border border-amber-400/50 text-amber-300 text-xs font-extrabold flex items-center justify-center gap-1.5">
           <span>📊</span>
           <span>${t('statsBtn')}</span>
         </button>
@@ -1593,7 +1631,9 @@ function renderJsonImportExportPanel() {
     ? t('cardUpdateStatusCurrent')
     : updateStatus.state === 'old'
       ? t('cardUpdateStatusOld')
-      : t('cardUpdateStatusUnknown');
+      : updateStatus.state === 'empty'
+        ? t('cardUpdateStatusEmpty')
+        : t('cardUpdateStatusUnknown');
   const updateStatusClass = updateStatus.state === 'current'
     ? 'border-emerald-500/40 bg-emerald-950/30 text-emerald-200'
     : 'border-amber-500/40 bg-amber-950/30 text-amber-200';

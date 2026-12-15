@@ -1523,6 +1523,15 @@ function getCardDataUpdateStatus() {
   const sourceRevision = getSourceDataRevision();
   const localRevision = String(loadFromStorage(STORAGE_KEYS.cardDataRevision, null, '') || '').trim();
   const sourceNumbers = getSourceCardNumbers();
+  if (Array.isArray(db) && db.length === 0) {
+    return {
+      state: 'empty',
+      sourceRevision,
+      localRevision,
+      sourceNumbers,
+      localNumbers: []
+    };
+  }
   const localNumbers = (loadFromStorage(STORAGE_KEYS.cardDataNumbers, null, []) || [])
     .map(number => normalizeCardNumber(number))
     .filter(Boolean);
@@ -1620,6 +1629,8 @@ function openClearDatabaseConfirmModal() {
 function executeClearDatabase() {
   db = [];
   saveToStorage(STORAGE_KEYS.cards, db);
+  saveToStorage(STORAGE_KEYS.cardDataRevision, '');
+  saveToStorage(STORAGE_KEYS.cardDataNumbers, []);
   closeModal();
   showToast(currentLang === 'pl' ? 'Baza kart została wyczyszczona.' : 'Card database cleared.', 'info');
   render();
