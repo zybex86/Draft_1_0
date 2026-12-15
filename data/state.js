@@ -150,7 +150,8 @@ function normalizeCardRecord(raw, idx = 0) {
   const schools = Array.isArray(raw.magicSchools)
     ? raw.magicSchools
     : (Array.isArray(raw.schools) ? raw.schools : (raw.school ? [raw.school] : []));
-  const imgVal = String(raw.image || raw.imageUrl || '').trim();
+  const imageVal = String(raw.image || raw.imageUrl || '').trim();
+  const imageUrlVal = String(raw.imageUrl || '').trim();
   const cardType = CARD_TYPES.includes(raw.type) ? raw.type : 'Unit';
   const tribeEn = String(raw.tribe || '').trim();
   const tribePl = String(raw.tribePl || '').trim() || (TRIBE_PL_MAP[tribeEn] || '');
@@ -172,8 +173,8 @@ function normalizeCardRecord(raw, idx = 0) {
     goldProd: Number(raw.goldProd ?? 0) || 0,
     attack: raw.attack !== undefined && raw.attack !== null && raw.attack !== '' ? Number(raw.attack) : null,
     health: raw.health !== undefined && raw.health !== null && raw.health !== '' ? Number(raw.health) : null,
-    image: imgVal,
-    imageUrl: imgVal,
+    image: imageVal,
+    imageUrl: imageUrlVal,
     effect: String(raw.effect || '').trim(),
     effectPl: String(raw.effectPl || '').trim(),
     sourceKey: String(raw.sourceKey || '').trim(),
@@ -214,6 +215,20 @@ function readCardsFromDaneFile() {
     ? source
     : (Array.isArray(source.cards) ? source.cards : (Array.isArray(source.items) ? source.items : []));
   return rawList.filter(item => item && (item.name || item.namePl || item.type || item.cardNumber));
+}
+
+let sourceArtworkUrlsByNumber = null;
+
+function getSourceArtworkUrl(card) {
+  if (!sourceArtworkUrlsByNumber) {
+    sourceArtworkUrlsByNumber = new Map(
+      readCardsFromDaneFile().map((sourceCard, index) => [
+        normalizeCardNumber(sourceCard.cardNumber ?? sourceCard.number ?? sourceCard.code ?? sourceCard.num ?? '', index),
+        String(sourceCard.imageUrl || '').trim()
+      ])
+    );
+  }
+  return sourceArtworkUrlsByNumber.get(normalizeCardNumber(card.cardNumber)) || '';
 }
 
 function initAppState() {
@@ -530,7 +545,12 @@ function handleFolderImageLoad(imgEl) {
 
 function getCardArtwork(card, overrideColor = null) {
   const displayName = getCardDisplayName(card);
-  const explicitSrc = (card.image || card.imageUrl || '').trim();
+  const storedImageUrl = String(card.imageUrl || '').trim();
+  const sourceImageUrl = getSourceArtworkUrl(card);
+  const storedUrlIsLocalArtwork = /^(?:\.\/)?images\//i.test(storedImageUrl);
+  const explicitSrc = (storedImageUrl && !storedUrlIsLocalArtwork)
+    ? storedImageUrl
+    : (sourceImageUrl || String(card.image || '').trim());
   const cardNum = normalizeCardNumber(card.cardNumber);
   const isHero = card?.type === 'Hero';
   const folderKnownMissing = Boolean(cardNum && missingImageNumbers.has(cardNum));

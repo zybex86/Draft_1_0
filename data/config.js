@@ -442,6 +442,7 @@ const I18N = {
       attack: 'Atak',
       health: 'Życie',
       image: 'Grafika / Ścieżka',
+      imageUrl: 'Zewnętrzny URL grafiki',
       effect: 'Efekt / Opis (EN)',
       effectPl: 'Efekt / Opis (PL)'
     },
@@ -798,6 +799,7 @@ const I18N = {
       attack: 'Attack',
       health: 'Health',
       image: 'Image / Path',
+      imageUrl: 'External Image URL',
       effect: 'Effect / Description (EN)',
       effectPl: 'Effect / Description (PL)'
     },

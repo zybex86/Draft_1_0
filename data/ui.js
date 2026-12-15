@@ -1885,7 +1885,8 @@ function saveCardFromForm(e, existingId, importUid = null, returnToCompare = fal
   }
 
   const prevCard = isImportEdit ? importItem?.card : (existingId ? db.find(c => c.id === existingId) : null);
-  const keptImage = prevCard ? (prevCard.image || prevCard.imageUrl || '') : '';
+  const keptImage = prevCard ? (prevCard.image || '') : '';
+  const keptImageUrl = prevCard ? (prevCard.imageUrl || '') : '';
 
   const record = applyCardRulesAndBalance({
     ...(prevCard || {}),
@@ -1905,7 +1906,7 @@ function saveCardFromForm(e, existingId, importUid = null, returnToCompare = fal
     attack: atkRaw !== '' ? Number(atkRaw) : null,
     health: hpRaw !== '' ? Number(hpRaw) : null,
     image: keptImage,
-    imageUrl: keptImage,
+    imageUrl: keptImageUrl,
     effect: document.getElementById('f-effect').value.trim(),
     effectPl: document.getElementById('f-effect-pl').value.trim()
   });

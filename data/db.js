@@ -506,7 +506,8 @@ const DIFF_TRACKED_FIELDS = [
   'health',
   'effect',
   'effectPl',
-  'image'
+  'image',
+  'imageUrl'
 ];
 
 let diffCompareShowAllFields = false;
@@ -737,6 +738,7 @@ function buildSynchronizedImportJsonString() {
         attack: c.attack ?? null,
         health: c.health ?? null,
         image: c.image || '',
+        imageUrl: c.imageUrl || '',
         effect: c.effect || '',
         effectPl: c.effectPl || ''
       };
@@ -770,6 +772,11 @@ function normalizeDiffComparableValue(key, val) {
 }
 
 function formatDiffFieldDisplayValue(key, val) {
+  if (key === 'imageUrl') {
+    return String(val ?? '').trim()
+      ? (currentLang === 'pl' ? 'Ustawiony' : 'Set')
+      : (currentLang === 'pl' ? 'Brak' : 'Not set');
+  }
   if (key === 'magicSchools') {
     const arr = Array.isArray(val) ? val.filter(Boolean) : [];
     return arr.length > 0 ? arr.map(s => `${tSchool(s)} (${s})`).join(', ') : '';
@@ -930,6 +937,9 @@ function prepareMergePreviewFromJson(parsed) {
       const prev = db[existingIdx];
       existingSnapshot = normalizeCardRecord({ ...prev }, existingIdx);
       const mergedImg = isCardDataUpdateMode ? incoming.image : (incoming.image || prev.image || '');
+      const mergedImageUrl = isCardDataUpdateMode
+        ? incoming.imageUrl
+        : (incoming.imageUrl || prev.imageUrl || '');
       const mergedType = item.type && CARD_TYPES.includes(item.type) ? item.type : prev.type;
       const mergedTier = isCardDataUpdateMode
         ? normalizeTier(prev.tier)
@@ -965,7 +975,7 @@ function prepareMergePreviewFromJson(parsed) {
         attack: item.attack !== undefined ? incoming.attack : prev.attack,
         health: item.health !== undefined ? incoming.health : prev.health,
         image: mergedImg,
-        imageUrl: mergedImg,
+        imageUrl: mergedImageUrl,
         effect: (item.effect && String(item.effect).trim()) ? incoming.effect : prev.effect,
         effectPl: (item.effectPl && String(item.effectPl).trim()) ? incoming.effectPl : prev.effectPl
       });
@@ -1504,7 +1514,7 @@ const CARD_UPDATE_SOURCE_FIELDS = [
 
 function getCardUpdateSourceValue(card, key) {
   if (!card) return undefined;
-  if (key === 'image' || key === 'imageUrl') return String(card.image || card.imageUrl || '').trim();
+  if (key === 'image' || key === 'imageUrl') return String(card[key] || '').trim();
   if (key === 'magicSchools') {
     return Array.isArray(card.magicSchools) ? [...card.magicSchools].sort() : [];
   }

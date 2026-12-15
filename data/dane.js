@@ -1,6 +1,6 @@
 // Plik z danymi kart – zaczytywany przy starcie aplikacji
 window.APP_DATA = {
-  dataRevision: "2026-12-14-3-new-cards",
+  dataRevision: "2026-12-14-4-image-urls",
   updatedAt: "2026-12-10",
   cards: [
   {
@@ -20,7 +20,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 3,
     "image": "./images/360.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sharpshooter",
     "effect": "Stealth\nRanged\nWhen attacking a Hero, gain +2 Attack.",
     "effectPl": "Ukrycie\nAtak z dystansu\nPodczas ataku na Bohatera zyskaj +2 do ataku."
   },
@@ -41,7 +41,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 6,
     "image": "./images/245.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_atropos_weaver_of_the_dead",
     "effect": "Deploy: Summon the 2 creatures with the highest cost from your Graveyard.",
     "effectPl": "Rozmieszczenie: Przywołaj 2 istoty o najwyższym koszcie ze swojego cmentarza."
   },
@@ -62,7 +62,7 @@ window.APP_DATA = {
     "attack": 8,
     "health": 6,
     "image": "./images/246.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_grim_reaper",
     "effect": "Deploy: Destroy target enemy creature.",
     "effectPl": "Rozmieszczenie: niszczysz wybraną istotę wroga."
   },
@@ -83,7 +83,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 4,
     "image": "./images/247.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_siham_spirit_severer",
     "effect": "Deploy: Destroy all other creatures. Gain +1 Attack for each creature destroyed.",
     "effectPl": "Rozmieszczenie: niszczy wszystkie inne istoty. Zyskujesz +1 do ataku za każdą zniszczoną istotę."
   },
@@ -104,7 +104,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/248.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_breeder_larva",
     "effect": "Death: Deal 1 damage to a random enemy entity.",
     "effectPl": "Śmierć: zadaje 1 pkt obrażeń losowemu wrogiemu bytowi."
   },
@@ -125,7 +125,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/249.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_hellfire_imp",
     "effect": "Spellpower +1",
     "effectPl": "Moc zaklęć +1"
   },
@@ -146,7 +146,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/250.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_imp",
     "effect": "Deploy: Increase the cost of a random spell in your opponent's hand by 1.",
     "effectPl": "Rozmieszczenie: zwiększasz o 1 koszt losowego zaklęcia w ręce przeciwnika."
   },
@@ -167,7 +167,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/251.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_darkflame_fanatic",
     "effect": "Deploy: Add 1 Lightning Bolt to your hand.",
     "effectPl": "Rozmieszczenie: dodajesz 1 błyskawicę do kart w ręce."
   },
@@ -188,7 +188,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 1,
     "image": "./images/252.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_frenzied_maniac",
     "effect": "",
     "effectPl": ""
   },
@@ -209,7 +209,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/253.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_hellfire_bloater",
     "effect": "Death: Deal 1 damage to all entities.",
     "effectPl": "Śmierć: zadajesz 1 pkt. obrażeń wszystkim bytom."
   },
@@ -230,7 +230,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/254.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_imp_jester",
     "effect": "Your opponent's spells cost 2 more.",
     "effectPl": "Zwiększa koszt zaklęć przeciwnika o 2."
   },
@@ -251,7 +251,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/255.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_spell_stealer_heretic",
     "effect": "Deploy: Draw the top spell card from your opponent's graveyard.",
     "effectPl": "Rozmieszczenie: dobierasz wierzchnią kartę zaklęcia z cmentarza przeciwnika."
   },
@@ -272,7 +272,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/256.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_gargoyle",
     "effect": "Protector",
     "effectPl": "Obrońca"
   },
@@ -293,7 +293,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/257.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_spellstealer_wizard",
     "effect": "Whenever you cast a spell, draw the top spell card from opponent's graveyard.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, dobierz wierzchnią kartę zaklęcia z cmentarza przeciwnika."
   },
@@ -314,7 +314,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/258.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_spirit_bound_djinn",
     "effect": "Fly\nAfter a spell is cast, this card returns to your hand.",
     "effectPl": "Lot\nPo rzuceniu zaklęcia ta karta wraca na twoją rękę."
   },
@@ -335,7 +335,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/259.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_spirit_traveller",
     "effect": "Strike: Shelve 1 card.",
     "effectPl": "Uderzenie: odłóż 1 kartę."
   },
@@ -398,7 +398,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 2,
     "image": "./images/262.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blademage",
     "effect": "",
     "effectPl": ""
   },
@@ -419,7 +419,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/263.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_chronicler",
     "effect": "Whenever an enemy creature dies, Shelve 1 card.",
     "effectPl": "Za każdym razem, gdy zginie wroga istota, odłóż 1 kartę."
   },
@@ -440,7 +440,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 1,
     "image": "./images/264.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_hasafah_the_unseen_arrow",
     "effect": "Ranged\nDeploy: Deal 3 damage to a random enemy creature.\nSlay: Return this card to your hand.",
     "effectPl": "Atak z dystansu\nRozstawienie: zadaj 3 pkt. obrażeń losowej wrogiej istocie.\nUśmiercenie: zwróć tę kartę na swoją rękę."
   },
@@ -461,7 +461,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/265.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_makeshift_golem",
     "effect": "Death: Shelve a Construct.",
     "effectPl": "Śmierć: odłóż Konstrukt."
   },
@@ -482,7 +482,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 5,
     "image": "./images/266.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_obsidian_gargoyle",
     "effect": "Protector\nImmune to Spells",
     "effectPl": "Obrońca\nOdporność na zaklęcia"
   },
@@ -503,7 +503,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/267.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_rakshasa",
     "effect": "",
     "effectPl": ""
   },
@@ -524,7 +524,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/268.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_scholar",
     "effect": "Whenever your Hero gains XP, gain +2/+2.",
     "effectPl": "Za każdym razem, gdy twój Bohater zyska PD, zyskaj +2/+2."
   },
@@ -545,7 +545,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/269.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wizard_disciple",
     "effect": "Whenever you cast a spell, gain +1/+1.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, zyskaj +1/+1."
   },
@@ -566,7 +566,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 2,
     "image": "./images/270.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_arcane_archer",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -587,7 +587,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 3,
     "image": "./images/271.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_djinn",
     "effect": "Fly",
     "effectPl": "Lot"
   },
@@ -608,7 +608,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/272.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_guardian_golem",
     "effect": "Your Hero has Immune to Spells.",
     "effectPl": "Twój Bohater ma Odporność na zaklęcia."
   },
@@ -629,7 +629,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 3,
     "image": "./images/273.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_nethermancer",
     "effect": "Deploy: Dispel target creature.",
     "effectPl": "Rozstawienie: rozprosz efekty wybranej istoty."
   },
@@ -650,7 +650,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 8,
     "image": "./images/274.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_shantiri_titan",
     "effect": "Can't attack.",
     "effectPl": "Nie może atakować."
   },
@@ -671,7 +671,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 5,
     "image": "./images/275.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_void_sycophant",
     "effect": "At the start of the combat phase, add a random 1-cost spell to your hand.",
     "effectPl": "Na początku fazy walki dodaj do ręki losowe zaklęcie o koszcie 1."
   },
@@ -692,7 +692,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/276.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wizard_tutor",
     "effect": "Deploy: Shelve 1 spell card.",
     "effectPl": "Rozstawienie: odłóż 1 kartę zaklęcia."
   },
@@ -713,7 +713,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 4,
     "image": "./images/277.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_djinn_catalyst",
     "effect": "Fly\nSpellpower +1",
     "effectPl": "Lot\nMoc Zaklęć +1"
   },
@@ -734,7 +734,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/278.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_insatiable_djinn",
     "effect": "Before attacking, gain +1/+1 for each spell cards in your hand, then Banish those cards.",
     "effectPl": "Przed atakiem zyskaj +1/+1 za każdą kartę zaklęcia w ręce, a następnie wygnaj te karty."
   },
@@ -755,7 +755,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 4,
     "image": "./images/279.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_rakshasa_raja",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
   },
@@ -776,7 +776,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/280.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_surging_djinn",
     "effect": "Fly\nYour Air spells cost 1 less to play.",
     "effectPl": "Lot\nTwoje zaklęcia Powietrza kosztują o 1 mniej."
   },
@@ -797,7 +797,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 6,
     "image": "./images/281.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_titan",
     "effect": "Protector",
     "effectPl": "Obrońca"
   },
@@ -818,7 +818,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/282.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_akane_caller_of_memories",
     "effect": "Death: Shelve 3 cards.",
     "effectPl": "Śmierć: odłóż 3 karty."
   },
@@ -839,7 +839,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 5,
     "image": "./images/283.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_djinn_cloudshaper",
     "effect": "Fly\nDeploy: Deal 1 damage to all enemy entities for each friendly artifact on the board.",
     "effectPl": "Lot\nRozstawienie: zadaj 1 pkt. obrażeń wszystkim wrogim bytom za każdy sojuszniczy artefakt na planszy."
   },
@@ -860,7 +860,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/284.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_djinn_mentor",
     "effect": "Fly\nDeploy: Gain 1 XP.",
     "effectPl": "Lot\nRozstawienie: zyskaj 1 PD."
   },
@@ -881,7 +881,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 7,
     "image": "./images/285.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dragon_golem",
     "effect": "Protector\nWhenever your opponent casts a spell, Shelve 1 card.",
     "effectPl": "Obrońca\nZa każdym razem, gdy przeciwnik rzuci zaklęcie, odłóż 1 kartę."
   },
@@ -902,7 +902,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/286.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_glyph_carved_golem",
     "effect": "Deploy: Gain +2/+2 for each spell card of a different school in your Graveyard.",
     "effectPl": "Rozstawienie: zyskaj +2/+2 za każdą kartę zaklęcia z innej szkoły na twoim cmentarzu."
   },
@@ -923,7 +923,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 6,
     "image": "./images/287.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_hakeem_seeker_of_mysteries",
     "effect": "Deploy: Add 5 random 1-cost spells to your hand.",
     "effectPl": "Rozstawienie: dodaj do ręki 5 losowych zaklęć o koszcie 1."
   },
@@ -944,7 +944,7 @@ window.APP_DATA = {
     "attack": 7,
     "health": 7,
     "image": "./images/288.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_masterpiece_titan",
     "effect": "Deploy: If you have 7 or more Construct cards in your graveyard, gain Cleave, Holy Shield and Spell Immunity.",
     "effectPl": "Rozstawienie: jeśli na twoim cmentarzu znajduje się 7 lub więcej kart Konstruktów, zyskaj Rozpłatanie, Świętą Tarczę i Odporność na zaklęcia."
   },
@@ -965,7 +965,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/289.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_simurgh",
     "effect": "Fly\nSpellpower +3",
     "effectPl": "Lot\nMoc Zaklęć +3"
   },
@@ -986,7 +986,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 6,
     "image": "./images/290.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_taweret_warrior",
     "effect": "Whenever you cast a spell, gains +1/+3.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, zyskuje +1/+3."
   },
@@ -1007,7 +1007,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 6,
     "image": "./images/291.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_surging_titan",
     "effect": "Ranged\nDeploy: Deal 5 damage to a random enemy creature.",
     "effectPl": "Atak z dystansu\nRozstawienie: zadaj 5 pkt. obrażeń losowej wrogiej istocie."
   },
@@ -1028,7 +1028,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 8,
     "image": "./images/292.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sentinel_of_the_ages",
     "effect": "Immune to retaliation\nCleave",
     "effectPl": "Odporność na kontratak\nRozpłatanie"
   },
@@ -1049,7 +1049,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 6,
     "image": "./images/293.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_manastorm_titan",
     "effect": "Deploy: Prime spells in your hand cost 0 until end of round.",
     "effectPl": "Rozstawienie: główne zaklęcia w twojej ręce kosztują 0 do końca rundy."
   },
@@ -1070,7 +1070,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/294.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bloodscar_goblin",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -1091,7 +1091,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/295.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_goblin_scout",
     "effect": "Deploy: Draw 1 card.",
     "effectPl": "Rozstawienie: dobierz 1 kartę."
   },
@@ -1112,7 +1112,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/296.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_goblin_mentor",
     "effect": "Deploy: Give +1 Attack to adjacent Orcs.",
     "effectPl": "Rozstawienie: daj +1 do ataku sąsiadującym Orkom."
   },
@@ -1133,7 +1133,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/297.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_guerilla_master",
     "effect": "Ranged\nFlanking: Gain +3 Attack",
     "effectPl": "Atak z dystansu\nFlankowanie: zyskaj +3 do ataku."
   },
@@ -1154,7 +1154,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 1,
     "image": "./images/298.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_panther_warrior",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
   },
@@ -1175,7 +1175,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 4,
     "image": "./images/299.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ancestral_champion",
     "effect": "Death: Gain 1 XP.",
     "effectPl": "Śmierć: zyskaj 1 PD."
   },
@@ -1196,7 +1196,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/300.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_goblin",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -1217,7 +1217,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 4,
     "image": "./images/301.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_warchanter",
     "effect": "At end of round, friendly creatures gain +1/+1.",
     "effectPl": "Na koniec rundy sojusznicze istoty zyskują +1/+1."
   },
@@ -1238,7 +1238,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/302.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blood_caller",
     "effect": "Deploy: Destroy your lowest-Attack creature. Your creatures gain that much Attack.",
     "effectPl": "Rozstawienie: zniszcz swoją istotę o najniższym ataku. Twoje istoty zyskują tyle samo ataku."
   },
@@ -1259,7 +1259,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/303.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bloodscar_ritualist",
     "effect": "Deploy: Target character instantly Enrage.",
     "effectPl": "Rozstawienie: wybrana postać natychmiast wpada w Szał."
   },
@@ -1280,7 +1280,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 4,
     "image": "./images/304.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bramble_beast",
     "effect": "Lifeleech",
     "effectPl": "Wysysanie życia"
   },
@@ -1301,7 +1301,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 4,
     "image": "./images/305.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_crusher",
     "effect": "",
     "effectPl": ""
   },
@@ -1322,7 +1322,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/306.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_gust_harpy",
     "effect": "Fly\nDeploy: Give +1/+1 to other friendly Flying creatures.",
     "effectPl": "Lot\nRozstawienie: daj +1/+1 innym sojuszniczym istotom z Lotem."
   },
@@ -1343,7 +1343,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 2,
     "image": "./images/307.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_jaguar_warrior",
     "effect": "Enrage: Gain +1/+1",
     "effectPl": "Szał: zyskaj +1/+1."
   },
@@ -1385,7 +1385,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/309.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ranaar_harpy",
     "effect": "Fly\nStrike: Give +1 Attack to friendly Beasts.",
     "effectPl": "Lot\nUderzenie: daj +1 do ataku sojuszniczym Bestiom."
   },
@@ -1406,7 +1406,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 6,
     "image": "./images/310.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_tainted_orc",
     "effect": "",
     "effectPl": ""
   },
@@ -1427,7 +1427,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/311.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_suicide_goblin",
     "effect": "After attacking, destroy this creature. If the attacked card was a creature, destroy it as well.",
     "effectPl": "Po ataku zniszcz tę istotę. Jeśli zaatakowana karta była istotą, również ją zniszcz."
   },
@@ -1448,7 +1448,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 3,
     "image": "./images/312.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_crusher",
     "effect": "Immune to spells",
     "effectPl": "Odporność na zaklęcia"
   },
@@ -1469,7 +1469,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/313.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bloodmask_shaman",
     "effect": "Friendly creatures have Immune to spell during combat phase.",
     "effectPl": "Sojusznicze istoty mają Odporność na zaklęcia podczas fazy walki."
   },
@@ -1490,7 +1490,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 6,
     "image": "./images/314.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bloodsnake_shaman",
     "effect": "Whenever a character Enrage, deal 2 damage to a random enemy character.",
     "effectPl": "Za każdym razem, gdy postać wpadnie w Szał, zadaj 2 pkt. obrażeń losowej wrogiej postaci."
   },
@@ -1511,7 +1511,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/315.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bone_ancestor",
     "effect": "Death: Friendly Orcs gain Attack equal to this creature's Attack.",
     "effectPl": "Śmierć: sojusznicze Orki zyskują atak równy atakowi tej istoty."
   },
@@ -1532,7 +1532,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 4,
     "image": "./images/316.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_centaur_archer",
     "effect": "Ranged\nFlanking: Draw 1 Beast and give it +1/+1.",
     "effectPl": "Atak z dystansu\nFlankowanie: dobierz 1 Bestię i daj jej +1/+1."
   },
@@ -1553,7 +1553,7 @@ window.APP_DATA = {
     "attack": 7,
     "health": 6,
     "image": "./images/317.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_cyclops_brawler",
     "effect": "",
     "effectPl": ""
   },
@@ -1574,7 +1574,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 5,
     "image": "./images/318.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_matewa_voice_of_thunder",
     "effect": "When this creature attack, damages chain to 3 other targets.",
     "effectPl": "Gdy ta istota atakuje, obrażenia przeskakują na 3 inne cele."
   },
@@ -1616,7 +1616,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 6,
     "image": "./images/320.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dreamreaver",
     "effect": "Whenever another friendly creature attacks, give it +2 Attack for this attack.",
     "effectPl": "Za każdym razem, gdy inna sojusznicza istota atakuje, daj jej +2 do ataku podczas tego ataku."
   },
@@ -1637,7 +1637,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/321.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ranaar_mauler",
     "effect": "Enrage: Gain +1/+1",
     "effectPl": "Szał: zyskaj +1/+1."
   },
@@ -1658,7 +1658,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 6,
     "image": "./images/322.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_warbound_cyclops",
     "effect": "Protector\nCan't attack",
     "effectPl": "Obrońca\nNie może atakować"
   },
@@ -1679,7 +1679,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 6,
     "image": "./images/323.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_vulture_rider",
     "effect": "Fly\nDeploy: If a friendly creature died in the previous round, gain +3 Attack.",
     "effectPl": "Lot\nRozstawienie: jeśli sojusznicza istota zginęła w poprzedniej rundzie, zyskaj +3 do ataku."
   },
@@ -1700,7 +1700,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 6,
     "image": "./images/324.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_acamas_champion_of_the_bloodhorn",
     "effect": "Deploy: Friendly characters instantly Enrage, twice.",
     "effectPl": "Rozstawienie: sojusznicze postacie natychmiast wpadają w Szał, dwukrotnie."
   },
@@ -1721,7 +1721,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 8,
     "image": "./images/325.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_clan_warlord",
     "effect": "Whenever your opponent casts a spell, gain +2 Attack.",
     "effectPl": "Za każdym razem, gdy przeciwnik rzuci zaklęcie, zyskaj +2 do ataku."
   },
@@ -1742,7 +1742,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/326.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_shredder",
     "effect": "Double Attack\nIf your Hero is level 3 or more, has +3 Attack.",
     "effectPl": "Podwójny atak\nJeśli twój Bohater ma poziom 3 lub wyższy, ma +3 do ataku."
   },
@@ -1763,7 +1763,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/327.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_centaur_marauder",
     "effect": "Ranged\nEnrage: Reduce by 1 the cost of Beasts in your hand.",
     "effectPl": "Atak z dystansu\nSzał: zmniejsz o 1 koszt Bestii w swojej ręce."
   },
@@ -1784,7 +1784,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 3,
     "image": "./images/328.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_centaur_sharpshooter",
     "effect": "Ranged\nDeploy: Deal 4 damage to a random enemy creature.",
     "effectPl": "Atak z dystansu\nRozstawienie: zadaj 4 pkt. obrażeń losowej wrogiej istocie."
   },
@@ -1805,7 +1805,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 7,
     "image": "./images/329.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wyvern_rider",
     "effect": "Fly\nRanged",
     "effectPl": "Lot\nAtak z dystansu"
   },
@@ -1826,7 +1826,7 @@ window.APP_DATA = {
     "attack": 7,
     "health": 7,
     "image": "./images/330.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_behemoth",
     "effect": "Enrage: Gain +2/+2",
     "effectPl": "Szał: zyskaj +2/+2."
   },
@@ -1868,7 +1868,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 5,
     "image": "./images/332.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_enraged_cyclops",
     "effect": "Ranged\nEnrage: Gain +2/+2",
     "effectPl": "Atak z dystansu\nSzał: zyskaj +2/+2."
   },
@@ -1889,7 +1889,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 7,
     "image": "./images/333.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_raging_smasher",
     "effect": "Enrage: Gain Cleave until end of round.",
     "effectPl": "Szał: zyskaj Rozpłatanie do końca rundy."
   },
@@ -1910,7 +1910,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 8,
     "image": "./images/334.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blood_frenzied_wyvern",
     "effect": "Fly\nEnrage: Gain +2/+2",
     "effectPl": "Lot\nSzał: zyskaj +2/+2."
   },
@@ -1931,7 +1931,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 6,
     "image": "./images/335.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_zefiria_windchaser",
     "effect": "Adjacent characters gain an extra attack.",
     "effectPl": "Sąsiadujące postacie zyskują dodatkowy atak."
   },
@@ -1952,7 +1952,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 9,
     "image": "./images/336.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_cyclops",
     "effect": "Double Attack",
     "effectPl": "Podwójny atak"
   },
@@ -1973,7 +1973,7 @@ window.APP_DATA = {
     "attack": 7,
     "health": 13,
     "image": "./images/337.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_war_oliphant",
     "effect": "",
     "effectPl": ""
   },
@@ -1994,7 +1994,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/338.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_pixie",
     "effect": "Fly\nImmune to Retaliation",
     "effectPl": "Lot\nOdporność na kontratak"
   },
@@ -2015,7 +2015,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/339.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_elven_noble",
     "effect": "Deploy: Draw an Elf.",
     "effectPl": "Rozstawienie: dobierz Elfa."
   },
@@ -2036,7 +2036,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/340.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_hunter",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -2057,7 +2057,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/341.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_moon_doe",
     "effect": "",
     "effectPl": ""
   },
@@ -2078,7 +2078,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/342.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ranger_tutor",
     "effect": "Ranged\nOther friendly Ranged creatures have +1 Attack when attacking.",
     "effectPl": "Atak z dystansu\nInne sojusznicze istoty z Atakiem z dystansu mają +1 do ataku podczas ataku."
   },
@@ -2099,7 +2099,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/343.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sprite",
     "effect": "Fly\nImmune to Retaliation\nCleave",
     "effectPl": "Lot\nOdporność na kontratak\nRozpłatanie"
   },
@@ -2141,7 +2141,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 3,
     "image": "./images/345.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blade_dancer",
     "effect": "",
     "effectPl": ""
   },
@@ -2162,7 +2162,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/346.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_druid",
     "effect": "Ranged\nStrike: Shelve 1 Earth spell.",
     "effectPl": "Atak z dystansu\nUderzenie: odłóż 1 zaklęcie Ziemi."
   },
@@ -2183,7 +2183,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 4,
     "image": "./images/347.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sun_deer",
     "effect": "Holy Shield\nAdjacent Beasts have +1 Attack.",
     "effectPl": "Święta Tarcza\nSąsiadujące Bestie mają +1 do ataku."
   },
@@ -2204,7 +2204,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/348.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_druid_elder",
     "effect": "Deploy: Draw 1 Earth spell and reduce its cost by 1.",
     "effectPl": "Rozstawienie: dobierz 1 zaklęcie Ziemi i zmniejsz jego koszt o 1."
   },
@@ -2246,7 +2246,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 1,
     "image": "./images/350.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_mystic_hunter",
     "effect": "Stealth\nRanged",
     "effectPl": "Ukrycie\nAtak z dystansu"
   },
@@ -2267,7 +2267,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/351.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_swift_blade",
     "effect": "Immune to Retaliation\nAfter attacking, gain Holy Shield.",
     "effectPl": "Odporność na kontratak\nPo ataku zyskaj Świętą Tarczę."
   },
@@ -2330,7 +2330,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 5,
     "image": "./images/354.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_forest_bear",
     "effect": "",
     "effectPl": ""
   },
@@ -2351,7 +2351,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 6,
     "image": "./images/355.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_high_druid",
     "effect": "Spellpower +1\nDuring the combat phase, your Earth spells cost 1 less.",
     "effectPl": "Moc Zaklęć +1\nPodczas fazy walki twoje zaklęcia Ziemi kosztują o 1 mniej."
   },
@@ -2372,7 +2372,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/356.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_master_hunter",
     "effect": "Ranged\nDouble Attack",
     "effectPl": "Atak z dystansu\nPodwójny atak"
   },
@@ -2393,7 +2393,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/357.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_oak_dryad",
     "effect": "Whenever another friendly Elemental receives damage, restore 1 Health to it.",
     "effectPl": "Za każdym razem, gdy inny sojuszniczy Żywiołak otrzyma obrażenia, przywróć mu 1 pkt. zdrowia."
   },
@@ -2414,7 +2414,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 4,
     "image": "./images/358.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ylthin",
     "effect": "Deploy: Draw a Beast.\nWhenever you summon a Beast, give it +1/+1 and Immune to Spells.",
     "effectPl": "Rozstawienie: dobierz Bestię.\nZa każdym razem, gdy przywołasz Bestię, daj jej +1/+1 i Odporność na zaklęcia."
   },
@@ -2435,7 +2435,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 5,
     "image": "./images/359.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_druid_tamer",
     "effect": "Before attacking, summon a random 3-cost Beast.",
     "effectPl": "Przed atakiem przywołaj losową Bestię o koszcie 3."
   },
@@ -2456,7 +2456,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/361.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sinithala",
     "effect": "Destiny",
     "effectPl": "Przeznaczenie"
   },
@@ -2477,7 +2477,7 @@ window.APP_DATA = {
     "attack": 0,
     "health": 6,
     "image": "./images/362.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sleeping_bear",
     "effect": "Protector\nEnrage: Gain +3 Attack until end of round.",
     "effectPl": "Obrońca\nSzał: zyskaj +3 do ataku do końca rundy."
   },
@@ -2498,7 +2498,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 4,
     "image": "./images/363.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_thornsower_druid",
     "effect": "Whenever you cast an Earth spell, enemy characters lose 1 Attack this round.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie Ziemi, wrogie postacie tracą 1 pkt. ataku w tej rundzie."
   },
@@ -2540,7 +2540,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 6,
     "image": "./images/365.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ancient_treant",
     "effect": "Protector\nDeploy: Give Protector to target friendly creatures.",
     "effectPl": "Obrońca\nRozmieszczenie: Nadajesz status Obrońcy wybranej sojuszniczej istocie."
   },
@@ -2561,7 +2561,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/366.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_green_dragon",
     "effect": "Whenever you cast an Earth spell, gains +2/+2.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie Ziemi, zyskuje +2/+2."
   },
@@ -2603,7 +2603,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 9,
     "image": "./images/368.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_mulchmancer",
     "effect": "Slay: Gain Stealth.",
     "effectPl": "Uśmiercenie: zyskaj Ukrycie."
   },
@@ -2645,7 +2645,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 7,
     "image": "./images/370.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sylrael",
     "effect": "At the start of the combat phase, draw the bottom Earth spell of your deck. It costs 0.",
     "effectPl": "Na początku fazy walki dobierz zaklęcie Ziemi ze spodu swojej talii. Kosztuje ono 0."
   },
@@ -2666,7 +2666,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 3,
     "image": "./images/371.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wyngaal",
     "effect": "Ranged\nAt the start of the fight phase, gains Stealth.\nFlanking: Gains Double Attack this round.",
     "effectPl": "Atak z dystansu\nNa początku fazy walki zyskuje Ukrycie.\nFlankowanie: zyskuje Podwójny atak w tej rundzie."
   },
@@ -2687,7 +2687,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 6,
     "image": "./images/372.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_forest_wyvern",
     "effect": "Fly\nAfter each combat turn, restore 1 Health to itself.",
     "effectPl": "Lot\nPo każdej turze walki przywróć sobie 1 pkt. zdrowia."
   },
@@ -2708,7 +2708,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 5,
     "image": "./images/373.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_pristine_unicorn",
     "effect": "Immune to spells\nAdjacent characters have Immune to Spells",
     "effectPl": "Odporność na zaklęcia\nSąsiadujące postacie mają Odporność na zaklęcia"
   },
@@ -2750,7 +2750,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 7,
     "image": "./images/375.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_mother_treant",
     "effect": "At end of round, fully heal all friendly creatures with Protector.",
     "effectPl": "Na koniec rundy ulecz do pełna wszystkie sojusznicze istoty z Obrońcą."
   },
@@ -2813,7 +2813,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/378.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dire_wolf",
     "effect": "",
     "effectPl": ""
   },
@@ -2834,7 +2834,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/379.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_magic_peddler",
     "effect": "Deploy: Add a random spell to your hand.",
     "effectPl": "Rozstawienie: dodaj do ręki losowe zaklęcie."
   },
@@ -2855,7 +2855,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/380.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_peasant",
     "effect": "Gold Production +1",
     "effectPl": "Produkcja złota +1"
   },
@@ -2876,7 +2876,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/381.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_serpentfly",
     "effect": "Fly\nStrike: Give -1 Attack to target character.",
     "effectPl": "Lot\nUderzenie: daj -1 do ataku wybranej postaci."
   },
@@ -2897,7 +2897,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/382.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lesser_air_elemental",
     "effect": "Fly",
     "effectPl": "Lot"
   },
@@ -2918,7 +2918,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/383.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lesser_fire_elemental",
     "effect": "",
     "effectPl": ""
   },
@@ -2939,7 +2939,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/384.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lesser_light_elemental",
     "effect": "Deploy: Restore 1 Health to adjacent characters.",
     "effectPl": "Rozstawienie: przywróć 1 pkt. zdrowia sąsiadującym postaciom."
   },
@@ -2960,7 +2960,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/385.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lesser_shadow_elemental",
     "effect": "Strike: Dispel target creature.",
     "effectPl": "Uderzenie: rozprosz efekty wybranej istoty."
   },
@@ -2981,7 +2981,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/386.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_librarian",
     "effect": "Deploy: Shelve 1 card.",
     "effectPl": "Rozstawienie: odłóż 1 kartę."
   },
@@ -3002,7 +3002,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/387.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lizardman",
     "effect": "Ranged\nCleave",
     "effectPl": "Atak z dystansu\nRozpłatanie"
   },
@@ -3023,7 +3023,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/388.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_mercenary_archer",
     "effect": "Ranged\nFlanking: Gain +2 Attack for this attack.",
     "effectPl": "Atak z dystansu\nFlankowanie: zyskaj +2 do ataku podczas tego ataku."
   },
@@ -3044,7 +3044,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 1,
     "image": "./images/389.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_shadow_panther",
     "effect": "",
     "effectPl": ""
   },
@@ -3065,7 +3065,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/390.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wandering_bard",
     "effect": "Whenever you summon a creature, give it +1/+1.",
     "effectPl": "Za każdym razem, gdy przywołasz istotę, daj jej +1/+1."
   },
@@ -3086,7 +3086,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/391.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_agyn_mercenary",
     "effect": "At the end of the round, gain +1/+1 for each unspent gold.",
     "effectPl": "Na koniec rundy zyskaj +1/+1 za każde niewydane złoto."
   },
@@ -3107,7 +3107,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/392.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blind_brother",
     "effect": "Deploy: Dispel target creature with cost 5 or lower.",
     "effectPl": "Rozstawienie: rozprosz efekty wybranej istoty o koszcie 5 lub mniejszym."
   },
@@ -3128,7 +3128,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/393.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_raider",
     "effect": "Deploy: Shelve 1 building card.",
     "effectPl": "Rozstawienie: odłóż kartę budowli."
   },
@@ -3149,7 +3149,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/394.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_rogue_mercenary",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
   },
@@ -3191,7 +3191,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/396.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_soothsayer",
     "effect": "Spellpower +1",
     "effectPl": "Moc Zaklęć +1"
   },
@@ -3212,7 +3212,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/397.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_guard",
     "effect": "After attacking, gain Protector until end of round.",
     "effectPl": "Po ataku zyskaj Obrońcę do końca rundy."
   },
@@ -3233,7 +3233,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 3,
     "image": "./images/398.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bursting_elemental",
     "effect": "Deploy: Deal 2 damage to a random enemy entity.",
     "effectPl": "Rozstawienie: zadaj 2 pkt. obrażeń losowemu wrogiemu bytowi."
   },
@@ -3254,7 +3254,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 5,
     "image": "./images/399.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_catapult",
     "effect": "Ranged\nStrike: Destroy target if it is a building.",
     "effectPl": "Atak z dystansu\nUderzenie: zniszcz cel, jeśli jest budowlą."
   },
@@ -3275,7 +3275,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 2,
     "image": "./images/400.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dark_assassin",
     "effect": "Deploy: Destroy target creature with 3 or less Attack.",
     "effectPl": "Rozstawienie: zniszcz wybraną istotę o ataku 3 lub mniejszym."
   },
@@ -3338,7 +3338,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 5,
     "image": "./images/403.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_nature_elemental",
     "effect": "Deploy: Give +1 Health to friendly characters.",
     "effectPl": "Rozstawienie: daj +1 do zdrowia sojuszniczym postaciom."
   },
@@ -3359,7 +3359,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 4,
     "image": "./images/404.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_soul_consuming_wraith",
     "effect": "Fly\nSlay: Shelve the targeted creature.",
     "effectPl": "Lot\nUśmiercenie: odłóż wybraną istotę."
   },
@@ -3380,7 +3380,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 6,
     "image": "./images/405.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_angry_wyvern",
     "effect": "Whenever this creature is damaged, gain +2 Attack and Fly.",
     "effectPl": "Za każdym razem, gdy ta istota otrzyma obrażenia, zyskaj +2 do ataku i Lot."
   },
@@ -3401,7 +3401,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 7,
     "image": "./images/406.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dark_wood_treant",
     "effect": "Protector",
     "effectPl": "Obrońca"
   },
@@ -3422,7 +3422,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 6,
     "image": "./images/407.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_giant_turtle",
     "effect": "Protector\nImmune to Retaliation",
     "effectPl": "Obrońca\nOdporność na kontratak"
   },
@@ -3443,7 +3443,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/408.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sellsword_thug",
     "effect": "Deploy: Summon a random common weapon.",
     "effectPl": "Rozstawienie: przywołaj losową zwykłą broń."
   },
@@ -3464,7 +3464,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 3,
     "image": "./images/409.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_greater_fire_elemental",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
   },
@@ -3485,7 +3485,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/410.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_void_keeper",
     "effect": "Deploy: Banish target opponent creature.",
     "effectPl": "Rozstawienie: wygnaj wybraną istotę przeciwnika."
   },
@@ -3506,7 +3506,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 3,
     "image": "./images/411.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_greater_air_elemental",
     "effect": "Fly\nAfter each combat turn, gain +1 Attack until end of round.",
     "effectPl": "Lot\nPo każdej turze walki zyskaj +1 do ataku do końca rundy."
   },
@@ -3548,7 +3548,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 6,
     "image": "./images/413.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_shi_no_shi",
     "effect": "Fly, Cleave\nDeploy: Gain the Initiative.",
     "effectPl": "Lot, Rozpłatanie\nRozstawienie: zyskaj Inicjatywę."
   },
@@ -3590,7 +3590,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 6,
     "image": "./images/415.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_phoenix",
     "effect": "Fly\nDeath: This creature is revived Stunned, or Banish it if it already died this round.",
     "effectPl": "Lot\nŚmierć: ta istota zostaje wskrzeszona jako Ogłuszona lub wygnana, jeśli zginęła już w tej rundzie."
   },
@@ -3614,7 +3614,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 24,
     "image": "./images/001.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/hero_card_agrael",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
   },
@@ -3638,7 +3638,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 24,
     "image": "./images/002.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/hero_card_anastasia",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -3663,7 +3663,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 20,
     "image": "./images/003.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/hero_card_giovanni",
     "effect": "Lifeleech",
     "effectPl": "Wysysanie życia"
   },
@@ -3688,7 +3688,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 20,
     "image": "./images/004.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/hero_card_jezebeth",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -3713,7 +3713,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 24,
     "image": "./images/005.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/hero_card_nur",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -3737,7 +3737,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 24,
     "image": "./images/006.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/hero_card_ossir",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -3761,7 +3761,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 24,
     "image": "./images/007.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/hero_card_sandor",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
   },
@@ -3785,7 +3785,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 24,
     "image": "./images/008.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/hero_card_slava",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
   },
@@ -3806,7 +3806,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/009.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_ring_of_caution",
     "effect": "Whenever a friendly character receives damage, restore 1 Health to it.",
     "effectPl": "Za każdym razem, gdy sojusznicza postać otrzyma obrażenia, przywróć jej 1 pkt. zdrowia."
   },
@@ -3827,7 +3827,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 2,
     "image": "./images/010.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_amulet_of_the_jaguar",
     "effect": "Your Hero has +2 Attack.",
     "effectPl": "Twój Bohater ma +2 do ataku."
   },
@@ -3848,7 +3848,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 2,
     "image": "./images/011.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_boots_of_the_explorer",
     "effect": "At the start of the round, draw 2 cards.",
     "effectPl": "Na początku rundy dobierz 2 karty."
   },
@@ -3869,7 +3869,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 2,
     "image": "./images/012.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_ogre_club",
     "effect": "Your Hero has +1 Attack and Strike: Stun.",
     "effectPl": "Twój Bohater ma +1 do ataku oraz Uderzenie: Ogłuszenie."
   },
@@ -3890,7 +3890,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/013.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_rangers_cape",
     "effect": "Whenever you summon an Elf, draw 1 Card.",
     "effectPl": "Za każdym razem, gdy przywołasz Elfa, dobierz 1 kartę."
   },
@@ -3911,7 +3911,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/014.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_angelic_alliance",
     "effect": "Whenever your Hero attacks, restore 3 Health to it and adjacent creatures.",
     "effectPl": "Za każdym razem, gdy twój Bohater atakuje, przywróć mu oraz sąsiadującym istotom 3 pkt. zdrowia."
   },
@@ -3932,7 +3932,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/015.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_badge_of_courage",
     "effect": "Friendly creatures have +1 Attack.",
     "effectPl": "Sojusznicze istoty mają +1 do ataku."
   },
@@ -3953,7 +3953,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/016.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_bag_of_gold",
     "effect": "Gold Production +2",
     "effectPl": "Produkcja złota +2"
   },
@@ -3995,7 +3995,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/018.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_centaur_bow",
     "effect": "Friendly Ranged characters have +1 Attack.",
     "effectPl": "Sojusznicze postacie z Atakiem z dystansu mają +1 do ataku."
   },
@@ -4016,7 +4016,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/019.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_orb_of_darkness",
     "effect": "Your Dark spells cost 1 less.Whenever you cast a Dark spell, Shelve 1 card.",
     "effectPl": "Twoje zaklęcia Ciemności kosztują o 1 mniej.Za każdym razem, gdy rzucisz zaklęcie Ciemności, odłóż kartę."
   },
@@ -4037,7 +4037,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/020.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_rune_of_flame",
     "effect": "Whenever you cast a Fire spell, deal 1 damage to 2 different random enemy entities.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie Ognia, zadaj 1 pkt. obrażeń 2 różnym losowym wrogim bytom."
   },
@@ -4058,7 +4058,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 2,
     "image": "./images/021.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_sword_of_might",
     "effect": "Your Hero has +3 Attack.",
     "effectPl": "Twój Bohater ma +3 do ataku."
   },
@@ -4079,7 +4079,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/022.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_amulet_of_necromancy",
     "effect": "Whenever you summon an Undead creature, give it +2 Attack.",
     "effectPl": "Za każdym razem, gdy przywołasz istotę typu Nieumarły, daj jej +2 do ataku."
   },
@@ -4100,7 +4100,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 2,
     "image": "./images/023.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_red_dragon_flame_tongue",
     "effect": "Your Hero has Cleave.",
     "effectPl": "Twój Bohater ma Rozpłatanie."
   },
@@ -4121,7 +4121,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/024.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_lion_shield_of_courage",
     "effect": "At the start of the fight, give Holy Shield to your Hero.",
     "effectPl": "Na początku walki daj swojemu Bohaterowi Świętą Tarczę."
   },
@@ -4142,7 +4142,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/025.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_magister_codex",
     "effect": "At the end of the round, if you have no cards in hand, Shelve 2 cards.",
     "effectPl": "Na koniec rundy, jeśli nie masz kart na ręce, odłóż 2 karty."
   },
@@ -4163,7 +4163,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 4,
     "image": "./images/026.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_necromancer_helm",
     "effect": "Whenever a non-Necropolis creature dies, summon a Skeleton.",
     "effectPl": "Za każdym razem, gdy zginie istota nienależąca do Nekropolii, przywołaj Szkielet."
   },
@@ -4205,7 +4205,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 4,
     "image": "./images/028.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_shantiri_helmet",
     "effect": "Whenever a friendly creature is summoned, give it Immune to Spells until end of round.",
     "effectPl": "Za każdym razem, gdy przywołana zostanie sojusznicza istota, daj jej Odporność na zaklęcia do końca rundy."
   },
@@ -4247,7 +4247,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/030.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_crown_of_the_supreme_magus",
     "effect": "Spellpower +1",
     "effectPl": "Moc Zaklęć +1"
   },
@@ -4268,7 +4268,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/031.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_necklace_of_vitality",
     "effect": "Whenever you summon a creature, give it +2 Health.",
     "effectPl": "Za każdym razem, gdy przywołasz istotę, daj jej +2 do zdrowia."
   },
@@ -4289,7 +4289,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 6,
     "image": "./images/032.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_pendant_of_primal_rage",
     "effect": "Whenever a friendly creature attacks, other friendly creatures gain +1 Attack this round.",
     "effectPl": "Za każdym razem, gdy sojusznicza istota atakuje, inne sojusznicze istoty zyskują +1 do ataku w tej rundzie."
   },
@@ -4310,7 +4310,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/033.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_shackles_of_the_last_man",
     "effect": "At the start of the fight, the highest-Attack enemy creature can't attack this turn.",
     "effectPl": "Na początku walki wroga istota o najwyższym ataku nie może atakować w tej turze."
   },
@@ -4331,7 +4331,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 4,
     "image": "./images/034.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_arachne",
     "effect": "Your Hero has Lifeleech.",
     "effectPl": "Twój Bohater ma Wysysanie życia."
   },
@@ -4352,7 +4352,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/035.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_gauntlets_of_the_brawler",
     "effect": "Your Hero has +4 Attack.",
     "effectPl": "Twój Bohater ma +4 do ataku."
   },
@@ -4373,7 +4373,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/036.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_gorada_rael",
     "effect": "Whenever you summon a Demon, summon a copy of it.",
     "effectPl": "Za każdym razem, gdy przywołasz Demona, przywołaj jego kopię."
   },
@@ -4394,7 +4394,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/037.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_blade_of_binding",
     "effect": "Your hero has Slay: If the target is a creature, summon it.",
     "effectPl": "Twój Bohater ma Uśmiercenie: jeśli celem jest istota, przywołaj ją."
   },
@@ -4415,7 +4415,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/038.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_elemental_ring",
     "effect": "Whenever you cast a spell, summon a random Elemental based on the cost of that spell.",
     "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, przywołaj losowego Żywiołaka na podstawie kosztu tego zaklęcia."
   },
@@ -4436,7 +4436,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 4,
     "image": "./images/039.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_unicorn_horn_bow",
     "effect": "If your Hero has Ranged, it has Double Attack.",
     "effectPl": "Jeśli twój Bohater ma Atak z dystansu, ma również Podwójny atak."
   },
@@ -4459,7 +4459,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/040.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_extortion",
     "effect": "Reduce the gold production of all cards in your opponent's hand by 1.",
     "effectPl": "Zmniejsz produkcję złota wszystkich kart w ręce przeciwnika o 1."
   },
@@ -4482,7 +4482,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/041.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_revised_tactics",
     "effect": "Give the Initiative to target Hero.",
     "effectPl": "Daj Inicjatywę wybranemu Bohaterowi."
   },
@@ -4505,7 +4505,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/042.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_broken_bridge",
     "effect": "Target creature without Fly can't attack this round.",
     "effectPl": "Wybrana istota bez Lotu nie może atakować w tej rundzie."
   },
@@ -4528,7 +4528,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/043.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_call_to_duty",
     "effect": "Shelve 1 creature card.",
     "effectPl": "Odłóż 1 kartę istoty."
   },
@@ -4551,7 +4551,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/044.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_campfire",
     "effect": "Restore 3 Health to target character.",
     "effectPl": "Przywróć 3 pkt. zdrowia wybranej postaci."
   },
@@ -4574,7 +4574,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/045.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_inheritance",
     "effect": "Shelve 1 card.",
     "effectPl": "Odłóż 1 kartę."
   },
@@ -4597,7 +4597,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/046.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_stone_of_enlightenment",
     "effect": "Gain 1 XP.",
     "effectPl": "Zyskaj 1 PD."
   },
@@ -4620,7 +4620,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/047.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_tactical_shot",
     "effect": "Deal 2 damage to target entity.",
     "effectPl": "Zadaj 2 pkt. obrażeń wybranemu bytowi."
   },
@@ -4643,7 +4643,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/048.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_dragon_vein",
     "effect": "Reduce the cost of all spells in your hand by 1.",
     "effectPl": "Zmniejsz koszt wszystkich zaklęć w swojej ręce o 1."
   },
@@ -4666,7 +4666,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/049.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_pillage",
     "effect": "Destroy target building or artifact.",
     "effectPl": "Zniszcz wybraną budowlę lub artefakt."
   },
@@ -4689,7 +4689,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/050.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_second_chance",
     "effect": "Draw the top card of your Graveyard.",
     "effectPl": "Dobierz wierzchnią kartę ze swojego cmentarza."
   },
@@ -4712,7 +4712,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/051.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_weapon_supplies",
     "effect": "Shelve 1 artifact card.",
     "effectPl": "Odłóż 1 kartę artefaktu."
   },
@@ -4735,7 +4735,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/052.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_rally_flag",
     "effect": "Give +2 Attack to your Hero until end of round.\nGain the Initiative.",
     "effectPl": "Daj swojemu Bohaterowi +2 do ataku do końca rundy.\nZyskaj Inicjatywę."
   },
@@ -4758,7 +4758,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/053.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_reinforcements",
     "effect": "Summon a copy of target friendly creature.",
     "effectPl": "Przywołaj kopię wybranej sojuszniczej istoty."
   },
@@ -4804,7 +4804,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/055.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_fiery_weapon",
     "effect": "Deal 1 damage to target creature. It gains +2 Attack until end of round.",
     "effectPl": "Zadaj 1 pkt. obrażeń wybranej istocie. Zyskuje ona +2 do ataku do końca rundy."
   },
@@ -4827,7 +4827,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/056.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_firebolt",
     "effect": "Deal 1 damage to target entity.",
     "effectPl": "Zadaj 1 pkt. obrażeń wybranemu bytowi."
   },
@@ -4850,7 +4850,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/057.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_blind",
     "effect": "Stun target character.",
     "effectPl": "Ogłusz wybraną postać."
   },
@@ -4873,7 +4873,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/058.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_fire_shield",
     "effect": "Give +2/+1 to target creature.",
     "effectPl": "Daj +2/+1 wybranej istocie."
   },
@@ -4896,7 +4896,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/059.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_heatwave",
     "effect": "Deal 1 damage to target entity and adjacent entities.",
     "effectPl": "Zadaj 1 pkt. obrażeń wybranemu bytowi i sąsiadującym bytom."
   },
@@ -4919,7 +4919,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/060.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_lava_stream",
     "effect": "Deal 5 damage to target creature without Fly.",
     "effectPl": "Zadaj 5 pkt. obrażeń wybranej istocie bez Lotu."
   },
@@ -4942,7 +4942,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/061.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_firestorm",
     "effect": "Deal 1 damage 6 times randomly split among all entities.",
     "effectPl": "Zadaj 1 pkt. obrażeń 6 razy, losowo rozdzielonych między wszystkie byty."
   },
@@ -4965,7 +4965,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/062.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_ragefire",
     "effect": "Give Cleave to target Creature. Set its Health to 1.",
     "effectPl": "Daj Rozpłatanie wybranej istocie. Ustaw jej zdrowie na 1."
   },
@@ -5011,7 +5011,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/064.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_fireball",
     "effect": "Deal 4 damage to target entity and 1 damage to adjacent entities.",
     "effectPl": "Zadaj 4 pkt. obrażeń wybranemu bytowi i 1 pkt. obrażeń sąsiadującym bytom."
   },
@@ -5034,7 +5034,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/065.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_armageddon",
     "effect": "Deal 6 damage to all entities.",
     "effectPl": "Zadaj 6 pkt. obrażeń wszystkim bytom."
   },
@@ -5057,7 +5057,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/066.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_frenzy",
     "effect": "Target creature deals damage to adjacent entities equal to its Attack.",
     "effectPl": "Wybrana istota zadaje sąsiadującym bytom obrażenia równe swojemu atakowi."
   },
@@ -5080,7 +5080,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/067.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_death_touch",
     "effect": "Deal 1 damage to target creature for each spell in your Graveyard",
     "effectPl": "Zadaj 1 pkt. obrażeń wybranej istocie za każde zaklęcie na twoim cmentarzu."
   },
@@ -5103,7 +5103,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/068.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_weakness",
     "effect": "Set target creature's Attack to 1 until end of round.",
     "effectPl": "Ustaw atak wybranej istoty na 1 do końca rundy."
   },
@@ -5126,7 +5126,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/069.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_agony",
     "effect": "Destroy target creature that costs 3 or less.",
     "effectPl": "Zniszcz wybraną istotę o koszcie 3 lub mniejszym."
   },
@@ -5195,7 +5195,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/072.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_dance_of_the_dead",
     "effect": "Summon 3 Undead that cost 2 or less at random from your Graveyard.",
     "effectPl": "Przywołaj 3 losowych Nieumarłych o koszcie 2 lub mniejszym ze swojego cmentarza."
   },
@@ -5218,7 +5218,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/073.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_mass_weakness",
     "effect": "Set all enemy creatures' Attack to 1 until end of round.",
     "effectPl": "Ustaw atak wszystkich wrogich istot na 1 do końca rundy."
   },
@@ -5241,7 +5241,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/074.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_shadow_image",
     "effect": "Summon a copy of target creature. Set its Health to 1.",
     "effectPl": "Przywołaj kopię wybranej istoty. Ustaw jej zdrowie na 1."
   },
@@ -5264,7 +5264,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/075.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_puppet_master",
     "effect": "Summon a copy of target enemy creature.",
     "effectPl": "Przywołaj kopię wybranej wrogiej istoty."
   },
@@ -5287,7 +5287,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/076.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_soul_calling",
     "effect": "Summon a Lingering Ghost for each creature in your Graveyard.",
     "effectPl": "Przywołaj Zwlekającego Ducha za każdą istotę na twoim cmentarzu."
   },
@@ -5310,7 +5310,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/077.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_vampiric_ritual",
     "effect": "Deal 2 damage to all enemy characters. Restore that much Health to your Hero.",
     "effectPl": "Zadaj 2 pkt. obrażeń wszystkim wrogim postaciom. Przywróć swojemu Bohaterowi tyle samo zdrowia."
   },
@@ -5333,7 +5333,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/078.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_bless",
     "effect": "Give +3 Attack to target character until end of round.",
     "effectPl": "Daj wybranej postaci +3 do ataku do końca rundy."
   },
@@ -5356,7 +5356,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/079.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_celestial_armor",
     "effect": "Give +1/+3 to target creature.",
     "effectPl": "Daj +1/+3 wybranej istocie."
   },
@@ -5377,7 +5377,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 7,
     "image": "./images/200.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_angel_protector",
     "effect": "Fly\nDeploy: Give Holy Shield to your Hero.",
     "effectPl": "Lot\nRozmieszczenie: przyznaje Świętą Tarczę twojemu Bohaterowi."
   },
@@ -5400,7 +5400,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/081.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_martyr",
     "effect": "Give Protector to your Hero until end of round.",
     "effectPl": "Daj swojemu Bohaterowi Obrońcę do końca rundy."
   },
@@ -5423,7 +5423,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/082.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_chain_heal",
     "effect": "Restore 3 Health to target friendly character. Then chain to two other characters, restoring 2 and 1 Health.",
     "effectPl": "Przywróć 3 pkt. zdrowia wybranej sojuszniczej postaci. Następnie przeskocz na dwie inne postacie, przywracając 2 i 1 pkt. zdrowia."
   },
@@ -5446,7 +5446,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/083.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_elrathsprotection",
     "effect": "Give +1/+1 to your creatures.",
     "effectPl": "Daj +1/+1 swoim istotom."
   },
@@ -5469,7 +5469,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/084.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_lay_of_hands",
     "effect": "Give +1/+1 to target friendly creature for each friendly Human on the board.",
     "effectPl": "Daj +1/+1 wybranej sojuszniczej istocie za każdego sojuszniczego Człowieka na planszy."
   },
@@ -5492,7 +5492,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/085.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_sunburst",
     "effect": "Deal 3 damage to enemy Hero and adjacent creatures.",
     "effectPl": "Zadaj 3 pkt. obrażeń wrogiemu Bohaterowi i sąsiadującym istotom."
   },
@@ -5515,7 +5515,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/086.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_divine_intervention",
     "effect": "Restore 10 Health to target character and give it Holy shield.",
     "effectPl": "Przywróć 10 pkt. zdrowia wybranej postaci i daj jej Świętą Tarczę."
   },
@@ -5538,7 +5538,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/087.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_resurrection",
     "effect": "Summon the last friendly creature that died.",
     "effectPl": "Przywołaj ostatnią sojuszniczą istotę, która zginęła."
   },
@@ -5584,7 +5584,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/089.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_wind_arrows",
     "effect": "Give Ranged to target creature.",
     "effectPl": "Daj Atak z dystansu wybranej istocie."
   },
@@ -5607,7 +5607,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/090.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_wind_shield",
     "effect": "Give -2 Attack to all enemy Ranged characters until end of round.",
     "effectPl": "Daj wszystkim wrogim postaciom z Atakiem z dystansu -2 do ataku do końca rundy."
   },
@@ -5630,7 +5630,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/091.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_air_trap",
     "effect": "Destroy target creature with Fly.",
     "effectPl": "Zniszcz wybraną istotę z Lotem."
   },
@@ -5653,7 +5653,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/092.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_lightning_bolt",
     "effect": "Deal 3 damage to target entity.",
     "effectPl": "Zadaj 3 pkt. obrażeń wybranemu bytowi."
   },
@@ -5676,7 +5676,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/093.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_cyclone",
     "effect": "Return target creature to its owner's hand.",
     "effectPl": "Zwróć wybraną istotę na rękę jej właściciela."
   },
@@ -5699,7 +5699,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/094.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_lightning_speed",
     "effect": "Give Double Attack to target creature.",
     "effectPl": "Daj Podwójny atak wybranej istocie."
   },
@@ -5722,7 +5722,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/095.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_blast_of_wind",
     "effect": "Stun target character and adjacent characters.",
     "effectPl": "Ogłusz wybraną postać i sąsiadujące postacie."
   },
@@ -5745,7 +5745,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/096.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_lightning_burst",
     "effect": "Deal 3 damage to target entity and adjacent entities.",
     "effectPl": "Zadaj 3 pkt. obrażeń wybranemu bytowi i sąsiadującym bytom."
   },
@@ -5768,7 +5768,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/097.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_chain_lightning",
     "effect": "Deal 5 damage to target entity. Then chain to two other entities, dealing 4 and 3 damage.",
     "effectPl": "Zadaj 5 pkt. obrażeń wybranemu bytowi. Następnie przeskocz na dwa inne byty, zadając 4 i 3 pkt. obrażeń."
   },
@@ -5791,7 +5791,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/098.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_town_portal",
     "effect": "Spend all your Gold. Summon a random Creature with a cost based on Gold spent.",
     "effectPl": "Wydaj całe swoje złoto. Przywołaj losową Istotę o koszcie zależnym od wydanego złota."
   },
@@ -5814,7 +5814,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/099.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_arcane_armor",
     "effect": "Give Immune to Spells to target character this round.",
     "effectPl": "Daj Odporność na zaklęcia wybranej postaci w tej rundzie."
   },
@@ -5837,7 +5837,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/100.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_minor_recall",
     "effect": "Draw 1 card. Draw a random Might spell from your Graveyard.",
     "effectPl": "Dobierz 1 kartę. Dobierz losowe zaklęcie Potęgi ze swojego cmentarza."
   },
@@ -5860,7 +5860,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/101.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_dispel_magic",
     "effect": "Dispel target creature.",
     "effectPl": "Rozprosz efekty wybranej istoty."
   },
@@ -5883,7 +5883,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/102.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_slow",
     "effect": "Target creature can't attack this round.",
     "effectPl": "Wybrana istota nie może atakować w tej rundzie."
   },
@@ -5906,7 +5906,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/103.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_magic_steal",
     "effect": "Dispel target enemy creature. All effects dispelled this way goes to a random friendly creature.",
     "effectPl": "Rozprosz efekty wybranej wrogiej istoty. Wszystkie rozproszone w ten sposób efekty trafiają do losowej sojuszniczej istoty."
   },
@@ -5929,7 +5929,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/104.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_void_ripple",
     "effect": "Banish target creature.",
     "effectPl": "Wygnaj wybraną istotę."
   },
@@ -5952,7 +5952,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/105.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_time_jump",
     "effect": "Enemy creatures can't attack until end of round.",
     "effectPl": "Wrogie istoty nie mogą atakować do końca rundy."
   },
@@ -5975,7 +5975,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/106.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_implosion",
     "effect": "Deal 10 damage to target entity.",
     "effectPl": "Zadaj 10 pkt. obrażeń wybranemu bytowi."
   },
@@ -5998,7 +5998,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/107.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_regeneration",
     "effect": "Restore 2 Health to target character.",
     "effectPl": "Przywróć 2 pkt. zdrowia wybranej postaci."
   },
@@ -6021,7 +6021,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/108.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_vine_trap",
     "effect": "Deal 1 damage to target creature. If it has Fly, it can't attack this round.",
     "effectPl": "Zadaj 1 pkt. obrażeń wybranej istocie. Jeśli ma Lot, nie może atakować w tej rundzie."
   },
@@ -6044,7 +6044,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/109.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_natures_fortitude",
     "effect": "Give +4 Health to target creature.",
     "effectPl": "Daj +4 do zdrowia wybranej istocie."
   },
@@ -6067,7 +6067,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/110.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_rock_wall",
     "effect": "Summon 2 Rock Wall that can't attack for your opponent.",
     "effectPl": "Przywołaj 2 Skalne Mury, które nie mogą atakować, dla przeciwnika."
   },
@@ -6090,7 +6090,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/111.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_stone_shield",
     "effect": "Your Hero gains +2 Health.",
     "effectPl": "Twój Bohater zyskuje +2 do zdrowia."
   },
@@ -6113,7 +6113,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/112.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_fissure",
     "effect": "Destroy target building, deal 2 damage to adjacent entities.",
     "effectPl": "Zniszcz wybraną budowlę i zadaj 2 pkt. obrażeń sąsiadującym bytom."
   },
@@ -6136,7 +6136,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/113.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_petrification",
     "effect": "Give Protector and Can't Attack to target creature.",
     "effectPl": "Daj Obrońcę i brak możliwości ataku wybranej istocie."
   },
@@ -6159,7 +6159,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/114.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_putrid_dragons_breath",
     "effect": "Set target Creature's Health to 1.",
     "effectPl": "Ustaw zdrowie wybranej istoty na 1."
   },
@@ -6182,7 +6182,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/115.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_stone_spike",
     "effect": "Deal 1 damage to all non-Flying enemy entities.",
     "effectPl": "Zadaj 1 pkt. obrażeń wszystkim wrogim bytom bez Lotu."
   },
@@ -6205,7 +6205,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/116.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_wasp_swarm",
     "effect": "Stun target creature. Create a Wasp Swarm in your hand.",
     "effectPl": "Ogłusz wybraną istotę.Stwórz w ręce Rój Os."
   },
@@ -6228,7 +6228,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/117.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_mass_regeneration",
     "effect": "Restore 4 Health to target character and adjacent characters.",
     "effectPl": "Przywróć 4 pkt. zdrowia wybranej postaci i sąsiadującym postaciom."
   },
@@ -6251,7 +6251,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/118.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_call_of_the_pack",
     "effect": "Summon 2 Dire Wolves. Give +1/+1 to all friendly Beasts.",
     "effectPl": "Przywołaj 2 Olbrzymie Wilki. Daj +1/+1 wszystkim sojuszniczym Bestiom."
   },
@@ -6274,7 +6274,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/119.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_the_might_of_nature",
     "effect": "Double the attack value of friendly creatures until end of round.",
     "effectPl": "Podwój wartość ataku sojuszniczych istot do końca rundy."
   },
@@ -6297,7 +6297,7 @@ window.APP_DATA = {
     "attack": null,
     "health": null,
     "image": "./images/120.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_deep_roots",
     "effect": "Target enemy creature can't attack this round. Chain to 2 other characters.",
     "effectPl": "Wybrana wroga istota nie może atakować w tej rundzie. Przeskakuje na 2 inne postacie."
   },
@@ -6318,7 +6318,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/121.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_dwarvensmith",
     "effect": "Activate: Your hero has +3 Attack until end of round.",
     "effectPl": "Aktywacja: twój Bohater ma +3 do ataku do końca rundy."
   },
@@ -6339,7 +6339,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/122.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_healing_tent",
     "effect": "Activate: Restore 3 Health to target character.",
     "effectPl": "Aktywacja: przywróć 3 pkt. zdrowia wybranej postaci."
   },
@@ -6381,7 +6381,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 6,
     "image": "./images/124.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_angels_temple",
     "effect": "Activate: Reduce the cost of all friendly Angels by 1 for the rest of this game.",
     "effectPl": "Aktywacja: zmniejsz koszt wszystkich sojuszniczych Aniołów o 1 do końca tej gry."
   },
@@ -6402,7 +6402,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 6,
     "image": "./images/125.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_town_hall",
     "effect": "Gold Production +1. Activate: Increase this building Gold Production by 1.",
     "effectPl": "Produkcja złota +1. Aktywacja: zwiększ Produkcję złota tej budowli o 1."
   },
@@ -6423,7 +6423,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/126.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_graveyard",
     "effect": "Activate: Summon a random creature that cost 3 or less from your Graveyard.",
     "effectPl": "Aktywacja: przywołaj losową istotę o koszcie 3 lub mniejszym ze swojego cmentarza."
   },
@@ -6465,7 +6465,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 6,
     "image": "./images/128.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_vampire_ritual_altar",
     "effect": "Activate: Give +2/+2 to target friendly Vampire.",
     "effectPl": "Aktywacja: daj wybranemu sojuszniczemu Wampirowi +2/+2."
   },
@@ -6486,7 +6486,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/129.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_altar_of_asha",
     "effect": "Activate: Destroy a random creature for both players.",
     "effectPl": "Aktywacja: zniszcz losową istotę u obu graczy."
   },
@@ -6507,7 +6507,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 8,
     "image": "./images/130.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_hangman_tree",
     "effect": "Activate: Summon a random Spider.",
     "effectPl": "Aktywacja: przywołaj losowego Pająka."
   },
@@ -6528,7 +6528,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 4,
     "image": "./images/131.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_sacrificial_pit",
     "effect": "Activate: Deal 1 damage to your Hero, give it +1 Attack.",
     "effectPl": "Aktywacja: zadaj 1 pkt. obrażeń swojemu Bohaterowi i daj mu +1 do ataku."
   },
@@ -6570,7 +6570,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 8,
     "image": "./images/133.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_heretic_library",
     "effect": "Activate: Add a random Fire spell to your hand. Deal 2 damage to your Hero.",
     "effectPl": "Aktywacja: dodaj losowe zaklęcie Ognia do ręki. Zadaj 2 pkt. obrażeń swojemu Bohaterowi."
   },
@@ -6591,7 +6591,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 4,
     "image": "./images/134.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_spawning_chamber",
     "effect": "Activate: Summon 2 Breeder Larva.",
     "effectPl": "Aktywacja: przywołaj 2 Larwy Reproduktora."
   },
@@ -6612,7 +6612,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/135.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_throne_of_ahribban",
     "effect": "Activate: Set both heroes' health to the lower of the two.",
     "effectPl": "Aktywacja: ustaw zdrowie obu bohaterów na niższą z tych wartości."
   },
@@ -6633,7 +6633,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/136.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_arcane_orb",
     "effect": "Activate: Spellpower +2 until end of round.",
     "effectPl": "Aktywacja: Moc Zaklęć +2 do końca rundy."
   },
@@ -6654,7 +6654,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/137.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_crimson_tower",
     "effect": "Fly\nActivate: Add a random Wizard to your Shelve.",
     "effectPl": "Lot\nAktywacja: dodaj losowego Czarodzieja."
   },
@@ -6675,7 +6675,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/138.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_foundry",
     "effect": "Activate: Destroy target friendly artifact. Summon a random Construct.",
     "effectPl": "Aktywacja: zniszcz wybrany sojuszniczy artefakt. Przywołaj losowy Konstrukt."
   },
@@ -6717,7 +6717,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/140.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_storm_terrace",
     "effect": "Fly\nActivate: Deal 1 damage to target creature. Then chain to two other creatures, dealing 2 and 3 damage.",
     "effectPl": "Lot\nAktywacja: zadaj 1 pkt. obrażeń wybranej istocie. Następnie przeskocz na dwie inne istoty, zadając 2 i 3 pkt. obrażeń."
   },
@@ -6738,7 +6738,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/141.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_blood_shaman_hut",
     "effect": "Activate: Give +2 Attack to target creature.",
     "effectPl": "Aktywacja: daj wybranej istocie +2 do ataku."
   },
@@ -6759,7 +6759,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 4,
     "image": "./images/142.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_bloodscar_totem",
     "effect": "Activate: Destroy all damaged enemy creatures.",
     "effectPl": "Aktywacja: zniszcz wszystkie ranne wrogie istoty."
   },
@@ -6780,7 +6780,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 6,
     "image": "./images/143.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_arena",
     "effect": "Deploy & Activate: Highest-Attack creatures of both sides deal damage to each other.",
     "effectPl": "Rozstawienie i Aktywacja: istoty o najwyższym ataku po obu stronach zadają sobie nawzajem obrażenia."
   },
@@ -6801,7 +6801,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 6,
     "image": "./images/144.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_orc_camp",
     "effect": "Activate: Shelve an Orc.",
     "effectPl": "Aktywacja: odłóż Orka."
   },
@@ -6822,7 +6822,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 6,
     "image": "./images/145.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_embassy",
     "effect": "Activate: Summon a random Neutral Creature with a cost based on your opponent's Gold.",
     "effectPl": "Aktywacja: przywołaj losową Neutralną Istotę o koszcie zależnym od złota przeciwnika."
   },
@@ -6864,7 +6864,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/147.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_mystic_pond",
     "effect": "Activate: Gain 4 Gold.",
     "effectPl": "Aktywacja: zyskaj 4 szt. złota."
   },
@@ -6906,7 +6906,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 5,
     "image": "./images/149.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_sylvan_ballista",
     "effect": "Activate: Deal 4 damage to target creature or building.",
     "effectPl": "Aktywacja: zadaj 4 pkt. obrażeń wybranej istocie lub budowli."
   },
@@ -6927,7 +6927,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 6,
     "image": "./images/150.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_tower_of_the_elders",
     "effect": "Activate: Return target friendly creature to your hand.",
     "effectPl": "Aktywacja: zwróć wybraną sojuszniczą istotę na rękę."
   },
@@ -6948,7 +6948,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/151.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_war_banner",
     "effect": "Adjacent characters have +1 Attack.\nActivate: Increase this bonus by 1 until end of round.",
     "effectPl": "Sąsiadujące postacie mają +1 do ataku.\nAktywacja: zwiększ ten bonus o 1 do końca rundy."
   },
@@ -6969,7 +6969,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/152.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_barricade",
     "effect": "Deploy & Activate: Give Protector to adjacent creatures.",
     "effectPl": "Rozstawienie i Aktywacja: daj Obrońcę sąsiadującym istotom."
   },
@@ -6990,7 +6990,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 4,
     "image": "./images/153.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_marketplace",
     "effect": "Activate: Shelve 1 card.",
     "effectPl": "Aktywacja: odłóż 1 kartę."
   },
@@ -7011,7 +7011,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 8,
     "image": "./images/154.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_prison",
     "effect": "Activate: Target Creature cannot attack this round.",
     "effectPl": "Aktywacja: wybrana istota nie może atakować w tej rundzie."
   },
@@ -7032,7 +7032,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/155.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_temple",
     "effect": "Deploy & Activate: Give +2 Health to adjacent characters.",
     "effectPl": "Rozstawienie i Aktywacja: daj +2 do zdrowia sąsiadującym postaciom."
   },
@@ -7053,7 +7053,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 6,
     "image": "./images/156.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_training_ground",
     "effect": "Activate: Give +1/+1 to your Hero.",
     "effectPl": "Aktywacja: daj swojemu Bohaterowi +1/+1."
   },
@@ -7074,7 +7074,7 @@ window.APP_DATA = {
     "attack": null,
     "health": 3,
     "image": "./images/157.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_warding_pillars",
     "effect": "Adjacent characters have Immune to Spells.\nActivate: Destroy this building and make the bonus permanent.",
     "effectPl": "Sąsiadujące postacie mają Odporność na zaklęcia.\nAktywacja: zniszcz tę budowlę i spraw, by bonus był stały."
   },
@@ -7095,7 +7095,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/158.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_soldier",
     "effect": "",
     "effectPl": ""
   },
@@ -7116,7 +7116,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/159.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_silverback",
     "effect": "",
     "effectPl": ""
   },
@@ -7158,7 +7158,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/161.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_griffin_crossbowman",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -7179,7 +7179,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/162.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_healing_sister",
     "effect": "Deploy: Restore 3 Health to target character.",
     "effectPl": "Rozmieszczenie: przywracasz 3 pkt zdrowia wybranej postaci."
   },
@@ -7200,7 +7200,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/163.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_holy_praetorian",
     "effect": "Protector \nHoly Shield",
     "effectPl": "Obrońca \nŚwięta Tarcza"
   },
@@ -7221,7 +7221,7 @@ window.APP_DATA = {
     "attack": 12,
     "health": 12,
     "image": "./images/202.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_gold_dragon",
     "effect": "Fly\nDeploy: Restore 3 Health to friendly characters.",
     "effectPl": "Lot\nRozmieszczenie: przywracasz 3 pkt. zdrowia sojuszniczym postaciom."
   },
@@ -7242,7 +7242,7 @@ window.APP_DATA = {
     "attack": 7,
     "health": 7,
     "image": "./images/203.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sandalphon_lord_of_power",
     "effect": "Fly\nDeploy: Give +7/+7 to your Hero.",
     "effectPl": "Lot\nRozmieszczenie: przyznaje +7/+7 twojemu Bohaterowi."
   },
@@ -7263,7 +7263,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/204.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_skeleton",
     "effect": "",
     "effectPl": ""
   },
@@ -7284,7 +7284,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/205.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lingering_ghost",
     "effect": "Fly",
     "effectPl": "Lot"
   },
@@ -7305,7 +7305,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/206.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_rotting_zombie",
     "effect": "Protector",
     "effectPl": "Obrońca"
   },
@@ -7326,7 +7326,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/207.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blood_ritualist",
     "effect": "Death: Reduce the cost of a random Vampire in your hand by 2.",
     "effectPl": "Śmierć: Zmniejsza koszt losowego wampira w twojej ręce o 2."
   },
@@ -7347,7 +7347,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/208.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dark_wood_hermit",
     "effect": "Enemy Hero has -1 Attack.",
     "effectPl": "Wrogi Bohater traci 1 do ataku."
   },
@@ -7368,7 +7368,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/209.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_newborn_vampire",
     "effect": "Lifeleech",
     "effectPl": "Wysysanie życia"
   },
@@ -7389,7 +7389,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/210.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_plague_zombie",
     "effect": "Deploy: Give -2 Attack to a random enemy creature.",
     "effectPl": "Rozmieszczenie: odbiera -2 pkt. ataku losowej istocie przeciwnika."
   },
@@ -7410,7 +7410,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 1,
     "image": "./images/211.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_skeleton_spearman",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -7431,7 +7431,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/212.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_venom_soldier",
     "effect": "Enemy creatures have -1 Attack.",
     "effectPl": "Istoty przeciwnika tracą 1 pkt. ataku."
   },
@@ -7452,7 +7452,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/213.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wretched_ghoul",
     "effect": "",
     "effectPl": ""
   },
@@ -7473,7 +7473,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/214.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_decay_spitter",
     "effect": "Death: Stun a random enemy character.",
     "effectPl": "Śmierć: ogłuszenie losowej postaci przeciwnika."
   },
@@ -7515,7 +7515,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 5,
     "image": "./images/216.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_moonsilk_spinner",
     "effect": "Whenever your opponent summons a creature with Fly, Stun it.",
     "effectPl": "Za każdym razem, gdy przeciwnik przywoła istotę z umiejętnością Lotu, ogłuszasz ją."
   },
@@ -7536,7 +7536,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/217.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_necromancer_apprentice",
     "effect": "Deploy: Summon a random creature that costs 2 or less from your Graveyard.",
     "effectPl": "Rozmieszczenie: ze swojego cmentarza przywołujesz losową istotę, której koszt przywołania wynosi maksymalnie 2."
   },
@@ -7557,7 +7557,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/218.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_necromancer_reinforcer",
     "effect": "Your Undead creatures cost 1 less.",
     "effectPl": "Zmniejsza koszt twoich nieumarłych o 1."
   },
@@ -7578,7 +7578,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/219.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_neophyte_lich",
     "effect": "Ranged",
     "effectPl": "Atak z dystansu"
   },
@@ -7599,7 +7599,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/220.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_putrid_ghoul",
     "effect": "Whenever a creature dies, gain +1 Attack.",
     "effectPl": "Za każdą śmierć istoty zyskujesz +1 do ataku."
   },
@@ -7620,7 +7620,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/221.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_rotting_mummy",
     "effect": "Death: Summon a Rotting Zombie.",
     "effectPl": "Śmierć: przywołuje Gnijącego Zombie."
   },
@@ -7662,7 +7662,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 4,
     "image": "./images/223.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_banshee",
     "effect": "Deploy: Stun a random enemy creature.",
     "effectPl": "Rozmieszczenie: ogłuszenie losowej istoty wroga."
   },
@@ -7683,7 +7683,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/224.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bone_setter",
     "effect": "Deploy: Summon 2 Skeletons.",
     "effectPl": "Rozmieszczenie: przywołujesz 2 szkielety."
   },
@@ -7704,7 +7704,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/225.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_corpse_cart",
     "effect": "Death: Summon 2 random Undead that cost 2.",
     "effectPl": "Śmierć: przywołuje 2 losowych nieumarłych, których koszt przywołania wynosi 2."
   },
@@ -7725,7 +7725,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/226.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_fate_sealer",
     "effect": "Whenever a friendly creature dies, Shelve 1 card.",
     "effectPl": "Za każdym razem, gdy sojusznicza istota zginie, odkładasz 1 kartę."
   },
@@ -7746,7 +7746,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 5,
     "image": "./images/227.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lamasu",
     "effect": "Fly",
     "effectPl": "Lot"
   },
@@ -7767,7 +7767,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 4,
     "image": "./images/228.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_undead_minotaur",
     "effect": "Protector",
     "effectPl": "Obrońca"
   },
@@ -7788,7 +7788,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/229.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_vengeful_specter",
     "effect": "Fly\nStrike: Stun",
     "effectPl": "Lot\nUderzenie: ogłuszenie"
   },
@@ -7851,7 +7851,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/232.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_soul_consuming_lich",
     "effect": "Ranged\nSlay: Gain +2/+2.",
     "effectPl": "Atak z dystansu\nUśmiercenie: zyskujesz +2/+2."
   },
@@ -7872,7 +7872,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/233.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_vampire_assassin",
     "effect": "Deploy: Destroy target enemy creature.",
     "effectPl": "Rozmieszczenie: niszczysz wybraną istotę wroga."
   },
@@ -7893,7 +7893,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/234.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_vampire_knight",
     "effect": "Fly\nLifeleech\nImmune to Retaliation",
     "effectPl": "Lot\nWysysanie życia\nOdporność na kontratak"
   },
@@ -7914,7 +7914,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/235.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_archlich",
     "effect": "Ranged\nCleave",
     "effectPl": "Atak z dystansu\nRozpłatanie"
   },
@@ -7935,7 +7935,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 5,
     "image": "./images/236.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_eternal_archon",
     "effect": "Death: This creature is revived Stunned, or Banish it if it already died this round.",
     "effectPl": "Śmierć: ożywiona istota jest ogłuszona lub zostaje przepędzona, jeżeli już zginęła w tej rundzie."
   },
@@ -7977,7 +7977,7 @@ window.APP_DATA = {
     "attack": 7,
     "health": 5,
     "image": "./images/238.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ghost_dragon",
     "effect": "Fly\nStrike: Stun",
     "effectPl": "Lot\nUderzenie: ogłuszenie"
   },
@@ -7998,7 +7998,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 8,
     "image": "./images/239.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_namtaru_channeler",
     "effect": "Double Attack\nWhenever a spell is cast, gain +1 Attack.",
     "effectPl": "Podwójny atak\nZa każdym razem, gdy rzucane jest zaklęcie, zyskujesz +1 do ataku."
   },
@@ -8019,7 +8019,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 6,
     "image": "./images/240.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_nergal_lord_of_pestilence",
     "effect": "After each of your combat turn, give -1 Attack and deal 1 damage to all non-Undead creatures.",
     "effectPl": "Po każdej turze starcia wszystkie istoty niebędące nieumarłymi tracą 1 pkt. ataku i odnoszą 1 pkt. obrażeń."
   },
@@ -8040,7 +8040,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 7,
     "image": "./images/241.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_plague_bearer",
     "effect": "Enemy creatures have -1 Attack.",
     "effectPl": "Istoty przeciwnika tracą 1 pkt. ataku."
   },
@@ -8061,7 +8061,7 @@ window.APP_DATA = {
     "attack": 0,
     "health": 8,
     "image": "./images/242.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_putrid_dragon",
     "effect": "Protector\nDeploy: Gain +1 Attack for each creature in your Graveyard.",
     "effectPl": "Obrońca\nRozmieszczenie: zyskujesz +1 do ataku za każdą istotę na swoim cmentarzu."
   },
@@ -8082,7 +8082,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 6,
     "image": "./images/243.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_vampire_guard",
     "effect": "Protector\nLifeleech",
     "effectPl": "Obrońca\nWysysanie życia"
   },
@@ -8103,7 +8103,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 7,
     "image": "./images/244.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_vampire_lord",
     "effect": "Fly\nLifeleech\nImmune to Retaliation",
     "effectPl": "Lot\nWysysanie życia\nOdporność na kontratak"
   },
@@ -8124,7 +8124,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/164.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_legionnaire",
     "effect": "",
     "effectPl": ""
   },
@@ -8145,7 +8145,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/165.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_tithe_collector",
     "effect": "Gold Production +1",
     "effectPl": "Produkcja złota +1"
   },
@@ -8166,7 +8166,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 3,
     "image": "./images/166.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_vestal",
     "effect": "At the end of the round, restore 2 Health to friendly characters.",
     "effectPl": "Na koniec rundy przywracasz 2 pkt zdrowia sojuszniczym postaciom."
   },
@@ -8187,7 +8187,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 2,
     "image": "./images/167.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wolf_praetorian",
     "effect": "Adjacent Beasts gain Protector.",
     "effectPl": "Sąsiadujące bestie zyskują Obrońcę."
   },
@@ -8208,7 +8208,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 5,
     "image": "./images/169.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_falcon_praetorian",
     "effect": "",
     "effectPl": ""
   },
@@ -8229,7 +8229,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 4,
     "image": "./images/170.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_holy_priest",
     "effect": "Deploy: Give Holy Shield to target character.",
     "effectPl": "Rozmieszczenie: przyznajesz Świętą Tarczę wybranej postaci."
   },
@@ -8250,7 +8250,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/171.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_loyal_griffin",
     "effect": "Fly",
     "effectPl": "Lot"
   },
@@ -8271,7 +8271,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/172.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_watchman",
     "effect": "Ranged\nWhenever your opponent summons a creature during the combat phase, deal 2 damage to it.",
     "effectPl": "Atak z dystansu\nZa każdym razem, gdy przeciwnik przywoła istotę w fazie walki, zadajesz jej 2 pkt. obrażeń."
   },
@@ -8292,7 +8292,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/173.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_angel_of_salvation",
     "effect": "Deploy: Target friendly creature gains +1/+1.",
     "effectPl": "Rozmieszczenie: wybrana sojusznicza istota zyskuje +1/+1."
   },
@@ -8313,7 +8313,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/174.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blazing_glory",
     "effect": "Whenever a friendly character is healed, gain +1/+1.",
     "effectPl": "Za każdym razem, gdy sojusznicza postać zostanie uleczona, zyskujesz +1/+1."
   },
@@ -8334,7 +8334,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 5,
     "image": "./images/175.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_eleonore_voice_of_harmony",
     "effect": "Whenever a friendly creature is summoned, give it Holy Shield.",
     "effectPl": "Za każdym razem, gdy przywołasz sojuszniczą istotę, przyznajesz jej Świętą Tarczę."
   },
@@ -8355,7 +8355,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 4,
     "image": "./images/176.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blessing_inquisitor",
     "effect": "Adjacent characters have +2 Attack.",
     "effectPl": "Sąsiadujące postacie zyskują +2 do ataku."
   },
@@ -8397,7 +8397,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/178.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_elite_squire",
     "effect": "Protector\nDeploy: Gain +1/+1 for each friendly artifact on the board.",
     "effectPl": "Obrońca\nRozmieszczenie: zyskujesz +1/+1 za każdy przyjazny artefakt na planszy."
   },
@@ -8418,7 +8418,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 4,
     "image": "./images/179.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_griffin_captain",
     "effect": "Fly\nFlanking: Other friendly characters gain +2 Attack until end of round.",
     "effectPl": "Lot\nFlankowanie: do końca rundy inne sojusznicze postacie zyskują +2 do ataku."
   },
@@ -8439,7 +8439,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 4,
     "image": "./images/180.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_immaculate_glory",
     "effect": "Other friendly creatures have +1 Attack.",
     "effectPl": "Inne sojusznicze istoty zyskują +1 do ataku."
   },
@@ -8502,7 +8502,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/183.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sun_rider",
     "effect": "Flanking: Gain +2 Attack for this attack.",
     "effectPl": "Flankowanie: podczas tego ataku zyskujesz +2 do ataku."
   },
@@ -8523,7 +8523,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 5,
     "image": "./images/184.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_treasurer",
     "effect": "Gold Production +2",
     "effectPl": "Produkcja złota +2"
   },
@@ -8565,7 +8565,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/186.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_crusader_commander",
     "effect": "Deploy: Give +1/+1 to adjacent characters.",
     "effectPl": "Rozmieszczenie: przyznaje +1/+1 sąsiadującym postaciom."
   },
@@ -8586,7 +8586,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 4,
     "image": "./images/187.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_crusader_sergeant",
     "effect": "Deploy: Gain the Initiative.",
     "effectPl": "Rozmieszczenie: zyskujesz inicjatywę."
   },
@@ -8628,7 +8628,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/189.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_scattershot_marksman",
     "effect": "Ranged\nDouble Attack",
     "effectPl": "Atak z dystansu\nPodwójny atak"
   },
@@ -8649,7 +8649,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 5,
     "image": "./images/190.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sun_crusader",
     "effect": "Flanking: Gain +3 Attack for this attack.",
     "effectPl": "Flankowanie: podczas tego ataku zyskujesz +3 do ataku."
   },
@@ -8712,7 +8712,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/193.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wolf_guard",
     "effect": "Deploy: Summon 2 Dire Wolves.",
     "effectPl": "Rozmieszczenie: przywołujesz 2 Olbrzymie Wilki."
   },
@@ -8733,7 +8733,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/194.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_angel_of_mourning",
     "effect": "Fly\nDeploy: Restore 1 Health to your Hero for each creature in your Graveyard.",
     "effectPl": "Lot\nRozmieszczenie: przywraca Bohaterowi 1 pkt. zdrowia za każdą istotę na twoim cmentarzu."
   },
@@ -8754,7 +8754,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 4,
     "image": "./images/195.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_imperial_guard",
     "effect": "Protector",
     "effectPl": "Obrońca"
   },
@@ -8775,7 +8775,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 5,
     "image": "./images/196.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_landsknecht",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
   },
@@ -8796,7 +8796,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 6,
     "image": "./images/197.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_warrior_seraph",
     "effect": "Fly",
     "effectPl": "Lot"
   },
@@ -8817,7 +8817,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/198.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_anael_angel_of_redemption",
     "effect": "Fly\nDeploy: Give +2/+2 to all friendly creatures.",
     "effectPl": "Lot\nRozmieszczenie: przyznaje +2/+2 wszystkim sojuszniczym istotom."
   },
@@ -8838,7 +8838,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 6,
     "image": "./images/199.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_angel_commander",
     "effect": "Fly\nDeploy: Gain the Initiative.",
     "effectPl": "Lot\nRozmieszczenie: zyskujesz inicjatywę."
   },
@@ -8859,7 +8859,7 @@ window.APP_DATA = {
     "attack": 8,
     "health": 8,
     "image": "./images/201.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_celestial",
     "effect": "Fly\nHoly Shield",
     "effectPl": "Lot\nŚwięta Tarcza"
   },
@@ -8880,7 +8880,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 1,
     "image": "./images/080.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_crimson_apprentice",
     "effect": "Ranged\nAdjacent Beasts have +1 Attack.",
     "effectPl": "Atak z dystansu\nSąsiadujące bestie zyskują +1 do ataku."
   },
@@ -8930,7 +8930,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/416.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_rakshasa_scout",
     "effect": "Deploy: If you have the initiative, draw 2 cards.",
     "effectPl": "Rozmieszczenie: jeśli masz inicjatywę, dobierasz 2 karty."
   },
@@ -8955,7 +8955,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/417.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_rakshasa_skirmisher",
     "effect": "Flanking: Gain +2 Attack for this attack.",
     "effectPl": "Flankowanie: podczas tego ataku zyskujesz +2 do ataku."
   },
@@ -9003,7 +9003,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/419.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_cabir_master",
     "effect": "Deploy: Give +1 charge to each friendly artifact on the board.",
     "effectPl": "Rozmieszczenie: przyznajesz +1 ładunek za każdy przyjazny artefakt na planszy."
   },
@@ -9027,7 +9027,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/420.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dancing_dervish",
     "effect": "Deploy: If you've cast a spell this round, deal 1 damage to 3 random enemy characters.",
     "effectPl": "Rozmieszczenie: jeśli w tej rundzie udało ci się już rzucić zaklęcie, zadajesz 1 pkt. obrażeń 3 losowym postaciom przeciwnika."
   },
@@ -9048,7 +9048,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/421.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_succubus_executioner",
     "effect": "Whenever another character attacks, gain +1 Attack until end of round.",
     "effectPl": "Za każdym razem, gdy inna postać atakuje, zyskujesz +1 do ataku do końca rundy."
   },
@@ -9069,7 +9069,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 5,
     "image": "./images/422.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_breeder_matron",
     "effect": "Whenever you summon a creature during the fight phase, give it +1/+1.",
     "effectPl": "Za każdym razem, gdy przywołujesz istotę w fazie walki, zyskujesz +1/+1."
   },
@@ -9090,7 +9090,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/423.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_demented",
     "effect": "Adjacent characters have +1 Attack.",
     "effectPl": "Sąsiadujące postaci zyskują +1 do ataku."
   },
@@ -9111,7 +9111,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/424.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_horned_demon",
     "effect": "Flanking: Gain +3 Attack for this attack.",
     "effectPl": "Flankowanie: podczas tego ataku zyskujesz +3 do ataku."
   },
@@ -9132,7 +9132,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/425.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_fate_bender",
     "effect": "Ranged\nDeploy: Shelve 1 Fire spell card from your Graveyard.",
     "effectPl": "Atak z dystansu\nRozmieszczenie: odkładasz 1 kartę zaklęcia ognia ze swojego cmentarza."
   },
@@ -9153,7 +9153,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/426.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_hell_hound",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
   },
@@ -9174,7 +9174,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/427.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lashing_lilim",
     "effect": "Whenever a friendly creature is summoned, deal 1 damage to it and it gain +2 Attack.",
     "effectPl": "Za każdym razem, gdy przywoływana jest sojusznicza istota, zadajesz jej 1 pkt. obrażeń, a ono zyskuje +2 do ataku."
   },
@@ -9195,7 +9195,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 3,
     "image": "./images/428.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_maniac_taskmaster",
     "effect": "Deploy: If you control 2 or more other creatures, gain +2/+1.",
     "effectPl": "Rozmieszczenie: jeśli kontrolujesz co najmniej 2 istoty, zyskujesz +2/+1."
   },
@@ -9216,7 +9216,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/429.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_spellhungry_breeder",
     "effect": "Whenever you cast a spell, gain +1 Attack.",
     "effectPl": "Za każdym razem, gdy rzucasz zaklęcie, zyskujesz +1 do ataku."
   },
@@ -9237,7 +9237,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/430.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_succubus",
     "effect": "Immune to Retaliation",
     "effectPl": "Odporność na kontratak"
   },
@@ -9258,7 +9258,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 4,
     "image": "./images/431.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_breeder_progenitor",
     "effect": "Whenever this creature is damaged, summon a Breeder Larva.",
     "effectPl": "Za każdym razem, gdy istota odnosi obrażenia, przywołujesz Larwę Reproduktora."
   },
@@ -9279,7 +9279,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 1,
     "image": "./images/432.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_chaos_seer",
     "effect": "Deploy: Shelve 2 spells cards. Deal 3 damage to your Hero.",
     "effectPl": "Rozmieszczenie: dobierasz 2 karty zaklęć. Twój Bohater odnosi 3 pkt. obrażeń."
   },
@@ -9300,7 +9300,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 6,
     "image": "./images/433.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dhamiria_caller_of_madness",
     "effect": "Fly\nAt the end of the round, inflict 1 damage to both Heroes for each creature on the board.",
     "effectPl": "Lot\nNa koniec rundy zadajesz obu Bohaterom po 1 punkcie obrażeń za każdą istotę na planszy."
   },
@@ -9321,7 +9321,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 2,
     "image": "./images/434.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_fire_hound",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
   },
@@ -9342,7 +9342,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 4,
     "image": "./images/435.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_horned_overseer",
     "effect": "",
     "effectPl": ""
   },
@@ -9363,7 +9363,7 @@ window.APP_DATA = {
     "attack": 1,
     "health": 5,
     "image": "./images/436.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ignatius",
     "effect": "Your Fire spells cost 0 during combat phase.",
     "effectPl": "Koszt twoich zaklęć ognia w fazie walki wynosi 0."
   },
@@ -9384,7 +9384,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 2,
     "image": "./images/437.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_succubus_seducer",
     "effect": "Immune to Retaliation\nStrike: Stun",
     "effectPl": "Odporność na kontratak\nUderzenie: ogłuszenie"
   },
@@ -9405,7 +9405,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 3,
     "image": "./images/438.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_thrall_of_hatred",
     "effect": "Fly",
     "effectPl": "Lot"
   },
@@ -9426,7 +9426,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 4,
     "image": "./images/439.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_void_arbiter",
     "effect": "Whenever your opponent casts a spell, Shelve 1 card.",
     "effectPl": "Za każdym razem, gdy twój przeciwnik rzuci zaklęcie, odkładasz 1 kartę."
   },
@@ -9447,7 +9447,7 @@ window.APP_DATA = {
     "attack": 7,
     "health": 4,
     "image": "./images/440.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lacerator",
     "effect": "",
     "effectPl": ""
   },
@@ -9468,7 +9468,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 3,
     "image": "./images/441.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_osmotic_breeder",
     "effect": "Deploy: Destroy target enemy artifact.",
     "effectPl": "Rozmieszczenie: niszczysz wybrany artefakt wroga."
   },
@@ -9489,7 +9489,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 5,
     "image": "./images/442.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_pit_lord",
     "effect": "Before attacking, summon a random 2-cost Demon.",
     "effectPl": "Przed atakiem przywołujesz losowego demona za 2 pkt."
   },
@@ -9510,7 +9510,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 3,
     "image": "./images/443.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ravager",
     "effect": "Protector",
     "effectPl": "Obrońca"
   },
@@ -9552,7 +9552,7 @@ window.APP_DATA = {
     "attack": 4,
     "health": 4,
     "image": "./images/445.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_soul_consuming_efreet",
     "effect": "Fly\nSlay: deal 1 damage to all enemy characters.",
     "effectPl": "Lot\nUśmiercenie: zadaje 1 pkt. obrażeń wszystkim postaciom przeciwnika."
   },
@@ -9573,7 +9573,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 3,
     "image": "./images/446.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_swelling_breeder",
     "effect": "Ranged\nCleave",
     "effectPl": "Atak z dystansu\nRozpłatanie"
   },
@@ -9594,7 +9594,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 7,
     "image": "./images/447.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_tormentor",
     "effect": "Whenever this creature is damaged, gain +2 Attack.",
     "effectPl": "Za każdym razem, gdy ta istota odniesie obrażenia, zyskuje +2 do ataku."
   },
@@ -9636,7 +9636,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 3,
     "image": "./images/449.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_doom_bringer",
     "effect": "Death: Deal 3 damage to the enemy Hero.",
     "effectPl": "Śmierć: zadaje 3 pkt obrażeń wrogiemu Bohaterowi."
   },
@@ -9657,7 +9657,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 6,
     "image": "./images/450.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_juggernaut",
     "effect": "Deploy: Destroy a random enemy building.",
     "effectPl": "Rozmieszczenie: niszczysz losowy budynek przeciwnika."
   },
@@ -9678,7 +9678,7 @@ window.APP_DATA = {
     "attack": 2,
     "health": 2,
     "image": "./images/451.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lava_spawn",
     "effect": "Fly\nDeploy: Summon 2 copies of itself.",
     "effectPl": "Lot\nRozmieszczenie: przywołuje 2 swoje kopie."
   },
@@ -9699,7 +9699,7 @@ window.APP_DATA = {
     "attack": 6,
     "health": 5,
     "image": "./images/452.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_phiras_prince_of_annihilation",
     "effect": "Adjacent characters have Cleave.",
     "effectPl": "Sąsiadujące postaci zyskują Rozpłatanie."
   },
@@ -9720,7 +9720,7 @@ window.APP_DATA = {
     "attack": 5,
     "health": 7,
     "image": "./images/453.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_abyssal_lord",
     "effect": "Before attacking, summon a random 3-cost Demon.",
     "effectPl": "Przed atakiem przywołujesz losowego demona za 3 pkt."
   },
@@ -9741,7 +9741,7 @@ window.APP_DATA = {
     "attack": 7,
     "health": 4,
     "image": "./images/454.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_abyssal_worm",
     "effect": "Protector\nDeploy: Destroy all enemy buildings.",
     "effectPl": "Obrońca\nRozmieszczenie: niszczysz wszystkie wrogie budynki."
   },
@@ -9762,7 +9762,7 @@ window.APP_DATA = {
     "attack": 7,
     "health": 6,
     "image": "./images/455.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_arch_devil",
     "effect": "Cleave",
     "effectPl": "Rozpłatanie"
   },
@@ -9783,7 +9783,7 @@ window.APP_DATA = {
     "attack": 3,
     "health": 2,
     "image": "./images/456.png",
-    "imageUrl": "",
+    "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_marksman",
     "effect": "Ranged\nDeploy: Deal 2 damage to target entity.",
     "effectPl": "Atak z dystansu\nRozmieszczenie: zadajesz 2 pkt. obrażeń wybranemu bytowi."
   },
