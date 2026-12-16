@@ -15,7 +15,8 @@ const APP_UPDATES = {
           'Aktualizacja lokalnej bazy pokazuje nowe, zmienione i usunięte karty, pozwala rozstrzygać konflikty, zachowuje karty użytkownika i tworzy kopię zapasową przed zapisaniem.',
           'Dodano obsługę zewnętrznego adresu grafiki (imageUrl) w rekordach kart, normalizacji i scalaniu danych.',
           'Dodano czytelny ekran pustej lub niekompletnej bazy kart z informacją, czego brakuje i jak przejść do bazy.',
-          'Uzupełniono bazę o nowe karty oraz zaktualizowano polskie tłumaczenia nazw i efektów.'
+          'Uzupełniono bazę o nowe karty oraz zaktualizowano polskie tłumaczenia nazw i efektów.',
+          'Import i aktualizacja bazy dopasowują karty najpierw po angielskiej nazwie; numer i ID pomagają rozstrzygać duplikaty.'
         ],
         en: [
           'Added the Draft Skull: once per draft, remove up to 3 cards from the current offer and draw replacements.',
@@ -23,7 +24,8 @@ const APP_UPDATES = {
           'Local database updates now preview new, changed, and removed cards, allow conflicts to be resolved, preserve user cards, and create a backup before saving.',
           'Added support for an external image URL (imageUrl) in card records, normalization, and data merging.',
           'Added a clear empty or incomplete database screen explaining what is missing and how to open the database.',
-          'Added new cards to the database and updated Polish card names and effects.'
+          'Added new cards to the database and updated Polish card names and effects.',
+          'Imports and database updates match cards by English name first; card number and ID help disambiguate duplicates.'
         ]
       }
     },

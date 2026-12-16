@@ -351,7 +351,7 @@ const I18N = {
 
     // Import & Preview Diff
     jsonPanelTitle: 'Import (Inteligentne Scalanie) i Eksport Bazy',
-    jsonPanelDesc: 'Wgraj plik JSON lub wklej kod — system zawsze łączy dane po numerze karty / ID / nazwie i przed zapisem wyświetla podgląd zmian do zatwierdzenia.',
+    jsonPanelDesc: 'Wgraj plik JSON lub wklej kod — system najpierw dopasowuje karty po angielskiej nazwie, a następnie po numerze karty i ID; przed zapisem wyświetla podgląd zmian do zatwierdzenia.',
     exportJsonBtn: '⬇️ Eksportuj bazę (JSON)...',
     importJsonFileBtn: '⬆️ Wgraj plik JSON',
     copyTemplateBtn: '📄 Skopiuj szablon JSON (EN + PL)',
@@ -708,7 +708,7 @@ const I18N = {
 
     // Import & Preview Diff
     jsonPanelTitle: 'Import (Smart Merge) & Export Database',
-    jsonPanelDesc: 'Upload a JSON file or paste code — imports always merge by card number / ID / name and show a review checklist before applying.',
+    jsonPanelDesc: 'Upload a JSON file or paste code — cards are matched by English name first, then by card number and ID; changes are shown for review before applying.',
     exportJsonBtn: '⬇️ Export Database (JSON)...',
     importJsonFileBtn: '⬆️ Upload JSON File',
     copyTemplateBtn: '📄 Copy JSON Template (EN + PL)',

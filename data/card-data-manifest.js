@@ -1,5 +1,5 @@
 window.CARD_DATA_MANIFEST = {
-  "revision": "2026-12-14-4-image-urls",
+  "revision": "2026-12-16-1-english-name-mapping",
   "cardNumbers": [
     "001",
     "002",

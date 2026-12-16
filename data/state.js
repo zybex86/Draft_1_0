@@ -188,6 +188,68 @@ function normalizeCardRecord(raw, idx = 0) {
   return normalized;
 }
 
+function findCardDataMatchIndex(cards, incoming, options = {}) {
+  const excludedIndexes = options.excludedIndexes || new Set();
+  const availableIndexes = cards
+    .map((card, index) => ({ card, index }))
+    .filter(({ index }) => !excludedIndexes.has(index));
+  const englishName = String(incoming.name || '').trim().normalize('NFC').toLowerCase();
+  const polishName = options.allowPolishName
+    ? String(incoming.namePl || '').trim().normalize('NFC').toLowerCase()
+    : '';
+  const requestedCardNumber = Object.prototype.hasOwnProperty.call(options, 'cardNumber')
+    ? options.cardNumber
+    : incoming.cardNumber;
+  const requestedId = Object.prototype.hasOwnProperty.call(options, 'id')
+    ? options.id
+    : incoming.id;
+  const cardNumber = normalizeCardNumber(requestedCardNumber);
+  const incomingId = String(requestedId || '');
+
+  const resolveCandidates = candidates => {
+    if (candidates.length === 1) return candidates[0].index;
+    if (candidates.length === 0) return -1;
+
+    if (cardNumber) {
+      const numberMatches = candidates.filter(({ card }) => normalizeCardNumber(card.cardNumber) === cardNumber);
+      if (numberMatches.length === 1) return numberMatches[0].index;
+    }
+
+    if (incomingId) {
+      const idMatches = candidates.filter(({ card }) => card.id === incomingId);
+      if (idMatches.length === 1) return idMatches[0].index;
+    }
+
+    return -1;
+  };
+
+  if (englishName && englishName !== 'unnamed card') {
+    const nameMatches = availableIndexes.filter(({ card }) =>
+      String(card.name || '').trim().normalize('NFC').toLowerCase() === englishName
+    );
+    if (nameMatches.length > 0) return resolveCandidates(nameMatches);
+  }
+
+  if (cardNumber) {
+    const numberMatches = availableIndexes.filter(({ card }) => normalizeCardNumber(card.cardNumber) === cardNumber);
+    if (numberMatches.length > 0) return resolveCandidates(numberMatches);
+  }
+
+  if (incomingId) {
+    const idMatches = availableIndexes.filter(({ card }) => card.id === incomingId);
+    if (idMatches.length > 0) return resolveCandidates(idMatches);
+  }
+
+  if (polishName) {
+    const polishNameMatches = availableIndexes.filter(({ card }) =>
+      String(card.namePl || '').trim().normalize('NFC').toLowerCase() === polishName
+    );
+    if (polishNameMatches.length > 0) return resolveCandidates(polishNameMatches);
+  }
+
+  return -1;
+}
+
 function getSourceDataRevision() {
   if (window.CARD_DATA_MANIFEST) {
     return String(window.CARD_DATA_MANIFEST.revision || window.CARD_DATA_MANIFEST.dataRevision || '').trim();
@@ -217,18 +279,18 @@ function readCardsFromDaneFile() {
   return rawList.filter(item => item && (item.name || item.namePl || item.type || item.cardNumber));
 }
 
-let sourceArtworkUrlsByNumber = null;
+let normalizedSourceCardsForArtwork = null;
 
 function getSourceArtworkUrl(card) {
-  if (!sourceArtworkUrlsByNumber) {
-    sourceArtworkUrlsByNumber = new Map(
-      readCardsFromDaneFile().map((sourceCard, index) => [
-        normalizeCardNumber(sourceCard.cardNumber ?? sourceCard.number ?? sourceCard.code ?? sourceCard.num ?? '', index),
-        String(sourceCard.imageUrl || '').trim()
-      ])
-    );
+  if (!normalizedSourceCardsForArtwork) {
+    normalizedSourceCardsForArtwork = readCardsFromDaneFile()
+      .map((sourceCard, index) => normalizeCardRecord(sourceCard, index));
   }
-  return sourceArtworkUrlsByNumber.get(normalizeCardNumber(card.cardNumber)) || '';
+  const sourceIndex = findCardDataMatchIndex(normalizedSourceCardsForArtwork, card, {
+    cardNumber: card.cardNumber,
+    id: card.id
+  });
+  return sourceIndex >= 0 ? normalizedSourceCardsForArtwork[sourceIndex].imageUrl : '';
 }
 
 function initAppState() {
@@ -245,17 +307,17 @@ function initAppState() {
     db = [];
   }
 
-  const sourceByNumber = new Map(
-    daneCards
-      .map((card, index) => [normalizeCardNumber(card.cardNumber ?? card.number ?? card.code ?? card.num ?? '', index), normalizeCardRecord(card, index)])
-      .filter(([number]) => number)
-  );
+  const normalizedSourceCards = daneCards.map((card, index) => normalizeCardRecord(card, index));
 
   db = db.map(card => {
     if (card.sourceKey && card.origin) return card;
-    const key = normalizeCardNumber(card.cardNumber);
-    const sourceCard = sourceByNumber.get(key);
+    const sourceIndex = findCardDataMatchIndex(normalizedSourceCards, card, {
+      cardNumber: card.cardNumber,
+      id: card.id
+    });
+    const sourceCard = sourceIndex >= 0 ? normalizedSourceCards[sourceIndex] : null;
     if (sourceCard) {
+      const key = normalizeCardNumber(sourceCard.cardNumber);
       return {
         ...card,
         sourceKey: key,

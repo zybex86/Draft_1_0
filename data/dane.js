@@ -1,6 +1,6 @@
 // Plik z danymi kart – zaczytywany przy starcie aplikacji
 window.APP_DATA = {
-  dataRevision: "2026-12-14-4-image-urls",
+  dataRevision: "2026-12-16-1-english-name-mapping",
   updatedAt: "2026-12-10",
   cards: [
   {
@@ -12,7 +12,7 @@ window.APP_DATA = {
     "faction": "Sylvan",
     "magicSchools": [],
     "tribe": "Elf",
-    "tribePl": "Człowiek",
+    "tribePl": "Elf",
     "rarity": "Rare",
     "tier": "F",
     "goldCost": 5,
@@ -22,7 +22,7 @@ window.APP_DATA = {
     "image": "./images/360.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sharpshooter",
     "effect": "Stealth\nRanged\nWhen attacking a Hero, gain +2 Attack.",
-    "effectPl": "Atak z dystansu\nRozmieszczenie: zadajesz 2 pkt. obrażeń wybranemu bytowi."
+    "effectPl": "Ukrycie\nAtak z dystansu\nGdy atakujesz Bohatera, zyskujesz +2 do ataku."
   },
   {
     "id": "unit_necropolis_atropos_tkacz_umarlych",

@@ -835,15 +835,13 @@ function applyEditedCardToPendingMergeItem(item, editedCard) {
   const normalizedEdited = applyCardRulesAndBalance({ ...editedCard });
   const normNum = normalizeCardNumber(normalizedEdited.cardNumber);
   const effectiveNum = (normNum && !isZeroPlaceholderCardNumber(normNum)) ? normNum : '';
-  const candName = String(normalizedEdited.name || '').trim().toLowerCase();
-  const candNamePl = String(normalizedEdited.namePl || '').trim().toLowerCase();
-
-  const matchedIdx = db.findIndex(c =>
-    (item.rawIncomingId && c.id === item.rawIncomingId) ||
-    (effectiveNum && c.cardNumber && normalizeCardNumber(c.cardNumber) === effectiveNum) ||
-    (candName && c.name && c.name.trim().toLowerCase() === candName) ||
-    (candNamePl && c.namePl && c.namePl.trim().toLowerCase() === candNamePl)
-  );
+  const matchedIdx = findCardDataMatchIndex(db, normalizedEdited, {
+    name: String(editedCard.name || '').trim(),
+    namePl: String(editedCard.namePl || '').trim(),
+    cardNumber: effectiveNum,
+    id: item.rawIncomingId,
+    allowPolishName: true
+  });
 
   if (matchedIdx >= 0) {
     item.isUpdate = true;
@@ -918,13 +916,20 @@ function prepareMergePreviewFromJson(parsed) {
     const isZeroAutoRequest = isZeroPlaceholderCardNumber(rawIncomingNum);
     const effectiveMatchNum = isZeroAutoRequest ? '' : rawIncomingNum;
 
-    const existingIdx = db.findIndex(c => isCardDataUpdateMode
-      ? effectiveMatchNum && normalizeCardNumber(c.cardNumber) === effectiveMatchNum
-      : (item.id && c.id === item.id) ||
-        (effectiveMatchNum && c.cardNumber && c.cardNumber === effectiveMatchNum) ||
-        (incoming.name && c.name.toLowerCase() === incoming.name.toLowerCase()) ||
-        (incoming.namePl && c.namePl && c.namePl.toLowerCase() === incoming.namePl.toLowerCase())
+    const usedExistingIndexes = new Set(
+      pendingMergeDiffItems
+        .filter(pending => pending.isUpdate && pending.existingIdx >= 0)
+        .map(pending => pending.existingIdx)
     );
+    const existingIdx = findCardDataMatchIndex(db, {
+      name: String(item.name || '').trim(),
+      namePl: String(item.namePl || '').trim()
+    }, {
+      cardNumber: effectiveMatchNum,
+      id: item.id,
+      allowPolishName: !isCardDataUpdateMode,
+      excludedIndexes: usedExistingIndexes
+    });
 
     let mergedCard;
     let isUpdate = false;
@@ -1473,21 +1478,23 @@ function commitCardDataUpdateDiff() {
     }
   });
 
-  const sourceByNumber = new Map(
-    readCardsFromDaneFile().map((source, index) => {
-      const normalized = normalizeCardRecord(source, index);
-      return [normalizeCardNumber(normalized.cardNumber), normalized];
-    })
-  );
+  const normalizedSourceCards = readCardsFromDaneFile()
+    .map((source, index) => normalizeCardRecord(source, index));
   nextDb.forEach(card => {
     const key = normalizeCardNumber(card.sourceKey || card.cardNumber);
-    const source = sourceByNumber.get(key);
-    if (!source || (card.origin !== 'source' && !card.sourceKey)) return;
-    card.sourceKey = key;
+    if (card.origin !== 'source' && !card.sourceKey) return;
+    const sourceIndex = findCardDataMatchIndex(normalizedSourceCards, card, {
+      cardNumber: key,
+      id: card.id
+    });
+    const source = sourceIndex >= 0 ? normalizedSourceCards[sourceIndex] : null;
+    if (!source) return;
+    const sourceKey = normalizeCardNumber(source.cardNumber);
+    card.sourceKey = sourceKey;
     card.sourceRevision = pendingCardDataUpdateRevision;
     card.sourceBaseline = {
       ...source,
-      sourceKey: key,
+      sourceKey,
       sourceRevision: pendingCardDataUpdateRevision,
       sourceBaseline: null,
       origin: 'source',

@@ -91,3 +91,38 @@ window.testGoldProductionAnalytics = function testGoldProductionAnalytics() {
     withHero: withHero.goldProductionTotal
   };
 };
+
+window.testCardDataMatchesEnglishNameFirst = function testCardDataMatchesEnglishNameFirst() {
+  const assert = (condition, message) => {
+    if (!condition) throw new Error(message);
+  };
+  const cards = [
+    { id: 'reused-id', cardNumber: '250', name: 'Expert Marksman', namePl: 'Strzelec Wyborowy' },
+    { id: 'sharpshooter', cardNumber: '360', name: 'Sharpshooter', namePl: 'Strzelec Wyborowy' },
+    { id: 'mentor-copy-a', cardNumber: '258', name: 'Djinn Mentor' },
+    { id: 'mentor-copy-b', cardNumber: '259', name: 'Djinn Mentor' }
+  ];
+
+  const nameMatch = findCardDataMatchIndex(cards, {
+    id: 'reused-id',
+    name: 'Sharpshooter',
+    namePl: 'Strzelec Wyborowy'
+  }, { cardNumber: '250', id: 'reused-id', allowPolishName: true });
+  assert(nameMatch === 1, 'English name must take priority over a reused ID and conflicting card number.');
+
+  const duplicateNameMatch = findCardDataMatchIndex(cards, {
+    name: 'Djinn Mentor'
+  }, { cardNumber: '259' });
+  assert(duplicateNameMatch === 3, 'Card number must disambiguate duplicate English names.');
+
+  const ambiguousNameMatch = findCardDataMatchIndex(cards, {
+    name: 'Djinn Mentor'
+  }, {});
+  assert(ambiguousNameMatch === -1, 'Ambiguous English names must not select an arbitrary card.');
+
+  return {
+    nameMatch: cards[nameMatch].name,
+    duplicateNameMatch: cards[duplicateNameMatch].cardNumber,
+    ambiguousNameMatch
+  };
+};
