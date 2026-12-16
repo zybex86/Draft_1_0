@@ -12,7 +12,7 @@ window.APP_DATA = {
     "faction": "Sylvan",
     "magicSchools": [],
     "tribe": "Elf",
-    "tribePl": "Elf",
+    "tribePl": "Człowiek",
     "rarity": "Rare",
     "tier": "F",
     "goldCost": 5,
@@ -22,7 +22,7 @@ window.APP_DATA = {
     "image": "./images/360.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sharpshooter",
     "effect": "Stealth\nRanged\nWhen attacking a Hero, gain +2 Attack.",
-    "effectPl": "Ukrycie\nAtak z dystansu\nPodczas ataku na Bohatera zyskaj +2 do ataku."
+    "effectPl": "Atak z dystansu\nRozmieszczenie: zadajesz 2 pkt. obrażeń wybranemu bytowi."
   },
   {
     "id": "unit_necropolis_atropos_tkacz_umarlych",
@@ -280,7 +280,7 @@ window.APP_DATA = {
     "id": "unit_academy_spellstealer_wizard",
     "cardNumber": "257",
     "name": "Spellstealer Wizard",
-    "namePl": "Czarodziej Złodziej Zaklęć",
+    "namePl": "Złodziej Czarów",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -295,18 +295,18 @@ window.APP_DATA = {
     "image": "./images/257.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_spellstealer_wizard",
     "effect": "Whenever you cast a spell, draw the top spell card from opponent's graveyard.",
-    "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, dobierz wierzchnią kartę zaklęcia z cmentarza przeciwnika."
+    "effectPl": "Za każdym razem, gdy rzucasz zaklęcie, dobierasz wierzchnią kartę zaklęcia z cmentarza przeciwnika."
   },
   {
     "id": "unit_academy_spirit_bound_djinn",
     "cardNumber": "258",
     "name": "Spirit-Bound Djinn",
-    "namePl": "Dżinn Związany Duchem",
+    "namePl": "Spętany Dżin",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
     "tribe": "Djinn",
-    "tribePl": "Dżinn",
+    "tribePl": "Dżin",
     "rarity": "Common",
     "tier": "F",
     "goldCost": 2,
@@ -316,13 +316,13 @@ window.APP_DATA = {
     "image": "./images/258.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_spirit_bound_djinn",
     "effect": "Fly\nAfter a spell is cast, this card returns to your hand.",
-    "effectPl": "Lot\nPo rzuceniu zaklęcia ta karta wraca na twoją rękę."
+    "effectPl": "Lot\nPo rzuceniu zaklęcia ta karta wraca do twojej ręki."
   },
   {
     "id": "unit_academy_spirit_traveler",
     "cardNumber": "259",
     "name": "Spirit Traveler",
-    "namePl": "Wędrowiec Duchów",
+    "namePl": "Duchowy Podróżnik",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -337,13 +337,13 @@ window.APP_DATA = {
     "image": "./images/259.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_spirit_traveller",
     "effect": "Strike: Shelve 1 card.",
-    "effectPl": "Uderzenie: odłóż 1 kartę."
+    "effectPl": "Uderzenie: odkładasz 1 kartę."
   },
   {
     "id": "unit_academy_arcane_eagle",
     "cardNumber": "260",
     "name": "Arcane Eagle",
-    "namePl": "Tajemny Orzeł",
+    "namePl": "Arkaniczny Orzeł",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -358,13 +358,13 @@ window.APP_DATA = {
     "image": "./images/260.png",
     "imageUrl": "",
     "effect": "Fly\nAt the start of the fight phase, create 1 Forgotten Spell in your hand.",
-    "effectPl": "Lot\nNa początku fazy walki stwórz w ręce 1 Zapomniane Zaklęcie."
+    "effectPl": "Lot\nNa początku fazy walki tworzysz 1 zapomniane zaklęcie w swojej ręce."
   },
   {
     "id": "unit_academy_arcane_sharpshooter",
     "cardNumber": "261",
     "name": "Arcane Sharpshooter",
-    "namePl": "Tajemny Strzelec",
+    "namePl": "Arkaniczny Strzelec Wyborowy",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -379,7 +379,7 @@ window.APP_DATA = {
     "image": "./images/261.png",
     "imageUrl": "",
     "effect": "Ranged\nStrike: Create 1 Forgotten Spell in your hand.",
-    "effectPl": "Atak z dystansu\nUderzenie: stwórz w ręce 1 Zapomniane Zaklęcie."
+    "effectPl": "Atak z dystansu\nUderzenie: tworzysz 1 zapomniane zaklęcie w swojej ręce."
   },
   {
     "id": "unit_academy_blademage",
@@ -421,13 +421,13 @@ window.APP_DATA = {
     "image": "./images/263.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_chronicler",
     "effect": "Whenever an enemy creature dies, Shelve 1 card.",
-    "effectPl": "Za każdym razem, gdy zginie wroga istota, odłóż 1 kartę."
+    "effectPl": "Za każdym razem, gdy wroga istota zginie, odkładasz 1 kartę."
   },
   {
     "id": "unit_academy_hasafah_the_unseen",
     "cardNumber": "264",
     "name": "Hasafah, the Unseen",
-    "namePl": "Hasafah Niewidzialny",
+    "namePl": "Hasafah, Niewidzialna Strzała",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -442,7 +442,7 @@ window.APP_DATA = {
     "image": "./images/264.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_hasafah_the_unseen_arrow",
     "effect": "Ranged\nDeploy: Deal 3 damage to a random enemy creature.\nSlay: Return this card to your hand.",
-    "effectPl": "Atak z dystansu\nRozstawienie: zadaj 3 pkt. obrażeń losowej wrogiej istocie.\nUśmiercenie: zwróć tę kartę na swoją rękę."
+    "effectPl": "Atak z dystansu\nRozmieszczenie: zadajesz 3 pkt. obrażeń losowej istocie przeciwnika.\nUśmiercenie: zabierasz kartę z powrotem do ręki."
   },
   {
     "id": "unit_academy_makeshift_golem",
@@ -463,7 +463,7 @@ window.APP_DATA = {
     "image": "./images/265.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_makeshift_golem",
     "effect": "Death: Shelve a Construct.",
-    "effectPl": "Śmierć: odłóż Konstrukt."
+    "effectPl": "Śmierć: odkładasz konstrukt."
   },
   {
     "id": "unit_academy_obsidian_gargoyle",
@@ -526,7 +526,7 @@ window.APP_DATA = {
     "image": "./images/268.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_scholar",
     "effect": "Whenever your Hero gains XP, gain +2/+2.",
-    "effectPl": "Za każdym razem, gdy twój Bohater zyska PD, zyskaj +2/+2."
+    "effectPl": "Za każdym razem, gdy twój Bohater zdobywa PD, zyskuje +2/+2."
   },
   {
     "id": "unit_academy_wizard_disciple",
@@ -547,13 +547,13 @@ window.APP_DATA = {
     "image": "./images/269.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wizard_disciple",
     "effect": "Whenever you cast a spell, gain +1/+1.",
-    "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, zyskaj +1/+1."
+    "effectPl": "Za każdym razem, gdy rzucasz zaklęcie, zyskujesz +1/+1."
   },
   {
     "id": "unit_academy_arcane_archer",
     "cardNumber": "270",
     "name": "Arcane Archer",
-    "namePl": "Tajemny Łucznik",
+    "namePl": "Arkaniczny Łucznik",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -574,12 +574,12 @@ window.APP_DATA = {
     "id": "unit_academy_djinn",
     "cardNumber": "271",
     "name": "Djinn",
-    "namePl": "Dżinn",
+    "namePl": "Dżin",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
     "tribe": "Djinn",
-    "tribePl": "Dżinn",
+    "tribePl": "Dżin",
     "rarity": "Common",
     "tier": "F",
     "goldCost": 4,
@@ -610,7 +610,7 @@ window.APP_DATA = {
     "image": "./images/272.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_guardian_golem",
     "effect": "Your Hero has Immune to Spells.",
-    "effectPl": "Twój Bohater ma Odporność na zaklęcia."
+    "effectPl": "Twój Bohater jest odporny na zaklęcia."
   },
   {
     "id": "unit_academy_arcanomancer",
@@ -631,7 +631,7 @@ window.APP_DATA = {
     "image": "./images/273.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_nethermancer",
     "effect": "Deploy: Dispel target creature.",
-    "effectPl": "Rozstawienie: rozprosz efekty wybranej istoty."
+    "effectPl": "Rozmieszczenie: rozproszenie wybranej istoty."
   },
   {
     "id": "unit_academy_shantiri_titan",
@@ -673,13 +673,13 @@ window.APP_DATA = {
     "image": "./images/275.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_void_sycophant",
     "effect": "At the start of the combat phase, add a random 1-cost spell to your hand.",
-    "effectPl": "Na początku fazy walki dodaj do ręki losowe zaklęcie o koszcie 1."
+    "effectPl": "Na początku fazy walki dobierasz losowe zaklęcie, którego koszt wynosi 1."
   },
   {
     "id": "unit_academy_wizard_tutor",
     "cardNumber": "276",
     "name": "Wizard Tutor",
-    "namePl": "Mentor Czarodziejów",
+    "namePl": "Czarodziej Nauczyciel",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -694,18 +694,18 @@ window.APP_DATA = {
     "image": "./images/276.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wizard_tutor",
     "effect": "Deploy: Shelve 1 spell card.",
-    "effectPl": "Rozstawienie: odłóż 1 kartę zaklęcia."
+    "effectPl": "Rozmieszczenie: odkładasz 1 kartę zaklęcia."
   },
   {
     "id": "unit_academy_djinn_catalyst",
     "cardNumber": "277",
     "name": "Djinn Catalyst",
-    "namePl": "Katalizator Dżinnów",
+    "namePl": "Katalizator Dżina",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
     "tribe": "Djinn",
-    "tribePl": "Dżinn",
+    "tribePl": "Dżin",
     "rarity": "Common",
     "tier": "F",
     "goldCost": 5,
@@ -715,18 +715,18 @@ window.APP_DATA = {
     "image": "./images/277.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_djinn_catalyst",
     "effect": "Fly\nSpellpower +1",
-    "effectPl": "Lot\nMoc Zaklęć +1"
+    "effectPl": "Lot\nMoc zaklęcia +1"
   },
   {
     "id": "unit_academy_insatiable_djinn",
     "cardNumber": "278",
     "name": "Insatiable Djinn",
-    "namePl": "Nienasycony Dżinn",
+    "namePl": "Nienasycony Dżin",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
     "tribe": "Djinn",
-    "tribePl": "Dżinn",
+    "tribePl": "Dżin",
     "rarity": "Rare",
     "tier": "F",
     "goldCost": 5,
@@ -736,7 +736,7 @@ window.APP_DATA = {
     "image": "./images/278.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_insatiable_djinn",
     "effect": "Before attacking, gain +1/+1 for each spell cards in your hand, then Banish those cards.",
-    "effectPl": "Przed atakiem zyskaj +1/+1 za każdą kartę zaklęcia w ręce, a następnie wygnaj te karty."
+    "effectPl": "Lot\nPrzed atakiem zyskujesz +1/+1 za każdą kartę zaklęcia w ręku, a następnie przepędzasz te karty."
   },
   {
     "id": "unit_academy_rakshasa_raja",
@@ -763,12 +763,12 @@ window.APP_DATA = {
     "id": "unit_academy_surging_djinn",
     "cardNumber": "280",
     "name": "Surging Djinn",
-    "namePl": "Wezbrany Dżinn",
+    "namePl": "Iskrzący Dżin",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
     "tribe": "Djinn",
-    "tribePl": "Dżinn",
+    "tribePl": "Dżin",
     "rarity": "Rare",
     "tier": "F",
     "goldCost": 5,
@@ -778,7 +778,7 @@ window.APP_DATA = {
     "image": "./images/280.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_surging_djinn",
     "effect": "Fly\nYour Air spells cost 1 less to play.",
-    "effectPl": "Lot\nTwoje zaklęcia Powietrza kosztują o 1 mniej."
+    "effectPl": "Lot\nRozmieszczenie: zadajesz 1 pkt. obrażeń wszystkim wrogim bytom za każdy swój artefakt na planszy."
   },
   {
     "id": "unit_academy_titan",
@@ -805,7 +805,7 @@ window.APP_DATA = {
     "id": "unit_academy_akane_caller_of_memories",
     "cardNumber": "282",
     "name": "Akane, Caller of Memories",
-    "namePl": "Akane, Wzywająca Wspomnień",
+    "namePl": "Akane, Przywoływaczka Wspomnień",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -820,18 +820,18 @@ window.APP_DATA = {
     "image": "./images/282.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_akane_caller_of_memories",
     "effect": "Death: Shelve 3 cards.",
-    "effectPl": "Śmierć: odłóż 3 karty."
+    "effectPl": "Śmierć: odkładasz 3 karty."
   },
   {
     "id": "unit_academy_djinn_cloudshaper",
     "cardNumber": "283",
     "name": "Djinn Cloudshaper",
-    "namePl": "Dżinn Kształtujący Chmury",
+    "namePl": "Dżin Kształtujący Chmury",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
     "tribe": "Djinn",
-    "tribePl": "Dżinn",
+    "tribePl": "Dżin",
     "rarity": "Rare",
     "tier": "F",
     "goldCost": 6,
@@ -841,18 +841,18 @@ window.APP_DATA = {
     "image": "./images/283.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_djinn_cloudshaper",
     "effect": "Fly\nDeploy: Deal 1 damage to all enemy entities for each friendly artifact on the board.",
-    "effectPl": "Lot\nRozstawienie: zadaj 1 pkt. obrażeń wszystkim wrogim bytom za każdy sojuszniczy artefakt na planszy."
+    "effectPl": "Lot\nKoszt twoich zaklęć powietrza zmniejsza się o jeden."
   },
   {
     "id": "unit_academy_djinn_mentor",
     "cardNumber": "284",
     "name": "Djinn Mentor",
-    "namePl": "Mentor Dżinnów",
+    "namePl": "Dżin Mentor",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
     "tribe": "Djinn",
-    "tribePl": "Dżinn",
+    "tribePl": "Dżin",
     "rarity": "Rare",
     "tier": "F",
     "goldCost": 6,
@@ -862,7 +862,7 @@ window.APP_DATA = {
     "image": "./images/284.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_djinn_mentor",
     "effect": "Fly\nDeploy: Gain 1 XP.",
-    "effectPl": "Lot\nRozstawienie: zyskaj 1 PD."
+    "effectPl": "Lot\nRozmieszczenie: zyskujesz 1 PD."
   },
   {
     "id": "unit_academy_dragon_golem",
@@ -883,13 +883,13 @@ window.APP_DATA = {
     "image": "./images/285.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dragon_golem",
     "effect": "Protector\nWhenever your opponent casts a spell, Shelve 1 card.",
-    "effectPl": "Obrońca\nZa każdym razem, gdy przeciwnik rzuci zaklęcie, odłóż 1 kartę."
+    "effectPl": "Obrońca\nZa każdym razem, gdy twój przeciwnik rzuci zaklęcie, odkładasz 1 kartę."
   },
   {
     "id": "unit_academy_glyph_carved_golem",
     "cardNumber": "286",
     "name": "Glyph-Carved Golem",
-    "namePl": "Golem Rzeźbiony Glifami",
+    "namePl": "Golem Znaczony Glifem",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -904,7 +904,7 @@ window.APP_DATA = {
     "image": "./images/286.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_glyph_carved_golem",
     "effect": "Deploy: Gain +2/+2 for each spell card of a different school in your Graveyard.",
-    "effectPl": "Rozstawienie: zyskaj +2/+2 za każdą kartę zaklęcia z innej szkoły na twoim cmentarzu."
+    "effectPl": "Rozmieszczenie: Zyskujesz +2/+2 za każdą kartę zaklęcia z innej szkoły na swoim cmentarzu."
   },
   {
     "id": "unit_academy_hakeem_seeker_of_mysteries",
@@ -925,13 +925,13 @@ window.APP_DATA = {
     "image": "./images/287.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_hakeem_seeker_of_mysteries",
     "effect": "Deploy: Add 5 random 1-cost spells to your hand.",
-    "effectPl": "Rozstawienie: dodaj do ręki 5 losowych zaklęć o koszcie 1."
+    "effectPl": "Rozmieszczenie: dodajesz 5 losowych zaklęć za 1 pkt. do kart w ręce."
   },
   {
     "id": "unit_academy_masterpiece_titan",
     "cardNumber": "288",
     "name": "Masterpiece Titan",
-    "namePl": "Arcydzielny Tytan",
+    "namePl": "Arcytytan",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -946,13 +946,13 @@ window.APP_DATA = {
     "image": "./images/288.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_masterpiece_titan",
     "effect": "Deploy: If you have 7 or more Construct cards in your graveyard, gain Cleave, Holy Shield and Spell Immunity.",
-    "effectPl": "Rozstawienie: jeśli na twoim cmentarzu znajduje się 7 lub więcej kart Konstruktów, zyskaj Rozpłatanie, Świętą Tarczę i Odporność na zaklęcia."
+    "effectPl": "Rozmieszczenie: jeśli masz 7 lub więcej kart konstruktów na swoim cmentarzu, zyskujesz Rozpłatanie, Świętą Tarczę i Odporność na zaklęcia."
   },
   {
     "id": "unit_academy_simurgh",
     "cardNumber": "289",
     "name": "Simurgh",
-    "namePl": "Simurg",
+    "namePl": "Simurgh",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -967,7 +967,7 @@ window.APP_DATA = {
     "image": "./images/289.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_simurgh",
     "effect": "Fly\nSpellpower +3",
-    "effectPl": "Lot\nMoc Zaklęć +3"
+    "effectPl": "Lot\nMoc zaklęcia +3"
   },
   {
     "id": "unit_academy_taweret_warrior",
@@ -988,13 +988,13 @@ window.APP_DATA = {
     "image": "./images/290.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_taweret_warrior",
     "effect": "Whenever you cast a spell, gains +1/+3.",
-    "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, zyskuje +1/+3."
+    "effectPl": "Za każdym razem, gdy rzucasz zaklęcie, zyskujesz +1/+3."
   },
   {
     "id": "unit_academy_surging_titan",
     "cardNumber": "291",
     "name": "Surging Titan",
-    "namePl": "Wezbrany Tytan",
+    "namePl": "Wzburzony Tytan",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -1009,7 +1009,7 @@ window.APP_DATA = {
     "image": "./images/291.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_surging_titan",
     "effect": "Ranged\nDeploy: Deal 5 damage to a random enemy creature.",
-    "effectPl": "Atak z dystansu\nRozstawienie: zadaj 5 pkt. obrażeń losowej wrogiej istocie."
+    "effectPl": "Atak z dystansu\nRozmieszczenie: zadajesz 5 pkt. obrażeń losowej istocie przeciwnika."
   },
   {
     "id": "unit_academy_sentinel_of_the_ages",
@@ -1036,7 +1036,7 @@ window.APP_DATA = {
     "id": "unit_academy_manastorm_titan",
     "cardNumber": "293",
     "name": "Manastorm Titan",
-    "namePl": "Tytan Burzy Many",
+    "namePl": "Tytan Wzburzonej Many",
     "type": "Unit",
     "faction": "Academy",
     "magicSchools": [],
@@ -1051,7 +1051,7 @@ window.APP_DATA = {
     "image": "./images/293.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_manastorm_titan",
     "effect": "Deploy: Prime spells in your hand cost 0 until end of round.",
-    "effectPl": "Rozstawienie: główne zaklęcia w twojej ręce kosztują 0 do końca rundy."
+    "effectPl": "Rozmieszczenie: do końca rundy koszt głównych zaklęć z kart w ręce wynosi 0."
   },
   {
     "id": "unit_stronghold_bloodscar_goblin",
@@ -1093,7 +1093,7 @@ window.APP_DATA = {
     "image": "./images/295.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_goblin_scout",
     "effect": "Deploy: Draw 1 card.",
-    "effectPl": "Rozstawienie: dobierz 1 kartę."
+    "effectPl": "Atak z dystansu\nRozmieszczenie: dobierasz 1 kartę."
   },
   {
     "id": "unit_stronghold_goblin_mentor",
@@ -1114,7 +1114,7 @@ window.APP_DATA = {
     "image": "./images/296.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_goblin_mentor",
     "effect": "Deploy: Give +1 Attack to adjacent Orcs.",
-    "effectPl": "Rozstawienie: daj +1 do ataku sąsiadującym Orkom."
+    "effectPl": "Rozmieszczenie: dodajesz +1 do ataku sąsiadującym orkom."
   },
   {
     "id": "unit_stronghold_guerilla_master",
@@ -1135,13 +1135,13 @@ window.APP_DATA = {
     "image": "./images/297.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_guerilla_master",
     "effect": "Ranged\nFlanking: Gain +3 Attack",
-    "effectPl": "Atak z dystansu\nFlankowanie: zyskaj +3 do ataku."
+    "effectPl": "Atak z dystansu\nFlankowanie: zyskujesz +3 do ataku"
   },
   {
     "id": "unit_stronghold_panther_warrior",
     "cardNumber": "298",
     "name": "Panther Warrior",
-    "namePl": "Wojownik Pantery",
+    "namePl": "Wojownik Panter",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1177,7 +1177,7 @@ window.APP_DATA = {
     "image": "./images/299.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ancestral_champion",
     "effect": "Death: Gain 1 XP.",
-    "effectPl": "Śmierć: zyskaj 1 PD."
+    "effectPl": "Śmierć: zyskujesz 1 PD."
   },
   {
     "id": "unit_stronghold_blackskull_goblin",
@@ -1204,7 +1204,7 @@ window.APP_DATA = {
     "id": "unit_stronghold_blackskull_warchanter",
     "cardNumber": "301",
     "name": "Blackskull Warchanter",
-    "namePl": "Pieśniarz Wojenny Czarnej Czaszki",
+    "namePl": "Bard Bojowy Czarnej Czaszki",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1219,13 +1219,13 @@ window.APP_DATA = {
     "image": "./images/301.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_warchanter",
     "effect": "At end of round, friendly creatures gain +1/+1.",
-    "effectPl": "Na koniec rundy sojusznicze istoty zyskują +1/+1."
+    "effectPl": "Pod koniec rundy sojusznicze istoty zyskują +1/+1."
   },
   {
     "id": "unit_stronghold_blood_caller",
     "cardNumber": "302",
     "name": "Blood Caller",
-    "namePl": "Wzywający Krwi",
+    "namePl": "Przyzywacz Krwi",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1240,7 +1240,7 @@ window.APP_DATA = {
     "image": "./images/302.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blood_caller",
     "effect": "Deploy: Destroy your lowest-Attack creature. Your creatures gain that much Attack.",
-    "effectPl": "Rozstawienie: zniszcz swoją istotę o najniższym ataku. Twoje istoty zyskują tyle samo ataku."
+    "effectPl": "Rozmieszczenie: niszczysz swoją istotę o najniższym współczynniku ataku. Twoje istoty zyskują tyle samo ataku."
   },
   {
     "id": "unit_stronghold_bloodscar_ritualist",
@@ -1261,13 +1261,13 @@ window.APP_DATA = {
     "image": "./images/303.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bloodscar_ritualist",
     "effect": "Deploy: Target character instantly Enrage.",
-    "effectPl": "Rozstawienie: wybrana postać natychmiast wpada w Szał."
+    "effectPl": "Rozmieszczenie: wybrana postać natychmiast wpada we Wściekłość."
   },
   {
     "id": "unit_stronghold_bramble_beast",
     "cardNumber": "304",
     "name": "Bramble Beast",
-    "namePl": "Ciernista Bestia",
+    "namePl": "Cierniowa Bestia",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1324,13 +1324,13 @@ window.APP_DATA = {
     "image": "./images/306.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_gust_harpy",
     "effect": "Fly\nDeploy: Give +1/+1 to other friendly Flying creatures.",
-    "effectPl": "Lot\nRozstawienie: daj +1/+1 innym sojuszniczym istotom z Lotem."
+    "effectPl": "Lot\nRozmieszczenie: przyznajesz +1/+1 innym sojuszniczym istotom ze zdolnością Lot."
   },
   {
     "id": "unit_stronghold_jaguar_warrior",
     "cardNumber": "307",
     "name": "Jaguar Warrior",
-    "namePl": "Wojownik Jaguara",
+    "namePl": "Wojownik Jaguarów",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1345,7 +1345,7 @@ window.APP_DATA = {
     "image": "./images/307.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_jaguar_warrior",
     "effect": "Enrage: Gain +1/+1",
-    "effectPl": "Szał: zyskaj +1/+1."
+    "effectPl": "Wściekłość: zyskujesz +1/+1."
   },
   {
     "id": "unit_stronghold_pao_scout",
@@ -1372,7 +1372,7 @@ window.APP_DATA = {
     "id": "unit_stronghold_pao_harpy",
     "cardNumber": "309",
     "name": "Pao Harpy",
-    "namePl": "Harpia Pao",
+    "namePl": "Harpia z Pao",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1387,13 +1387,13 @@ window.APP_DATA = {
     "image": "./images/309.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ranaar_harpy",
     "effect": "Fly\nStrike: Give +1 Attack to friendly Beasts.",
-    "effectPl": "Lot\nUderzenie: daj +1 do ataku sojuszniczym Bestiom."
+    "effectPl": "Lot\nUderzenie: przyznajesz +1 do ataku sojuszniczym bestiom."
   },
   {
     "id": "unit_stronghold_tainted_orc",
     "cardNumber": "310",
     "name": "Tainted Orc",
-    "namePl": "Skazany Ork",
+    "namePl": "Skażony Ork",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1414,7 +1414,7 @@ window.APP_DATA = {
     "id": "unit_stronghold_suicide_goblin",
     "cardNumber": "311",
     "name": "Suicide Goblin",
-    "namePl": "Goblin Kamikadze",
+    "namePl": "Goblin Samobójca",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1492,13 +1492,13 @@ window.APP_DATA = {
     "image": "./images/314.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bloodsnake_shaman",
     "effect": "Whenever a character Enrage, deal 2 damage to a random enemy character.",
-    "effectPl": "Za każdym razem, gdy postać wpadnie w Szał, zadaj 2 pkt. obrażeń losowej wrogiej postaci."
+    "effectPl": "Za każdym razem, gdy postać wpada we Wściekłość, zadaje 2 pkt. obrażeń losowej wrogiej postaci."
   },
   {
     "id": "unit_stronghold_bone_ancestor",
     "cardNumber": "315",
     "name": "Bone Ancestor",
-    "namePl": "Kościany Przodek",
+    "namePl": "Przodek Kości",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1513,7 +1513,7 @@ window.APP_DATA = {
     "image": "./images/315.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bone_ancestor",
     "effect": "Death: Friendly Orcs gain Attack equal to this creature's Attack.",
-    "effectPl": "Śmierć: sojusznicze Orki zyskują atak równy atakowi tej istoty."
+    "effectPl": "Śmierć: sojuszniczy orkowie zyskują atak równy atakowi tej istoty."
   },
   {
     "id": "unit_stronghold_centaur_archer",
@@ -1534,13 +1534,13 @@ window.APP_DATA = {
     "image": "./images/316.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_centaur_archer",
     "effect": "Ranged\nFlanking: Draw 1 Beast and give it +1/+1.",
-    "effectPl": "Atak z dystansu\nFlankowanie: dobierz 1 Bestię i daj jej +1/+1."
+    "effectPl": "Atak z dystansu\nFlankowanie: dobierasz 1 Bestię i przyznajesz jej +1/+1."
   },
   {
     "id": "unit_stronghold_cyclops_brawler",
     "cardNumber": "317",
     "name": "Cyclops Brawler",
-    "namePl": "Cyklop Awanturnik",
+    "namePl": "Awanturnik Cyklopów",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1576,7 +1576,7 @@ window.APP_DATA = {
     "image": "./images/318.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_matewa_voice_of_thunder",
     "effect": "When this creature attack, damages chain to 3 other targets.",
-    "effectPl": "Gdy ta istota atakuje, obrażenia przeskakują na 3 inne cele."
+    "effectPl": "Kiedy ta istota atakuje, obrażenia przeskakują na 3 inne cele."
   },
   {
     "id": "unit_stronghold_pao_veteran",
@@ -1597,13 +1597,13 @@ window.APP_DATA = {
     "image": "./images/319.png",
     "imageUrl": "",
     "effect": "Stealth\nAt start of round, summon a Pao Scout.",
-    "effectPl": "Ukrycie\nNa początku rundy przywołaj Zwiadowcę Pao."
+    "effectPl": "Ukrycie\nNa początku rundy przywołujesz zwiadowcę Pao."
   },
   {
     "id": "unit_stronghold_dreamreaver",
     "cardNumber": "320",
     "name": "Dreamreaver",
-    "namePl": "Łowca Snów",
+    "namePl": "Łupieżca Snów",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1618,13 +1618,13 @@ window.APP_DATA = {
     "image": "./images/320.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dreamreaver",
     "effect": "Whenever another friendly creature attacks, give it +2 Attack for this attack.",
-    "effectPl": "Za każdym razem, gdy inna sojusznicza istota atakuje, daj jej +2 do ataku podczas tego ataku."
+    "effectPl": "Za każdym razem, gdy inna sojusznicza istota atakuje, dodajesz jej +2 do tego ataku."
   },
   {
     "id": "unit_stronghold_pao_mauler",
     "cardNumber": "321",
     "name": "Pao Mauler",
-    "namePl": "Rozrywacz Pao",
+    "namePl": "Zakapior z Pao",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1639,7 +1639,7 @@ window.APP_DATA = {
     "image": "./images/321.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ranaar_mauler",
     "effect": "Enrage: Gain +1/+1",
-    "effectPl": "Szał: zyskaj +1/+1."
+    "effectPl": "Wściekłość: zyskujesz +1/+1."
   },
   {
     "id": "unit_stronghold_warbound_cyclops",
@@ -1666,7 +1666,7 @@ window.APP_DATA = {
     "id": "unit_stronghold_blackskull_vulture_rider",
     "cardNumber": "323",
     "name": "Blackskull Vulture Rider",
-    "namePl": "Jeździec Sępa Czarnej Czaszki",
+    "namePl": "Jeździec Sępów Czarnej Czaszki",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1681,7 +1681,7 @@ window.APP_DATA = {
     "image": "./images/323.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_vulture_rider",
     "effect": "Fly\nDeploy: If a friendly creature died in the previous round, gain +3 Attack.",
-    "effectPl": "Lot\nRozstawienie: jeśli sojusznicza istota zginęła w poprzedniej rundzie, zyskaj +3 do ataku."
+    "effectPl": "Lot\nRozmieszczenie: jeśli w poprzedniej rundzie zginęła sojusznicza istota, zyskujesz +3 do ataku."
   },
   {
     "id": "unit_stronghold_acamas_champion_of_the_bloodhorn",
@@ -1702,13 +1702,13 @@ window.APP_DATA = {
     "image": "./images/324.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_acamas_champion_of_the_bloodhorn",
     "effect": "Deploy: Friendly characters instantly Enrage, twice.",
-    "effectPl": "Rozstawienie: sojusznicze postacie natychmiast wpadają w Szał, dwukrotnie."
+    "effectPl": "Rozmieszczenie: sojusznicze postacie natychmiast dwa razy wpadają we Wściekłość."
   },
   {
     "id": "unit_stronghold_blackskull_clan_warlord",
     "cardNumber": "325",
     "name": "Blackskull Clan Warlord",
-    "namePl": "Watażka Klanu Czarnej Czaszki",
+    "namePl": "Wódz Klanu Czarnej Czaszki",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1723,13 +1723,13 @@ window.APP_DATA = {
     "image": "./images/325.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_clan_warlord",
     "effect": "Whenever your opponent casts a spell, gain +2 Attack.",
-    "effectPl": "Za każdym razem, gdy przeciwnik rzuci zaklęcie, zyskaj +2 do ataku."
+    "effectPl": "Za każdym razem, gdy twój przeciwnik rzuca zaklęcie, zyskujesz +2 do ataku."
   },
   {
     "id": "unit_stronghold_blackskull_shredder",
     "cardNumber": "326",
     "name": "Blackskull Shredder",
-    "namePl": "Rozdzieracz Czarnej Czaszki",
+    "namePl": "Niszczyciel Czarnej Czaszki",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1744,7 +1744,7 @@ window.APP_DATA = {
     "image": "./images/326.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_skull_shredder",
     "effect": "Double Attack\nIf your Hero is level 3 or more, has +3 Attack.",
-    "effectPl": "Podwójny atak\nJeśli twój Bohater ma poziom 3 lub wyższy, ma +3 do ataku."
+    "effectPl": "Podwójny atak\nJeśli twój Bohater osiągnął co najmniej poziom 3, zyskuje +3 do ataku."
   },
   {
     "id": "unit_stronghold_centaur_marauder",
@@ -1765,7 +1765,7 @@ window.APP_DATA = {
     "image": "./images/327.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_centaur_marauder",
     "effect": "Ranged\nEnrage: Reduce by 1 the cost of Beasts in your hand.",
-    "effectPl": "Atak z dystansu\nSzał: zmniejsz o 1 koszt Bestii w swojej ręce."
+    "effectPl": "Atak z dystansu\nWściekłość: zmniejsza koszt wszystkich bestii w twojej ręce o 1."
   },
   {
     "id": "unit_stronghold_centaur_sharpshooter",
@@ -1786,7 +1786,7 @@ window.APP_DATA = {
     "image": "./images/328.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_centaur_sharpshooter",
     "effect": "Ranged\nDeploy: Deal 4 damage to a random enemy creature.",
-    "effectPl": "Atak z dystansu\nRozstawienie: zadaj 4 pkt. obrażeń losowej wrogiej istocie."
+    "effectPl": "Atak z dystansu\nRozmieszczenie: zadajesz 4 pkt. obrażeń losowej wrogiej istocie."
   },
   {
     "id": "unit_stronghold_wyvern_rider",
@@ -1828,7 +1828,7 @@ window.APP_DATA = {
     "image": "./images/330.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_behemoth",
     "effect": "Enrage: Gain +2/+2",
-    "effectPl": "Szał: zyskaj +2/+2."
+    "effectPl": "Wściekłość: zyskujesz +2/+2."
   },
   {
     "id": "unit_stronghold_bloodhydra_shaman",
@@ -1849,7 +1849,7 @@ window.APP_DATA = {
     "image": "./images/331.png",
     "imageUrl": "",
     "effect": "Enrage: Draw the top creature of your Graveyard.",
-    "effectPl": "Szał: dobierz wierzchnią istotę ze swojego cmentarza."
+    "effectPl": "Wściekłość: dobierasz wierzchnią kartę ze swojego cmentarza."
   },
   {
     "id": "unit_stronghold_enraged_cyclops",
@@ -1870,13 +1870,13 @@ window.APP_DATA = {
     "image": "./images/332.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_enraged_cyclops",
     "effect": "Ranged\nEnrage: Gain +2/+2",
-    "effectPl": "Atak z dystansu\nSzał: zyskaj +2/+2."
+    "effectPl": "Atak z dystansu\nWściekłość: zyskujesz +2/+2."
   },
   {
     "id": "unit_stronghold_raging_smasher",
     "cardNumber": "333",
     "name": "Raging Smasher",
-    "namePl": "Wściekły Gruchotacz",
+    "namePl": "Wściekły Rozbijacz",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1891,13 +1891,13 @@ window.APP_DATA = {
     "image": "./images/333.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_raging_smasher",
     "effect": "Enrage: Gain Cleave until end of round.",
-    "effectPl": "Szał: zyskaj Rozpłatanie do końca rundy."
+    "effectPl": "Wściekłość: zyskujesz Rozpłatanie do końca rundy."
   },
   {
     "id": "unit_stronghold_blood_frenzied_wyvern",
     "cardNumber": "334",
     "name": "Blood-Frenzied Wyvern",
-    "namePl": "Wiwerna w Krwawym Szale",
+    "namePl": "Krwiożercza Wiwerna",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -1912,13 +1912,13 @@ window.APP_DATA = {
     "image": "./images/334.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blood_frenzied_wyvern",
     "effect": "Fly\nEnrage: Gain +2/+2",
-    "effectPl": "Lot\nSzał: zyskaj +2/+2."
+    "effectPl": "Lot\nWściekłość: zyskujesz +2/+2."
   },
   {
     "id": "unit_stronghold_zefiria_windchaser",
     "cardNumber": "335",
     "name": "Zefiria Windchaser",
-    "namePl": "Zefiria Łowczyni Wiatru",
+    "namePl": "Zefiria, Łowczyni Wiatru",
     "type": "Unit",
     "faction": "Stronghold",
     "magicSchools": [],
@@ -2002,7 +2002,7 @@ window.APP_DATA = {
     "id": "unit_sylvan_elven_noble",
     "cardNumber": "339",
     "name": "Elven Noble",
-    "namePl": "Elfi Szlachcic",
+    "namePl": "Elficki Arystokrata",
     "type": "Unit",
     "faction": "Sylvan",
     "magicSchools": [],
@@ -2017,7 +2017,7 @@ window.APP_DATA = {
     "image": "./images/339.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_elven_noble",
     "effect": "Deploy: Draw an Elf.",
-    "effectPl": "Rozstawienie: dobierz Elfa."
+    "effectPl": "Rozmieszczenie: dobierasz elfa."
   },
   {
     "id": "unit_sylvan_hunter",
@@ -2044,7 +2044,7 @@ window.APP_DATA = {
     "id": "unit_sylvan_moon_doe",
     "cardNumber": "341",
     "name": "Moon Doe",
-    "namePl": "Księżycowa Łania",
+    "namePl": "Księżycowy Jeleń",
     "type": "Unit",
     "faction": "Sylvan",
     "magicSchools": [],
@@ -2065,7 +2065,7 @@ window.APP_DATA = {
     "id": "unit_sylvan_ranger_tutor",
     "cardNumber": "342",
     "name": "Ranger Tutor",
-    "namePl": "Mentor Tropicieli",
+    "namePl": "Strażnik Nauczyciel",
     "type": "Unit",
     "faction": "Sylvan",
     "magicSchools": [],
@@ -2080,13 +2080,13 @@ window.APP_DATA = {
     "image": "./images/342.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ranger_tutor",
     "effect": "Ranged\nOther friendly Ranged creatures have +1 Attack when attacking.",
-    "effectPl": "Atak z dystansu\nInne sojusznicze istoty z Atakiem z dystansu mają +1 do ataku podczas ataku."
+    "effectPl": "Atak z dystansu\nInne sojusznicze istoty atakujące z dystansu zyskują +1 do ataku."
   },
   {
     "id": "unit_sylvan_sprite",
     "cardNumber": "343",
     "name": "Sprite",
-    "namePl": "Duch Lasu",
+    "namePl": "Duszek",
     "type": "Unit",
     "faction": "Sylvan",
     "magicSchools": [],
@@ -2122,13 +2122,13 @@ window.APP_DATA = {
     "image": "./images/344.png",
     "imageUrl": "",
     "effect": "Stealth\nStuns the first creature your opponent summons each round.",
-    "effectPl": "Ukrycie\nOgłusza pierwszą istotę przywołaną przez przeciwnika w każdej rundzie."
+    "effectPl": "Ukrycie\nOgłusza pierwszą istotę, którą twój przeciwnik przywoła w każdej rundzie."
   },
   {
     "id": "unit_sylvan_blade_dancer",
     "cardNumber": "345",
     "name": "Blade Dancer",
-    "namePl": "Tancerz Ostrzy",
+    "namePl": "Tancerka Ostrzy",
     "type": "Unit",
     "faction": "Sylvan",
     "magicSchools": [],
@@ -2164,7 +2164,7 @@ window.APP_DATA = {
     "image": "./images/346.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_druid",
     "effect": "Ranged\nStrike: Shelve 1 Earth spell.",
-    "effectPl": "Atak z dystansu\nUderzenie: odłóż 1 zaklęcie Ziemi."
+    "effectPl": "Atak z dystansu\nUderzenie: dobierasz 1 zaklęcie Ziemi."
   },
   {
     "id": "unit_sylvan_sun_deer",
@@ -2185,13 +2185,13 @@ window.APP_DATA = {
     "image": "./images/347.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sun_deer",
     "effect": "Holy Shield\nAdjacent Beasts have +1 Attack.",
-    "effectPl": "Święta Tarcza\nSąsiadujące Bestie mają +1 do ataku."
+    "effectPl": "Święta Tarcza\nSąsiadujące bestie mają +1 do ataku."
   },
   {
     "id": "unit_sylvan_druid_elder",
     "cardNumber": "348",
     "name": "Druid Elder",
-    "namePl": "Starszy Druid",
+    "namePl": "Nestor Druidów",
     "type": "Unit",
     "faction": "Sylvan",
     "magicSchools": [],
@@ -2206,7 +2206,7 @@ window.APP_DATA = {
     "image": "./images/348.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_druid_elder",
     "effect": "Deploy: Draw 1 Earth spell and reduce its cost by 1.",
-    "effectPl": "Rozstawienie: dobierz 1 zaklęcie Ziemi i zmniejsz jego koszt o 1."
+    "effectPl": "Rozmieszczenie: dobierasz 1 zaklęcie Ziemi, a jego koszt zmniejsza się o 1."
   },
   {
     "id": "unit_sylvan_dryad",
@@ -2227,7 +2227,7 @@ window.APP_DATA = {
     "image": "./images/349.png",
     "imageUrl": "",
     "effect": "Deploy: Give +2 Health to adjacent Elemental creatures.",
-    "effectPl": "Rozstawienie: daj +2 do zdrowia sąsiadującym istotom typu Żywiołak."
+    "effectPl": "Rozmieszczenie: przyznajesz +2 pkt. zdrowia sąsiadującym żywiołakom."
   },
   {
     "id": "unit_sylvan_mystic_hunter",
@@ -2269,7 +2269,7 @@ window.APP_DATA = {
     "image": "./images/351.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_swift_blade",
     "effect": "Immune to Retaliation\nAfter attacking, gain Holy Shield.",
-    "effectPl": "Odporność na kontratak\nPo ataku zyskaj Świętą Tarczę."
+    "effectPl": "Odporność na kontratak\nPo ataku zyskujesz Świętą Tarczę."
   },
   {
     "id": "unit_sylvan_warden_apprentice",
@@ -2290,7 +2290,7 @@ window.APP_DATA = {
     "image": "./images/352.png",
     "imageUrl": "",
     "effect": "Immune to Retaliation\nStrike: Gain +1/+1.",
-    "effectPl": "Odporność na kontratak\nUderzenie: zyskaj +1/+1."
+    "effectPl": "Odporność na kontratak\nUderzenie: zyskujesz +1/+1."
   },
   {
     "id": "unit_sylvan_blade_master",
@@ -2353,7 +2353,7 @@ window.APP_DATA = {
     "image": "./images/355.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_high_druid",
     "effect": "Spellpower +1\nDuring the combat phase, your Earth spells cost 1 less.",
-    "effectPl": "Moc Zaklęć +1\nPodczas fazy walki twoje zaklęcia Ziemi kosztują o 1 mniej."
+    "effectPl": "Moc zaklęć +1\nPodczas fazy walki koszt twoich zaklęć Ziemi zmniejsza się o 1."
   },
   {
     "id": "unit_sylvan_master_hunter",
@@ -2395,7 +2395,7 @@ window.APP_DATA = {
     "image": "./images/357.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_oak_dryad",
     "effect": "Whenever another friendly Elemental receives damage, restore 1 Health to it.",
-    "effectPl": "Za każdym razem, gdy inny sojuszniczy Żywiołak otrzyma obrażenia, przywróć mu 1 pkt. zdrowia."
+    "effectPl": "Za każdym razem, gdy inny sojuszniczy żywiołak odnosi obrażenia, przywracasz mu 1 pkt. zdrowia."
   },
   {
     "id": "unit_sylvan_ylthin",
@@ -2416,7 +2416,7 @@ window.APP_DATA = {
     "image": "./images/358.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ylthin",
     "effect": "Deploy: Draw a Beast.\nWhenever you summon a Beast, give it +1/+1 and Immune to Spells.",
-    "effectPl": "Rozstawienie: dobierz Bestię.\nZa każdym razem, gdy przywołasz Bestię, daj jej +1/+1 i Odporność na zaklęcia."
+    "effectPl": "Rozmieszczenie: dobierasz bestię.\nZa każdym razem, gdy przyzywasz Bestię, przyznajesz jej +1/+1 i odporność na zaklęcia."
   },
   {
     "id": "unit_sylvan_druid_tamer",
@@ -2437,7 +2437,7 @@ window.APP_DATA = {
     "image": "./images/359.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_druid_tamer",
     "effect": "Before attacking, summon a random 3-cost Beast.",
-    "effectPl": "Przed atakiem przywołaj losową Bestię o koszcie 3."
+    "effectPl": "Przed atakiem przywołujesz losową bestię za 3 pkt."
   },
   {
     "id": "unit_sylvan_sinithala",
@@ -2458,7 +2458,7 @@ window.APP_DATA = {
     "image": "./images/361.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sinithala",
     "effect": "Destiny",
-    "effectPl": "Przeznaczenie"
+    "effectPl": "Za każdym razem, gdy przyzywasz Żywiołaka, przyznajesz mu +2/+1.\nŚmierć: dobierasz Driadę."
   },
   {
     "id": "unit_sylvan_sleeping_bear",
@@ -2479,13 +2479,13 @@ window.APP_DATA = {
     "image": "./images/362.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sleeping_bear",
     "effect": "Protector\nEnrage: Gain +3 Attack until end of round.",
-    "effectPl": "Obrońca\nSzał: zyskaj +3 do ataku do końca rundy."
+    "effectPl": "Obrońca\nWściekłość: zyskujesz +3 do ataku do końca rundy."
   },
   {
     "id": "unit_sylvan_thornsower_druid",
     "cardNumber": "363",
     "name": "Thornsower Druid",
-    "namePl": "Druid Siewca Cierni",
+    "namePl": "Druid Cierniowego Siewcy",
     "type": "Unit",
     "faction": "Sylvan",
     "magicSchools": [],
@@ -2500,7 +2500,7 @@ window.APP_DATA = {
     "image": "./images/363.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_thornsower_druid",
     "effect": "Whenever you cast an Earth spell, enemy characters lose 1 Attack this round.",
-    "effectPl": "Za każdym razem, gdy rzucisz zaklęcie Ziemi, wrogie postacie tracą 1 pkt. ataku w tej rundzie."
+    "effectPl": "Za każdym razem, gdy rzucasz zaklęcie Ziemi, wrogie postacie tracą 1 pkt. ataku w tej rundzie."
   },
   {
     "id": "unit_sylvan_treant",
@@ -2521,13 +2521,13 @@ window.APP_DATA = {
     "image": "./images/364.png",
     "imageUrl": "",
     "effect": "Protector\nDeploy: Give Protector to target friendly creature.",
-    "effectPl": "Obrońca\nRozstawienie: daj Obrońcę wybranej sojuszniczej istocie."
+    "effectPl": "Rozmieszczenie: sąsiadujące postacie zyskują ukrycie."
   },
   {
     "id": "unit_sylvan_ancient_treant",
     "cardNumber": "365",
     "name": "Ancient Treant",
-    "namePl": "Prastary Drzewiec",
+    "namePl": "Starożytny Drzewiec",
     "type": "Unit",
     "faction": "Sylvan",
     "magicSchools": [],
@@ -2542,7 +2542,7 @@ window.APP_DATA = {
     "image": "./images/365.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_ancient_treant",
     "effect": "Protector\nDeploy: Give Protector to target friendly creatures.",
-    "effectPl": "Obrońca\nRozmieszczenie: Nadajesz status Obrońcy wybranej sojuszniczej istocie."
+    "effectPl": "Obrońca\nRozmieszczenie: nadajesz status Obrońcy wybranej sojuszniczej istocie."
   },
   {
     "id": "unit_sylvan_green_dragon",
@@ -2563,7 +2563,7 @@ window.APP_DATA = {
     "image": "./images/366.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_green_dragon",
     "effect": "Whenever you cast an Earth spell, gains +2/+2.",
-    "effectPl": "Za każdym razem, gdy rzucisz zaklęcie Ziemi, zyskuje +2/+2."
+    "effectPl": "Za każdym razem, gdy rzucasz zaklęcie Ziemi, zyskujesz +2/+2."
   },
   {
     "id": "unit_sylvan_unicorn",
@@ -2584,13 +2584,13 @@ window.APP_DATA = {
     "image": "./images/367.png",
     "imageUrl": "",
     "effect": "Immune to spells\nDeploy: Give Holy Shield to target friendly creature.",
-    "effectPl": "Odporność na zaklęcia\nRozstawienie: daj Świętą Tarczę wybranej sojuszniczej istocie."
+    "effectPl": "Odporność na zaklęcia\nRozmieszczenie: przyznaje Świętą Tarczę twojej sojuszniczej istocie."
   },
   {
     "id": "unit_sylvan_mulchmancer",
     "cardNumber": "368",
     "name": "Mulchmancer",
-    "namePl": "Mistrz Przeobrażeń",
+    "namePl": "Mulczomanta",
     "type": "Unit",
     "faction": "Sylvan",
     "magicSchools": [],
@@ -2626,7 +2626,7 @@ window.APP_DATA = {
     "image": "./images/369.png",
     "imageUrl": "",
     "effect": "Stealth\nImmune to Retaliation",
-    "effectPl": "Ukrycie\nOdporność na kontratak"
+    "effectPl": "Ukrycie\nOdporność na kontratak\nUśmiercenie: zyskujesz ukrycie."
   },
   {
     "id": "unit_sylvan_sylrael",
@@ -2647,7 +2647,7 @@ window.APP_DATA = {
     "image": "./images/370.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sylrael",
     "effect": "At the start of the combat phase, draw the bottom Earth spell of your deck. It costs 0.",
-    "effectPl": "Na początku fazy walki dobierz zaklęcie Ziemi ze spodu swojej talii. Kosztuje ono 0."
+    "effectPl": "Na początku fazy walki dobierasz spodnią kartę zaklęcia Ziemi ze swojej talii. Jej koszt wynosi 0."
   },
   {
     "id": "unit_sylvan_wyngaal",
@@ -2668,7 +2668,7 @@ window.APP_DATA = {
     "image": "./images/371.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wyngaal",
     "effect": "Ranged\nAt the start of the fight phase, gains Stealth.\nFlanking: Gains Double Attack this round.",
-    "effectPl": "Atak z dystansu\nNa początku fazy walki zyskuje Ukrycie.\nFlankowanie: zyskuje Podwójny atak w tej rundzie."
+    "effectPl": "Atak z dystansu\nNa początku fazy walki zyskujesz Ukrycie.\nFlankowanie: w tej rundzie zyskujesz podwójny atak."
   },
   {
     "id": "unit_sylvan_forest_wyvern",
@@ -2689,13 +2689,13 @@ window.APP_DATA = {
     "image": "./images/372.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_forest_wyvern",
     "effect": "Fly\nAfter each combat turn, restore 1 Health to itself.",
-    "effectPl": "Lot\nPo każdej turze walki przywróć sobie 1 pkt. zdrowia."
+    "effectPl": "Lot\nPo każdej turze walki przywracasz istocie 1 pkt. zdrowia."
   },
   {
     "id": "unit_sylvan_pristine_unicorn",
     "cardNumber": "373",
     "name": "Pristine Unicorn",
-    "namePl": "Czysty Jednorożec",
+    "namePl": "Nieskazitelny Jednorożec",
     "type": "Unit",
     "faction": "Sylvan",
     "magicSchools": [],
@@ -2710,7 +2710,7 @@ window.APP_DATA = {
     "image": "./images/373.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_pristine_unicorn",
     "effect": "Immune to spells\nAdjacent characters have Immune to Spells",
-    "effectPl": "Odporność na zaklęcia\nSąsiadujące postacie mają Odporność na zaklęcia"
+    "effectPl": "Odporność na zaklęcia\nSąsiadujące postacie są odporne na zaklęcia."
   },
   {
     "id": "unit_sylvan_emerald_dragon",
@@ -2731,7 +2731,7 @@ window.APP_DATA = {
     "image": "./images/374.png",
     "imageUrl": "",
     "effect": "Deploy: Set all enemy creatures Health to 1.",
-    "effectPl": "Rozstawienie: ustaw zdrowie wszystkich wrogich istot na 1."
+    "effectPl": "Rozmieszczenie: zmieniasz wartość zdrowia wszystkich wrogich istot na 1."
   },
   {
     "id": "unit_sylvan_mother_treant",
@@ -2752,7 +2752,7 @@ window.APP_DATA = {
     "image": "./images/375.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_mother_treant",
     "effect": "At end of round, fully heal all friendly creatures with Protector.",
-    "effectPl": "Na koniec rundy ulecz do pełna wszystkie sojusznicze istoty z Obrońcą."
+    "effectPl": "Obrońca\nNa koniec rundy w pełni leczysz wszystkie sojusznicze istoty za pomocą Obrońcy."
   },
   {
     "id": "unit_sylvan_white_tiger",
@@ -2794,7 +2794,7 @@ window.APP_DATA = {
     "image": "./images/377.png",
     "imageUrl": "",
     "effect": "Before Attacking, give Holy Shield to adjacent characters.",
-    "effectPl": "Przed atakiem daj Świętą Tarczę sąsiadującym postaciom."
+    "effectPl": "Odporność na kontratak\nPrzed atakiem przyznajesz Świętą Tarczę sąsiadującym postaciom."
   },
   {
     "id": "unit_neutral_dire_wolf",
@@ -2821,7 +2821,7 @@ window.APP_DATA = {
     "id": "unit_neutral_magic_peddler",
     "cardNumber": "379",
     "name": "Magic Peddler",
-    "namePl": "Kramarz Magii",
+    "namePl": "Handlarz Magią",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -2836,7 +2836,7 @@ window.APP_DATA = {
     "image": "./images/379.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_magic_peddler",
     "effect": "Deploy: Add a random spell to your hand.",
-    "effectPl": "Rozstawienie: dodaj do ręki losowe zaklęcie."
+    "effectPl": "Rozmieszczenie: Dodaj losowe zaklęcie do swojej ręki."
   },
   {
     "id": "unit_neutral_peasant",
@@ -2863,7 +2863,7 @@ window.APP_DATA = {
     "id": "unit_neutral_serpentfly",
     "cardNumber": "381",
     "name": "Serpentfly",
-    "namePl": "Wężowa Mucha",
+    "namePl": "Oślizg",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -2878,7 +2878,7 @@ window.APP_DATA = {
     "image": "./images/381.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_serpentfly",
     "effect": "Fly\nStrike: Give -1 Attack to target character.",
-    "effectPl": "Lot\nUderzenie: daj -1 do ataku wybranej postaci."
+    "effectPl": "Lot\nUderzenie: odbiera wybranej postaci 1 pkt. ataku."
   },
   {
     "id": "unit_neutral_lesser_air_elemental",
@@ -2926,7 +2926,7 @@ window.APP_DATA = {
     "id": "unit_neutral_lesser_light_elemental",
     "cardNumber": "384",
     "name": "Lesser Light Elemental",
-    "namePl": "Mniejszy Żywiołak Światła",
+    "namePl": "Mniejszy Żywiołak Światłości",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -2941,7 +2941,7 @@ window.APP_DATA = {
     "image": "./images/384.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lesser_light_elemental",
     "effect": "Deploy: Restore 1 Health to adjacent characters.",
-    "effectPl": "Rozstawienie: przywróć 1 pkt. zdrowia sąsiadującym postaciom."
+    "effectPl": "Rozmieszczenie: przywracasz 1 pkt. zdrowia sąsiadującym postaciom."
   },
   {
     "id": "unit_neutral_lesser_shadow_elemental",
@@ -2962,7 +2962,7 @@ window.APP_DATA = {
     "image": "./images/385.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_lesser_shadow_elemental",
     "effect": "Strike: Dispel target creature.",
-    "effectPl": "Uderzenie: rozprosz efekty wybranej istoty."
+    "effectPl": "Uderzenie: rozproszenie wybranej istoty."
   },
   {
     "id": "unit_neutral_librarian",
@@ -2983,13 +2983,13 @@ window.APP_DATA = {
     "image": "./images/386.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_librarian",
     "effect": "Deploy: Shelve 1 card.",
-    "effectPl": "Rozstawienie: odłóż 1 kartę."
+    "effectPl": "Rozmieszczenie: odkładasz 1 kartę."
   },
   {
     "id": "unit_neutral_lizardman",
     "cardNumber": "387",
     "name": "Lizardman",
-    "namePl": "Jaszczuroludź",
+    "namePl": "Jaszczur",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3010,7 +3010,7 @@ window.APP_DATA = {
     "id": "unit_neutral_mercenary_archer",
     "cardNumber": "388",
     "name": "Mercenary Archer",
-    "namePl": "Łucznik Najemnik",
+    "namePl": "Najemny Łucznik",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3025,7 +3025,7 @@ window.APP_DATA = {
     "image": "./images/388.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_mercenary_archer",
     "effect": "Ranged\nFlanking: Gain +2 Attack for this attack.",
-    "effectPl": "Atak z dystansu\nFlankowanie: zyskaj +2 do ataku podczas tego ataku."
+    "effectPl": "Atak z dystansu\nFlankowanie: podczas tego ataku zyskujesz +2 do ataku."
   },
   {
     "id": "unit_neutral_shadow_panther",
@@ -3067,13 +3067,13 @@ window.APP_DATA = {
     "image": "./images/390.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_wandering_bard",
     "effect": "Whenever you summon a creature, give it +1/+1.",
-    "effectPl": "Za każdym razem, gdy przywołasz istotę, daj jej +1/+1."
+    "effectPl": "Za każdym razem, gdy przywołujesz istotę, przyznajesz jej +1/+1."
   },
   {
     "id": "unit_neutral_agyn_mercenary",
     "cardNumber": "391",
     "name": "Agyn Mercenary",
-    "namePl": "Najemnik Agyna",
+    "namePl": "Najemnik z Agyn",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3088,13 +3088,13 @@ window.APP_DATA = {
     "image": "./images/391.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_agyn_mercenary",
     "effect": "At the end of the round, gain +1/+1 for each unspent gold.",
-    "effectPl": "Na koniec rundy zyskaj +1/+1 za każde niewydane złoto."
+    "effectPl": "Na koniec rundy otrzymujesz +1/+1 za każdą niewydaną sztukę złota."
   },
   {
     "id": "unit_neutral_blind_brother",
     "cardNumber": "392",
     "name": "Blind Brother",
-    "namePl": "Ślepy Brat",
+    "namePl": "Niewidomy Brat",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3109,13 +3109,13 @@ window.APP_DATA = {
     "image": "./images/392.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_blind_brother",
     "effect": "Deploy: Dispel target creature with cost 5 or lower.",
-    "effectPl": "Rozstawienie: rozprosz efekty wybranej istoty o koszcie 5 lub mniejszym."
+    "effectPl": "Rozmieszczenie: rozpraszasz wybraną istotę o koszcie 5 lub niższym."
   },
   {
     "id": "unit_neutral_raider",
     "cardNumber": "393",
     "name": "Raider",
-    "namePl": "Najeźdźca",
+    "namePl": "Grabieżca",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3130,13 +3130,13 @@ window.APP_DATA = {
     "image": "./images/393.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_raider",
     "effect": "Deploy: Shelve 1 building card.",
-    "effectPl": "Rozstawienie: odłóż kartę budowli."
+    "effectPl": "Rozmieszczenie: dobierasz 1 kartę budynku."
   },
   {
     "id": "unit_neutral_rogue_mercenary",
     "cardNumber": "394",
     "name": "Rogue Mercenary",
-    "namePl": "Łotrzyk Najemnik",
+    "namePl": "Najemny Łotrzyk",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3157,7 +3157,7 @@ window.APP_DATA = {
     "id": "unit_neutral_sargon_the_prince",
     "cardNumber": "395",
     "name": "Sargon, the Prince",
-    "namePl": "Sargon, Książę",
+    "namePl": "Książę Sargon",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3172,7 +3172,7 @@ window.APP_DATA = {
     "image": "./images/395.png",
     "imageUrl": "",
     "effect": "Double attack\nImmune to Retaliation\nAfter attacking, gain Fly this round.",
-    "effectPl": "Podwójny atak\nOdporność na kontratak\nPo ataku zyskaj Lot w tej rundzie."
+    "effectPl": "Podwójny atak.\nOdporność na kontratak\nPo ataku zyskujesz Lot w tej rundzie."
   },
   {
     "id": "unit_neutral_soothsayer",
@@ -3193,7 +3193,7 @@ window.APP_DATA = {
     "image": "./images/396.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_soothsayer",
     "effect": "Spellpower +1",
-    "effectPl": "Moc Zaklęć +1"
+    "effectPl": "Moc zaklęć +1"
   },
   {
     "id": "unit_neutral_black_guard",
@@ -3214,13 +3214,13 @@ window.APP_DATA = {
     "image": "./images/397.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_black_guard",
     "effect": "After attacking, gain Protector until end of round.",
-    "effectPl": "Po ataku zyskaj Obrońcę do końca rundy."
+    "effectPl": "Po ataku do końca rundy zyskujesz Obrońcę."
   },
   {
     "id": "unit_neutral_bursting_fire_elemental",
     "cardNumber": "398",
     "name": "Bursting Fire Elemental",
-    "namePl": "Wybuchający Żywiołak Ognia",
+    "namePl": "Pękający Żywiołak Ognia",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3235,7 +3235,7 @@ window.APP_DATA = {
     "image": "./images/398.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_bursting_elemental",
     "effect": "Deploy: Deal 2 damage to a random enemy entity.",
-    "effectPl": "Rozstawienie: zadaj 2 pkt. obrażeń losowemu wrogiemu bytowi."
+    "effectPl": "Rozmieszczenie: zadajesz 2 pkt. obrażeń losowemu bytowi przeciwnika."
   },
   {
     "id": "unit_neutral_catapult",
@@ -3256,7 +3256,7 @@ window.APP_DATA = {
     "image": "./images/399.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_catapult",
     "effect": "Ranged\nStrike: Destroy target if it is a building.",
-    "effectPl": "Atak z dystansu\nUderzenie: zniszcz cel, jeśli jest budowlą."
+    "effectPl": "Atak z dystansu\nUderzenie: niszczysz cel, jeśli jest to budynek."
   },
   {
     "id": "unit_neutral_dark_assassin",
@@ -3277,13 +3277,13 @@ window.APP_DATA = {
     "image": "./images/400.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_dark_assassin",
     "effect": "Deploy: Destroy target creature with 3 or less Attack.",
-    "effectPl": "Rozstawienie: zniszcz wybraną istotę o ataku 3 lub mniejszym."
+    "effectPl": "Rozmieszczenie: niszczysz wybraną istotę, której wartość ataku wynosi maksymalnie 3 pkt."
   },
   {
     "id": "unit_neutral_minotaur_brute",
     "cardNumber": "401",
     "name": "Minotaur Brute",
-    "namePl": "Okrutny Minotaur",
+    "namePl": "Osiłek Minotaurów",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3298,7 +3298,7 @@ window.APP_DATA = {
     "image": "./images/401.png",
     "imageUrl": "",
     "effect": "Deploy: Stun your Hero.",
-    "effectPl": "Rozstawienie: ogłusz swojego Bohatera."
+    "effectPl": "Rozmieszczenie: ogłuszasz swojego Bohatera."
   },
   {
     "id": "unit_neutral_moon_phoenix",
@@ -3319,7 +3319,7 @@ window.APP_DATA = {
     "image": "./images/402.png",
     "imageUrl": "",
     "effect": "Fly\nAt the end of the round, double this creature's Attack and Health.",
-    "effectPl": "Lot\nNa koniec rundy podwój atak i zdrowie tej istoty."
+    "effectPl": "Lot\nNa koniec rundy podwajasz atak i zdrowie tej istoty."
   },
   {
     "id": "unit_neutral_nature_elemental",
@@ -3340,13 +3340,13 @@ window.APP_DATA = {
     "image": "./images/403.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_nature_elemental",
     "effect": "Deploy: Give +1 Health to friendly characters.",
-    "effectPl": "Rozstawienie: daj +1 do zdrowia sojuszniczym postaciom."
+    "effectPl": "Rozmieszczenie: przyznajesz +1 do zdrowia sojuszniczym postaciom."
   },
   {
     "id": "unit_neutral_soul_consuming_wraith",
     "cardNumber": "404",
     "name": "Soul-Consuming Wraith",
-    "namePl": "Widmo Pożerające Dusze",
+    "namePl": "Pożerający Duszę Upiór",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3361,13 +3361,13 @@ window.APP_DATA = {
     "image": "./images/404.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_soul_consuming_wraith",
     "effect": "Fly\nSlay: Shelve the targeted creature.",
-    "effectPl": "Lot\nUśmiercenie: odłóż wybraną istotę."
+    "effectPl": "Lot\nUśmiercenie: dobierasz wybraną istotę."
   },
   {
     "id": "unit_neutral_angry_wyvern",
     "cardNumber": "405",
     "name": "Angry Wyvern",
-    "namePl": "Rozwścieczona Wiwerna",
+    "namePl": "Wściekła Wiwerna",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3382,13 +3382,13 @@ window.APP_DATA = {
     "image": "./images/405.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_angry_wyvern",
     "effect": "Whenever this creature is damaged, gain +2 Attack and Fly.",
-    "effectPl": "Za każdym razem, gdy ta istota otrzyma obrażenia, zyskaj +2 do ataku i Lot."
+    "effectPl": "Za każdym razem, gdy ta istota odniesie obrażenia, zyskuje +2 do ataku i Lot."
   },
   {
     "id": "unit_neutral_dark_wood_treant",
     "cardNumber": "406",
     "name": "Dark Wood Treant",
-    "namePl": "Drzewiec Mrocznego Lasu",
+    "namePl": "Drzewiec z Ciemnego Lasu",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3409,7 +3409,7 @@ window.APP_DATA = {
     "id": "unit_neutral_giant_turtle",
     "cardNumber": "407",
     "name": "Giant Turtle",
-    "namePl": "Wielki Żółw",
+    "namePl": "Gigantyczny Żółw",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3424,13 +3424,13 @@ window.APP_DATA = {
     "image": "./images/407.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_giant_turtle",
     "effect": "Protector\nImmune to Retaliation",
-    "effectPl": "Obrońca\nOdporność na kontratak"
+    "effectPl": "Obrońca"
   },
   {
     "id": "unit_neutral_sellsword_thug",
     "cardNumber": "408",
     "name": "Sellsword Thug",
-    "namePl": "Najemny Rzezimieszek",
+    "namePl": "Najemny Bandyta",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3445,7 +3445,7 @@ window.APP_DATA = {
     "image": "./images/408.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_sellsword_thug",
     "effect": "Deploy: Summon a random common weapon.",
-    "effectPl": "Rozstawienie: przywołaj losową zwykłą broń."
+    "effectPl": "Rozmieszczenie: przywołujesz losową zwykłą broń."
   },
   {
     "id": "unit_neutral_greater_fire_elemental",
@@ -3472,7 +3472,7 @@ window.APP_DATA = {
     "id": "unit_neutral_arcane_keeper",
     "cardNumber": "410",
     "name": "Arcane Keeper",
-    "namePl": "Strażnik Tajemnic",
+    "namePl": "Arkaniczny Strażnik",
     "type": "Unit",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3487,7 +3487,7 @@ window.APP_DATA = {
     "image": "./images/410.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_void_keeper",
     "effect": "Deploy: Banish target opponent creature.",
-    "effectPl": "Rozstawienie: wygnaj wybraną istotę przeciwnika."
+    "effectPl": "Rozmieszczenie: przepędzasz wybraną istotę przeciwnika."
   },
   {
     "id": "unit_neutral_greater_air_elemental",
@@ -3508,7 +3508,7 @@ window.APP_DATA = {
     "image": "./images/411.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_greater_air_elemental",
     "effect": "Fly\nAfter each combat turn, gain +1 Attack until end of round.",
-    "effectPl": "Lot\nPo każdej turze walki zyskaj +1 do ataku do końca rundy."
+    "effectPl": "Lot\nPo każdej turze walki zyskujesz +1 do ataku do końca rundy."
   },
   {
     "id": "unit_neutral_greater_earth_elemental",
@@ -3529,7 +3529,7 @@ window.APP_DATA = {
     "image": "./images/412.png",
     "imageUrl": "",
     "effect": "Protector\nAt the end of round, restore all of its Health.",
-    "effectPl": "Obrońca\nNa koniec rundy przywróć mu całe zdrowie."
+    "effectPl": "Obrońca\nNa koniec rundy odzyskuje całe zdrowie."
   },
   {
     "id": "unit_neutral_shi_no_shi",
@@ -3550,7 +3550,7 @@ window.APP_DATA = {
     "image": "./images/413.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_shi_no_shi",
     "effect": "Fly, Cleave\nDeploy: Gain the Initiative.",
-    "effectPl": "Lot, Rozpłatanie\nRozstawienie: zyskaj Inicjatywę."
+    "effectPl": "Lot, Rozpłatanie\nRozmieszczenie: zyskujesz inicjatywę."
   },
   {
     "id": "unit_neutral_kraken",
@@ -3571,7 +3571,7 @@ window.APP_DATA = {
     "image": "./images/414.png",
     "imageUrl": "",
     "effect": "Deploy & Death: Destroy the enemy entity with the lowest cost.",
-    "effectPl": "Rozstawienie i Śmierć: zniszcz wrogi byt o najniższym koszcie."
+    "effectPl": "Rozmieszczenie i Śmierć: niszczysz wrogi byt o najniższym koszcie."
   },
   {
     "id": "unit_neutral_phoenix",
@@ -3592,7 +3592,7 @@ window.APP_DATA = {
     "image": "./images/415.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/unit_card_phoenix",
     "effect": "Fly\nDeath: This creature is revived Stunned, or Banish it if it already died this round.",
-    "effectPl": "Lot\nŚmierć: ta istota zostaje wskrzeszona jako Ogłuszona lub wygnana, jeśli zginęła już w tej rundzie."
+    "effectPl": "Lot\nŚmierć: ożywiona istota jest ogłuszona lub zostaje przepędzona, jeżeli już zginęła w tej rundzie."
   },
   {
     "id": "hero_agrael",
@@ -3808,7 +3808,7 @@ window.APP_DATA = {
     "image": "./images/009.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_ring_of_caution",
     "effect": "Whenever a friendly character receives damage, restore 1 Health to it.",
-    "effectPl": "Za każdym razem, gdy sojusznicza postać otrzyma obrażenia, przywróć jej 1 pkt. zdrowia."
+    "effectPl": "Za każdym razem, gdy sojusznicza postać odnosi obrażenia, przywracasz jej 1 pkt. zdrowia."
   },
   {
     "id": "artifact_neutral_amulet_of_the_jaguar",
@@ -3829,13 +3829,13 @@ window.APP_DATA = {
     "image": "./images/010.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_amulet_of_the_jaguar",
     "effect": "Your Hero has +2 Attack.",
-    "effectPl": "Twój Bohater ma +2 do ataku."
+    "effectPl": "Twój Bohater zyskuje +2 do ataku."
   },
   {
     "id": "artifact_neutral_boots_of_the_explorer",
     "cardNumber": "011",
     "name": "Boots of the Explorer",
-    "namePl": "Buty Odkrywcy",
+    "namePl": "Buty Podróżnika",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3850,7 +3850,7 @@ window.APP_DATA = {
     "image": "./images/011.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_boots_of_the_explorer",
     "effect": "At the start of the round, draw 2 cards.",
-    "effectPl": "Na początku rundy dobierz 2 karty."
+    "effectPl": "Na początku rundy dobierasz 2 karty."
   },
   {
     "id": "artifact_neutral_ogre_s_club",
@@ -3871,7 +3871,7 @@ window.APP_DATA = {
     "image": "./images/012.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_ogre_club",
     "effect": "Your Hero has +1 Attack and Strike: Stun.",
-    "effectPl": "Twój Bohater ma +1 do ataku oraz Uderzenie: Ogłuszenie."
+    "effectPl": "Twój Bohater zyskuje +1 do ataku i Uderzenie: ogłuszenie."
   },
   {
     "id": "artifact_neutral_ranger_s_cape",
@@ -3898,7 +3898,7 @@ window.APP_DATA = {
     "id": "artifact_neutral_angelic_alliance",
     "cardNumber": "014",
     "name": "Angelic Alliance",
-    "namePl": "Anielski Sojusz",
+    "namePl": "Anielskie Przymierze",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -3913,7 +3913,7 @@ window.APP_DATA = {
     "image": "./images/014.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_angelic_alliance",
     "effect": "Whenever your Hero attacks, restore 3 Health to it and adjacent creatures.",
-    "effectPl": "Za każdym razem, gdy twój Bohater atakuje, przywróć mu oraz sąsiadującym istotom 3 pkt. zdrowia."
+    "effectPl": "Za każdym razem, gdy twój Bohater atakuje, przywracasz jemu i sąsiadującym istotom 3 pkt zdrowia."
   },
   {
     "id": "artifact_neutral_badge_of_courage",
@@ -3934,7 +3934,7 @@ window.APP_DATA = {
     "image": "./images/015.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_badge_of_courage",
     "effect": "Friendly creatures have +1 Attack.",
-    "effectPl": "Sojusznicze istoty mają +1 do ataku."
+    "effectPl": "Przyjazne istoty zyskują +1 do ataku."
   },
   {
     "id": "artifact_neutral_bag_of_gold",
@@ -3976,7 +3976,7 @@ window.APP_DATA = {
     "image": "./images/017.png",
     "imageUrl": "",
     "effect": "Whenever a friendly Beast receives damage, restore 2 Health to it.",
-    "effectPl": "Za każdym razem, gdy sojusznicza Bestia otrzyma obrażenia, przywróć jej 2 pkt. zdrowia."
+    "effectPl": "Za każdym razem, gdy sojusznicza bestia odnosi obrażenia, przywracasz jej 2 pkt. zdrowia."
   },
   {
     "id": "artifact_neutral_centaur_s_bow",
@@ -3997,7 +3997,7 @@ window.APP_DATA = {
     "image": "./images/018.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_centaur_bow",
     "effect": "Friendly Ranged characters have +1 Attack.",
-    "effectPl": "Sojusznicze postacie z Atakiem z dystansu mają +1 do ataku."
+    "effectPl": "Sojusznicze postacie posługujące się atakiem z dystansu zyskują +1 do ataku."
   },
   {
     "id": "artifact_neutral_orb_of_darkness",
@@ -4018,7 +4018,7 @@ window.APP_DATA = {
     "image": "./images/019.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_orb_of_darkness",
     "effect": "Your Dark spells cost 1 less.Whenever you cast a Dark spell, Shelve 1 card.",
-    "effectPl": "Twoje zaklęcia Ciemności kosztują o 1 mniej.Za każdym razem, gdy rzucisz zaklęcie Ciemności, odłóż kartę."
+    "effectPl": "Koszt twoich zaklęć Mroku zmniejsza się o 1.\nZa każdym razem, gdy rzucasz czar Mroku, dobierasz 1 kartę."
   },
   {
     "id": "artifact_neutral_rune_of_flame",
@@ -4045,7 +4045,7 @@ window.APP_DATA = {
     "id": "artifact_neutral_sword_of_might",
     "cardNumber": "021",
     "name": "Sword of Might",
-    "namePl": "Miecz Potęgi",
+    "namePl": "Miecz Mocy",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -4060,7 +4060,7 @@ window.APP_DATA = {
     "image": "./images/021.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_sword_of_might",
     "effect": "Your Hero has +3 Attack.",
-    "effectPl": "Twój Bohater ma +3 do ataku."
+    "effectPl": "Twój Bohater zyskuje +3 do ataku."
   },
   {
     "id": "artifact_neutral_amulet_of_necromancy",
@@ -4087,7 +4087,7 @@ window.APP_DATA = {
     "id": "artifact_neutral_dragon_flame_tongue",
     "cardNumber": "023",
     "name": "Dragon Flame Tongue",
-    "namePl": "Smoczy Ognisty Język",
+    "namePl": "Ognisty Język Smoka",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -4102,13 +4102,13 @@ window.APP_DATA = {
     "image": "./images/023.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_red_dragon_flame_tongue",
     "effect": "Your Hero has Cleave.",
-    "effectPl": "Twój Bohater ma Rozpłatanie."
+    "effectPl": "Twój Bohater zyskuje Rozpłatanie."
   },
   {
     "id": "artifact_neutral_lion_shield",
     "cardNumber": "024",
     "name": "Lion Shield",
-    "namePl": "Tarcza Lwa",
+    "namePl": "Lwia Tarcza",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -4123,13 +4123,13 @@ window.APP_DATA = {
     "image": "./images/024.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_lion_shield_of_courage",
     "effect": "At the start of the fight, give Holy Shield to your Hero.",
-    "effectPl": "Na początku walki daj swojemu Bohaterowi Świętą Tarczę."
+    "effectPl": "Na początku walki przekaż swojemu Bohaterowi Świętą Tarczę."
   },
   {
     "id": "artifact_neutral_magister_codex",
     "cardNumber": "025",
     "name": "Magister Codex",
-    "namePl": "Kodeks Magistra",
+    "namePl": "Kompendium Bakałarza",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -4144,7 +4144,7 @@ window.APP_DATA = {
     "image": "./images/025.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_magister_codex",
     "effect": "At the end of the round, if you have no cards in hand, Shelve 2 cards.",
-    "effectPl": "Na koniec rundy, jeśli nie masz kart na ręce, odłóż 2 karty."
+    "effectPl": "Pod koniec rundy, jeśli nie masz żadnych kart w ręce, odłóż 2 karty."
   },
   {
     "id": "artifact_neutral_necromancer_s_helm",
@@ -4165,7 +4165,7 @@ window.APP_DATA = {
     "image": "./images/026.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_necromancer_helm",
     "effect": "Whenever a non-Necropolis creature dies, summon a Skeleton.",
-    "effectPl": "Za każdym razem, gdy zginie istota nienależąca do Nekropolii, przywołaj Szkielet."
+    "effectPl": "Za każdym razem, gdy zginie istota spoza Nekropolii, przywołujesz szkielet."
   },
   {
     "id": "artifact_neutral_ring_of_conjuring",
@@ -4186,7 +4186,7 @@ window.APP_DATA = {
     "image": "./images/027.png",
     "imageUrl": "",
     "effect": "Whenever you deal damage to the enemy Hero by card effect, draw 1 card and reduce its cost by 1.",
-    "effectPl": "Za każdym razem, gdy zadasz obrażenia wrogiemu Bohaterowi efektem karty, dobierz 1 kartę i zmniejsz jej koszt o 1."
+    "effectPl": "Za każdym razem, gdy zadasz obrażenia wrogiemu Bohaterowi efektem karty, dobierasz kartę, a jej koszt zmniejsza się o 1."
   },
   {
     "id": "artifact_neutral_shantiri_helmet",
@@ -4207,13 +4207,13 @@ window.APP_DATA = {
     "image": "./images/028.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_shantiri_helmet",
     "effect": "Whenever a friendly creature is summoned, give it Immune to Spells until end of round.",
-    "effectPl": "Za każdym razem, gdy przywołana zostanie sojusznicza istota, daj jej Odporność na zaklęcia do końca rundy."
+    "effectPl": "Za każdym razem, gdy przywołasz sojuszniczą istotę, przyznajesz jej odporność na zaklęcia do końca rundy."
   },
   {
     "id": "artifact_neutral_brythigga_amber",
     "cardNumber": "029",
     "name": "Brythigga Amber",
-    "namePl": "Bursztyn Brythiggi",
+    "namePl": "Bursztyn z Brythiggi",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -4228,13 +4228,13 @@ window.APP_DATA = {
     "image": "./images/029.png",
     "imageUrl": "",
     "effect": "Earth Spellpower +2.",
-    "effectPl": "Moc Zaklęć Ziemi +2."
+    "effectPl": "Moc zaklęć Ziemi +2"
   },
   {
     "id": "artifact_neutral_crown_of_the_magister",
     "cardNumber": "030",
     "name": "Crown of the Magister",
-    "namePl": "Korona Magistra",
+    "namePl": "Korona Bakałarza",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -4249,13 +4249,13 @@ window.APP_DATA = {
     "image": "./images/030.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_crown_of_the_supreme_magus",
     "effect": "Spellpower +1",
-    "effectPl": "Moc Zaklęć +1"
+    "effectPl": "Moc zaklęć +1"
   },
   {
     "id": "artifact_neutral_necklace_of_vitality",
     "cardNumber": "031",
     "name": "Necklace of Vitality",
-    "namePl": "Naszyjnik Witalności",
+    "namePl": "Naszyjnik Żywotności",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -4270,13 +4270,13 @@ window.APP_DATA = {
     "image": "./images/031.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_necklace_of_vitality",
     "effect": "Whenever you summon a creature, give it +2 Health.",
-    "effectPl": "Za każdym razem, gdy przywołasz istotę, daj jej +2 do zdrowia."
+    "effectPl": "Za każdym razem, gdy przywołujesz istotę, przyznajesz jej +2 do zdrowia."
   },
   {
     "id": "artifact_neutral_pendant_of_primal_rage",
     "cardNumber": "032",
     "name": "Pendant of Primal Rage",
-    "namePl": "Wisior Pierwotnego Szału",
+    "namePl": "Wisior Pierwotnego Gniewu",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -4312,7 +4312,7 @@ window.APP_DATA = {
     "image": "./images/033.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_shackles_of_the_last_man",
     "effect": "At the start of the fight, the highest-Attack enemy creature can't attack this turn.",
-    "effectPl": "Na początku walki wroga istota o najwyższym ataku nie może atakować w tej turze."
+    "effectPl": "Wroga istota o najwyższym współczynniku ataku nie może atakować na początku walki w tej turze."
   },
   {
     "id": "artifact_neutral_arachne",
@@ -4333,13 +4333,13 @@ window.APP_DATA = {
     "image": "./images/034.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_arachne",
     "effect": "Your Hero has Lifeleech.",
-    "effectPl": "Twój Bohater ma Wysysanie życia."
+    "effectPl": "Twój Bohater zyskuje Wysysanie życia."
   },
   {
     "id": "artifact_neutral_gauntlets_of_the_brawler",
     "cardNumber": "035",
     "name": "Gauntlets of the Brawler",
-    "namePl": "Rękawice Awanturnika",
+    "namePl": "Rękawice Hałaburdy",
     "type": "Artifact",
     "faction": "Neutral",
     "magicSchools": [],
@@ -4354,7 +4354,7 @@ window.APP_DATA = {
     "image": "./images/035.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_gauntlets_of_the_brawler",
     "effect": "Your Hero has +4 Attack.",
-    "effectPl": "Twój Bohater ma +4 do ataku."
+    "effectPl": "Twój Bohater zyskuje +4 do ataku."
   },
   {
     "id": "artifact_neutral_gorada_rael",
@@ -4396,7 +4396,7 @@ window.APP_DATA = {
     "image": "./images/037.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_blade_of_binding",
     "effect": "Your hero has Slay: If the target is a creature, summon it.",
-    "effectPl": "Twój Bohater ma Uśmiercenie: jeśli celem jest istota, przywołaj ją."
+    "effectPl": "Twój bohater ma zdolność Uśmiercenie: Jeśli celem jest istota, przywołaj ją."
   },
   {
     "id": "artifact_neutral_elemental_ring",
@@ -4417,7 +4417,7 @@ window.APP_DATA = {
     "image": "./images/038.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_elemental_ring",
     "effect": "Whenever you cast a spell, summon a random Elemental based on the cost of that spell.",
-    "effectPl": "Za każdym razem, gdy rzucisz zaklęcie, przywołaj losowego Żywiołaka na podstawie kosztu tego zaklęcia."
+    "effectPl": "Za każdym razem, gdy rzucasz zaklęcie, przywołujesz losowego żywiołaka zależnego od kosztu zaklęcia."
   },
   {
     "id": "artifact_neutral_unicorn_horn_bow",
@@ -4438,7 +4438,7 @@ window.APP_DATA = {
     "image": "./images/039.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/artifact_card_unicorn_horn_bow",
     "effect": "If your Hero has Ranged, it has Double Attack.",
-    "effectPl": "Jeśli twój Bohater ma Atak z dystansu, ma również Podwójny atak."
+    "effectPl": "Jeśli twój Bohater ma atak z dystansu, ma podwójny atak."
   },
   {
     "id": "skill_neutral_extortion",
@@ -4461,13 +4461,13 @@ window.APP_DATA = {
     "image": "./images/040.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_extortion",
     "effect": "Reduce the gold production of all cards in your opponent's hand by 1.",
-    "effectPl": "Zmniejsz produkcję złota wszystkich kart w ręce przeciwnika o 1."
+    "effectPl": "Zmniejsza produkcję złota wszystkich kart w ręce przeciwnika o 1."
   },
   {
     "id": "skill_neutral_revised_tactics",
     "cardNumber": "041",
     "name": "Revised Tactics",
-    "namePl": "Zmieniona Taktyka",
+    "namePl": "Zmiana Taktyki",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -4484,13 +4484,13 @@ window.APP_DATA = {
     "image": "./images/041.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_revised_tactics",
     "effect": "Give the Initiative to target Hero.",
-    "effectPl": "Daj Inicjatywę wybranemu Bohaterowi."
+    "effectPl": "Przekazujesz inicjatywę wybranemu Bohaterowi."
   },
   {
     "id": "skill_neutral_broken_bridge",
     "cardNumber": "042",
     "name": "Broken Bridge",
-    "namePl": "Zniszczony Most",
+    "namePl": "Zarwany Most",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -4507,13 +4507,13 @@ window.APP_DATA = {
     "image": "./images/042.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_broken_bridge",
     "effect": "Target creature without Fly can't attack this round.",
-    "effectPl": "Wybrana istota bez Lotu nie może atakować w tej rundzie."
+    "effectPl": "Wybrana istota bez umiejętności Lot nie może atakować w tej rundzie."
   },
   {
     "id": "skill_neutral_call_to_duty",
     "cardNumber": "043",
     "name": "Call to Duty",
-    "namePl": "Wezwanie na Służbę",
+    "namePl": "Wezwanie do Służby",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -4530,7 +4530,7 @@ window.APP_DATA = {
     "image": "./images/043.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_call_to_duty",
     "effect": "Shelve 1 creature card.",
-    "effectPl": "Odłóż 1 kartę istoty."
+    "effectPl": "Odkładasz 1 kartę istoty."
   },
   {
     "id": "skill_neutral_campfire",
@@ -4553,7 +4553,7 @@ window.APP_DATA = {
     "image": "./images/044.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_campfire",
     "effect": "Restore 3 Health to target character.",
-    "effectPl": "Przywróć 3 pkt. zdrowia wybranej postaci."
+    "effectPl": "Przywracasz 3 pkt. zdrowia wybranej postaci."
   },
   {
     "id": "skill_neutral_inheritance",
@@ -4576,7 +4576,7 @@ window.APP_DATA = {
     "image": "./images/045.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_inheritance",
     "effect": "Shelve 1 card.",
-    "effectPl": "Odłóż 1 kartę."
+    "effectPl": "Odkładasz 1 kartę."
   },
   {
     "id": "skill_neutral_stone_of_enlightenment",
@@ -4599,7 +4599,7 @@ window.APP_DATA = {
     "image": "./images/046.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_stone_of_enlightenment",
     "effect": "Gain 1 XP.",
-    "effectPl": "Zyskaj 1 PD."
+    "effectPl": "Zyskujesz 1 PD."
   },
   {
     "id": "skill_neutral_tactical_shot",
@@ -4622,7 +4622,7 @@ window.APP_DATA = {
     "image": "./images/047.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_tactical_shot",
     "effect": "Deal 2 damage to target entity.",
-    "effectPl": "Zadaj 2 pkt. obrażeń wybranemu bytowi."
+    "effectPl": "Zadajesz 2 pkt. obrażeń wybranemu bytowi."
   },
   {
     "id": "skill_neutral_dragon_vein",
@@ -4806,13 +4806,13 @@ window.APP_DATA = {
     "image": "./images/055.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_fiery_weapon",
     "effect": "Deal 1 damage to target creature. It gains +2 Attack until end of round.",
-    "effectPl": "Zadaj 1 pkt. obrażeń wybranej istocie. Zyskuje ona +2 do ataku do końca rundy."
+    "effectPl": "Zadajesz 1 pkt. obrażeń wybranej istocie. Do końca rundy zyskuje ona +2 do ataku."
   },
   {
     "id": "skill_neutral_firebolt",
     "cardNumber": "056",
     "name": "Firebolt",
-    "namePl": "Ognisty Pocisk",
+    "namePl": "Ognista Włócznia",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -4829,13 +4829,13 @@ window.APP_DATA = {
     "image": "./images/056.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_firebolt",
     "effect": "Deal 1 damage to target entity.",
-    "effectPl": "Zadaj 1 pkt. obrażeń wybranemu bytowi."
+    "effectPl": "Zadajesz 1 pkt. obrażeń wybranemu bytowi."
   },
   {
     "id": "skill_neutral_blind",
     "cardNumber": "057",
     "name": "Blind",
-    "namePl": "Oślepienie",
+    "namePl": "Ślepota",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -4852,7 +4852,7 @@ window.APP_DATA = {
     "image": "./images/057.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_blind",
     "effect": "Stun target character.",
-    "effectPl": "Ogłusz wybraną postać."
+    "effectPl": "Ogłuszasz wybraną postać."
   },
   {
     "id": "skill_neutral_fire_shield",
@@ -4875,13 +4875,13 @@ window.APP_DATA = {
     "image": "./images/058.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_fire_shield",
     "effect": "Give +2/+1 to target creature.",
-    "effectPl": "Daj +2/+1 wybranej istocie."
+    "effectPl": "Dodajesz +2/+1 wybranej istocie."
   },
   {
     "id": "skill_neutral_heat_wave",
     "cardNumber": "059",
     "name": "Heat Wave",
-    "namePl": "Fala Upałów",
+    "namePl": "Fala Upału",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -4898,7 +4898,7 @@ window.APP_DATA = {
     "image": "./images/059.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_heatwave",
     "effect": "Deal 1 damage to target entity and adjacent entities.",
-    "effectPl": "Zadaj 1 pkt. obrażeń wybranemu bytowi i sąsiadującym bytom."
+    "effectPl": "Zadajesz 1 pkt. obrażeń wybranemu bytowi i sąsiadującym bytom."
   },
   {
     "id": "skill_neutral_lava_stream",
@@ -4921,13 +4921,13 @@ window.APP_DATA = {
     "image": "./images/060.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_lava_stream",
     "effect": "Deal 5 damage to target creature without Fly.",
-    "effectPl": "Zadaj 5 pkt. obrażeń wybranej istocie bez Lotu."
+    "effectPl": "Zadajesz 5 pkt. obrażeń wybranemu stworzeniu, które nie dysponuje umiejętnością Lotu."
   },
   {
     "id": "skill_neutral_firestorm",
     "cardNumber": "061",
     "name": "Firestorm",
-    "namePl": "Ognista Burza",
+    "namePl": "Burza Ognia",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -4944,13 +4944,13 @@ window.APP_DATA = {
     "image": "./images/061.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_firestorm",
     "effect": "Deal 1 damage 6 times randomly split among all entities.",
-    "effectPl": "Zadaj 1 pkt. obrażeń 6 razy, losowo rozdzielonych między wszystkie byty."
+    "effectPl": "Zadajesz 1 pkt. obrażeń 6 razy – obrażenia rozdzielane losowo między wszystkie byty."
   },
   {
     "id": "skill_neutral_ragefire",
     "cardNumber": "062",
     "name": "Ragefire",
-    "namePl": "Ogień Furii",
+    "namePl": "Ogień Wściekłości",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -4967,13 +4967,13 @@ window.APP_DATA = {
     "image": "./images/062.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_ragefire",
     "effect": "Give Cleave to target Creature. Set its Health to 1.",
-    "effectPl": "Daj Rozpłatanie wybranej istocie. Ustaw jej zdrowie na 1."
+    "effectPl": "Przyznajesz wybranej istocie rozpłatanie. Wartość jej zdrowia zmienia się na 1."
   },
   {
     "id": "skill_neutral_combustion",
     "cardNumber": "063",
     "name": "Combustion",
-    "namePl": "Spalenie",
+    "namePl": "Spalanie",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -4990,7 +4990,7 @@ window.APP_DATA = {
     "image": "./images/063.png",
     "imageUrl": "",
     "effect": "Deal 4 damage to the enemy Hero.",
-    "effectPl": "Zadaj 4 pkt. obrażeń wrogiemu Bohaterowi."
+    "effectPl": "Zadajesz 4 pkt. obrażeń wrogiemu Bohaterowi."
   },
   {
     "id": "skill_neutral_fireball",
@@ -5013,7 +5013,7 @@ window.APP_DATA = {
     "image": "./images/064.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_fireball",
     "effect": "Deal 4 damage to target entity and 1 damage to adjacent entities.",
-    "effectPl": "Zadaj 4 pkt. obrażeń wybranemu bytowi i 1 pkt. obrażeń sąsiadującym bytom."
+    "effectPl": "Zadajesz 4 pkt. obrażeń wybranemu bytowi i 1 pkt. obrażenia sąsiadującym bytom."
   },
   {
     "id": "skill_neutral_armageddon",
@@ -5036,13 +5036,13 @@ window.APP_DATA = {
     "image": "./images/065.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_armageddon",
     "effect": "Deal 6 damage to all entities.",
-    "effectPl": "Zadaj 6 pkt. obrażeń wszystkim bytom."
+    "effectPl": "Zadajesz 6 pkt. obrażeń wszystkim bytom."
   },
   {
     "id": "skill_neutral_frenzy",
     "cardNumber": "066",
     "name": "Frenzy",
-    "namePl": "Szał",
+    "namePl": "Amok",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5082,7 +5082,7 @@ window.APP_DATA = {
     "image": "./images/067.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_death_touch",
     "effect": "Deal 1 damage to target creature for each spell in your Graveyard",
-    "effectPl": "Zadaj 1 pkt. obrażeń wybranej istocie za każde zaklęcie na twoim cmentarzu."
+    "effectPl": "Zadajesz 1 pkt. obrażeń wybranej istocie za każde zaklęcie na twoim cmentarzu."
   },
   {
     "id": "skill_neutral_weakness",
@@ -5105,7 +5105,7 @@ window.APP_DATA = {
     "image": "./images/068.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_weakness",
     "effect": "Set target creature's Attack to 1 until end of round.",
-    "effectPl": "Ustaw atak wybranej istoty na 1 do końca rundy."
+    "effectPl": "Do końca rundy zmieniasz wartość ataku wybranej istoty na 1."
   },
   {
     "id": "skill_neutral_culling",
@@ -5128,13 +5128,13 @@ window.APP_DATA = {
     "image": "./images/069.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_agony",
     "effect": "Destroy target creature that costs 3 or less.",
-    "effectPl": "Zniszcz wybraną istotę o koszcie 3 lub mniejszym."
+    "effectPl": "Niszczysz istotę, której koszt przywołania wynosi maksymalnie 3 pkt."
   },
   {
     "id": "skill_neutral_soulreaver",
     "cardNumber": "070",
     "name": "Soulreaver",
-    "namePl": "Pożeracz Dusz",
+    "namePl": "Żniwiarz Dusz",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5151,7 +5151,7 @@ window.APP_DATA = {
     "image": "./images/070.png",
     "imageUrl": "",
     "effect": "Destroy target friendly creature to draw 2 cards.",
-    "effectPl": "Zniszcz wybraną sojuszniczą istotę, aby dobrać 2 karty."
+    "effectPl": "Niszczysz wybraną sojuszniczą istotę, aby dobrać 2 karty."
   },
   {
     "id": "skill_neutral_a_life_for_a_life",
@@ -5174,7 +5174,7 @@ window.APP_DATA = {
     "image": "./images/071.png",
     "imageUrl": "",
     "effect": "Target a friendly creature. Destroy it and a random enemy creature of equal cost or less.",
-    "effectPl": "Wybierz sojuszniczą istotę. Zniszcz ją oraz losową wrogą istotę o równym lub mniejszym koszcie."
+    "effectPl": "Namierzasz sojuszniczą istotę. Niszczysz ją oraz losową wrogą istotę o równym lub niższym koszcie."
   },
   {
     "id": "skill_neutral_dance_of_the_dead",
@@ -5197,13 +5197,13 @@ window.APP_DATA = {
     "image": "./images/072.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_dance_of_the_dead",
     "effect": "Summon 3 Undead that cost 2 or less at random from your Graveyard.",
-    "effectPl": "Przywołaj 3 losowych Nieumarłych o koszcie 2 lub mniejszym ze swojego cmentarza."
+    "effectPl": "Z cmentarza przywołujesz 3 losowych nieumarłych, których koszt przywołania wynosi maksymalnie 2 pkt."
   },
   {
     "id": "skill_neutral_mass_weakness",
     "cardNumber": "073",
     "name": "Mass Weakness",
-    "namePl": "Masowe Osłabienie",
+    "namePl": "Masowa Słabość",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5220,13 +5220,13 @@ window.APP_DATA = {
     "image": "./images/073.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_mass_weakness",
     "effect": "Set all enemy creatures' Attack to 1 until end of round.",
-    "effectPl": "Ustaw atak wszystkich wrogich istot na 1 do końca rundy."
+    "effectPl": "Do końca rundy zmieniasz wartość ataku wszystkich wrogich istot na 1."
   },
   {
     "id": "skill_neutral_shadow_image",
     "cardNumber": "074",
     "name": "Shadow Image",
-    "namePl": "Widmo Cienia",
+    "namePl": "Cienisty Wizerunek",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5243,13 +5243,13 @@ window.APP_DATA = {
     "image": "./images/074.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_shadow_image",
     "effect": "Summon a copy of target creature. Set its Health to 1.",
-    "effectPl": "Przywołaj kopię wybranej istoty. Ustaw jej zdrowie na 1."
+    "effectPl": "Przywołujesz kopię wybranej istoty z 1 pkt. zdrowia."
   },
   {
     "id": "skill_neutral_puppet_master",
     "cardNumber": "075",
     "name": "Puppet Master",
-    "namePl": "Władca Marionetek",
+    "namePl": "Zawładnięcie",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5266,13 +5266,13 @@ window.APP_DATA = {
     "image": "./images/075.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_puppet_master",
     "effect": "Summon a copy of target enemy creature.",
-    "effectPl": "Przywołaj kopię wybranej wrogiej istoty."
+    "effectPl": "Przywołujesz kopię wybranej wrogiej istoty."
   },
   {
     "id": "skill_neutral_soul_calling",
     "cardNumber": "076",
     "name": "Soul Calling",
-    "namePl": "Zew Dusz",
+    "namePl": "Wezwanie Dusz",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5289,13 +5289,13 @@ window.APP_DATA = {
     "image": "./images/076.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_soul_calling",
     "effect": "Summon a Lingering Ghost for each creature in your Graveyard.",
-    "effectPl": "Przywołaj Zwlekającego Ducha za każdą istotę na twoim cmentarzu."
+    "effectPl": "Przywołujesz Zwlekającego Ducha każdej istoty na twoim cmentarzu."
   },
   {
     "id": "skill_neutral_vampiric_ritual",
     "cardNumber": "077",
     "name": "Vampiric Ritual",
-    "namePl": "Rytuał Wampiryczny",
+    "namePl": "Wampiryczny Rytuał",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5312,7 +5312,7 @@ window.APP_DATA = {
     "image": "./images/077.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_vampiric_ritual",
     "effect": "Deal 2 damage to all enemy characters. Restore that much Health to your Hero.",
-    "effectPl": "Zadaj 2 pkt. obrażeń wszystkim wrogim postaciom. Przywróć swojemu Bohaterowi tyle samo zdrowia."
+    "effectPl": "Zadajesz 2 pkt. obrażeń wszystkim wrogim postaciom. Przywracasz swojemu Bohaterowi tyle samo zdrowia."
   },
   {
     "id": "skill_neutral_bless",
@@ -5335,7 +5335,7 @@ window.APP_DATA = {
     "image": "./images/078.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_bless",
     "effect": "Give +3 Attack to target character until end of round.",
-    "effectPl": "Daj wybranej postaci +3 do ataku do końca rundy."
+    "effectPl": "Do końca rundy wybrana postać zyskuje +3 do ataku."
   },
   {
     "id": "skill_neutral_celestial_armor",
@@ -5358,7 +5358,7 @@ window.APP_DATA = {
     "image": "./images/079.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_celestial_armor",
     "effect": "Give +1/+3 to target creature.",
-    "effectPl": "Daj +1/+3 wybranej istocie."
+    "effectPl": "Dodajesz +1/+3 wybranej istocie."
   },
   {
     "id": "skill_neutral_guardian_angel",
@@ -5385,7 +5385,7 @@ window.APP_DATA = {
     "id": "skill_neutral_martyr",
     "cardNumber": "081",
     "name": "Martyr",
-    "namePl": "Męczennik",
+    "namePl": "Męczeństwo",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5402,13 +5402,13 @@ window.APP_DATA = {
     "image": "./images/081.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_martyr",
     "effect": "Give Protector to your Hero until end of round.",
-    "effectPl": "Daj swojemu Bohaterowi Obrońcę do końca rundy."
+    "effectPl": "Do końca rundy przyznajesz swojemu Bohaterowi Obrońcę."
   },
   {
     "id": "skill_neutral_chain_heal",
     "cardNumber": "082",
     "name": "Chain Heal",
-    "namePl": "Łańcuch Leczenia",
+    "namePl": "Ciąg Leczenia",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5425,7 +5425,7 @@ window.APP_DATA = {
     "image": "./images/082.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_chain_heal",
     "effect": "Restore 3 Health to target friendly character. Then chain to two other characters, restoring 2 and 1 Health.",
-    "effectPl": "Przywróć 3 pkt. zdrowia wybranej sojuszniczej postaci. Następnie przeskocz na dwie inne postacie, przywracając 2 i 1 pkt. zdrowia."
+    "effectPl": "Przywracasz 3 pkt. zdrowia wybranej sojuszniczej postaci. Efekt przenosi się na dwie inne postacie i przywraca im odpowiednio 2 i 1 pkt. zdrowia."
   },
   {
     "id": "skill_neutral_elrath_s_protection",
@@ -5448,13 +5448,13 @@ window.APP_DATA = {
     "image": "./images/083.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_elrathsprotection",
     "effect": "Give +1/+1 to your creatures.",
-    "effectPl": "Daj +1/+1 swoim istotom."
+    "effectPl": "Dodaje +1/+1 twoim istotom."
   },
   {
     "id": "skill_neutral_lay_of_hands",
     "cardNumber": "084",
     "name": "Lay of Hands",
-    "namePl": "Nałożenie Rąk",
+    "namePl": "Dotyk Rąk",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5471,13 +5471,13 @@ window.APP_DATA = {
     "image": "./images/084.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_lay_of_hands",
     "effect": "Give +1/+1 to target friendly creature for each friendly Human on the board.",
-    "effectPl": "Daj +1/+1 wybranej sojuszniczej istocie za każdego sojuszniczego Człowieka na planszy."
+    "effectPl": "Za każdego sojuszniczego człowieka na planszy wybrana sojusznicza istota zyskuje +1/+1."
   },
   {
     "id": "skill_neutral_sunburst",
     "cardNumber": "085",
     "name": "Sunburst",
-    "namePl": "Rozbłysk Słońca",
+    "namePl": "Rozbłysk",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5494,7 +5494,7 @@ window.APP_DATA = {
     "image": "./images/085.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_sunburst",
     "effect": "Deal 3 damage to enemy Hero and adjacent creatures.",
-    "effectPl": "Zadaj 3 pkt. obrażeń wrogiemu Bohaterowi i sąsiadującym istotom."
+    "effectPl": "Zadajesz 3 pkt. obrażeń wrogiemu Bohaterowi i sąsiadującym istotom."
   },
   {
     "id": "skill_neutral_divine_intervention",
@@ -5517,7 +5517,7 @@ window.APP_DATA = {
     "image": "./images/086.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_divine_intervention",
     "effect": "Restore 10 Health to target character and give it Holy shield.",
-    "effectPl": "Przywróć 10 pkt. zdrowia wybranej postaci i daj jej Świętą Tarczę."
+    "effectPl": "Przywracasz 10 pkt. zdrowia wybranej postaci i przyznajesz jej Świętą Tarczę."
   },
   {
     "id": "skill_neutral_resurrection",
@@ -5563,7 +5563,7 @@ window.APP_DATA = {
     "image": "./images/088.png",
     "imageUrl": "",
     "effect": "Give target damaged friendly creature +7/+7.",
-    "effectPl": "Daj wybranej rannej sojuszniczej istocie +7/+7."
+    "effectPl": "Przekazujesz wybranej sojuszniczej istocie, która odniosła obrażenia +7/+7."
   },
   {
     "id": "skill_neutral_wind_arrows",
@@ -5586,13 +5586,13 @@ window.APP_DATA = {
     "image": "./images/089.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_wind_arrows",
     "effect": "Give Ranged to target creature.",
-    "effectPl": "Daj Atak z dystansu wybranej istocie."
+    "effectPl": "Przyznaje wybranej istocie atak z dystansu."
   },
   {
     "id": "skill_neutral_wind_shield",
     "cardNumber": "090",
     "name": "Wind Shield",
-    "namePl": "Tarcza Wiatru",
+    "namePl": "Wietrzna Tarcza",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5609,13 +5609,13 @@ window.APP_DATA = {
     "image": "./images/090.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_wind_shield",
     "effect": "Give -2 Attack to all enemy Ranged characters until end of round.",
-    "effectPl": "Daj wszystkim wrogim postaciom z Atakiem z dystansu -2 do ataku do końca rundy."
+    "effectPl": "Do końca rundy wszystkie wrogie postaci atakujące z dystansu tracą 2 pkt. ataku."
   },
   {
     "id": "skill_neutral_air_trap",
     "cardNumber": "091",
     "name": "Air Trap",
-    "namePl": "Pułapka Powietrza",
+    "namePl": "Pułapka Powietrzna",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5632,7 +5632,7 @@ window.APP_DATA = {
     "image": "./images/091.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_air_trap",
     "effect": "Destroy target creature with Fly.",
-    "effectPl": "Zniszcz wybraną istotę z Lotem."
+    "effectPl": "Zniszcz wybraną istotę posiadającą umiejętność Lotu."
   },
   {
     "id": "skill_neutral_lightning_bolt",
@@ -5655,7 +5655,7 @@ window.APP_DATA = {
     "image": "./images/092.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_lightning_bolt",
     "effect": "Deal 3 damage to target entity.",
-    "effectPl": "Zadaj 3 pkt. obrażeń wybranemu bytowi."
+    "effectPl": "Zadajesz 3 pkt. obrażeń wybranemu bytowi."
   },
   {
     "id": "skill_neutral_cyclone",
@@ -5678,13 +5678,13 @@ window.APP_DATA = {
     "image": "./images/093.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_cyclone",
     "effect": "Return target creature to its owner's hand.",
-    "effectPl": "Zwróć wybraną istotę na rękę jej właściciela."
+    "effectPl": "Wybrana istota wraca do ręki właściciela."
   },
   {
     "id": "skill_neutral_lightning_speed",
     "cardNumber": "094",
     "name": "Lightning Speed",
-    "namePl": "Błyskawiczna Szybkość",
+    "namePl": "Błyskawiczna Prędkość",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5701,7 +5701,7 @@ window.APP_DATA = {
     "image": "./images/094.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_lightning_speed",
     "effect": "Give Double Attack to target creature.",
-    "effectPl": "Daj Podwójny atak wybranej istocie."
+    "effectPl": "Przyznajesz wybranej istocie podwójny atak."
   },
   {
     "id": "skill_neutral_blast_of_wind",
@@ -5724,13 +5724,13 @@ window.APP_DATA = {
     "image": "./images/095.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_blast_of_wind",
     "effect": "Stun target character and adjacent characters.",
-    "effectPl": "Ogłusz wybraną postać i sąsiadujące postacie."
+    "effectPl": "Ogłuszasz wybraną postać i sąsiadujące postacie."
   },
   {
     "id": "skill_neutral_lightning_burst",
     "cardNumber": "096",
     "name": "Lightning Burst",
-    "namePl": "Rozbłysk Piorunów",
+    "namePl": "Seria Wyładowań",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5747,13 +5747,13 @@ window.APP_DATA = {
     "image": "./images/096.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_lightning_burst",
     "effect": "Deal 3 damage to target entity and adjacent entities.",
-    "effectPl": "Zadaj 3 pkt. obrażeń wybranemu bytowi i sąsiadującym bytom."
+    "effectPl": "Zadajesz 3 pkt. obrażeń wybranemu bytowi i sąsiadującym bytom."
   },
   {
     "id": "skill_neutral_chain_lightning",
     "cardNumber": "097",
     "name": "Chain Lightning",
-    "namePl": "Łańcuch Błyskawic",
+    "namePl": "Łańcuch Piorunów",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5770,7 +5770,7 @@ window.APP_DATA = {
     "image": "./images/097.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_chain_lightning",
     "effect": "Deal 5 damage to target entity. Then chain to two other entities, dealing 4 and 3 damage.",
-    "effectPl": "Zadaj 5 pkt. obrażeń wybranemu bytowi. Następnie przeskocz na dwa inne byty, zadając 4 i 3 pkt. obrażeń."
+    "effectPl": "Zadajesz 5 pkt. obrażeń wybranemu bytowi. Efekt przenosi się na dwa inne byty i zadaje im odpowiednio 4 i 3 pkt. obrażeń."
   },
   {
     "id": "skill_neutral_town_portal",
@@ -5793,13 +5793,13 @@ window.APP_DATA = {
     "image": "./images/098.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_town_portal",
     "effect": "Spend all your Gold. Summon a random Creature with a cost based on Gold spent.",
-    "effectPl": "Wydaj całe swoje złoto. Przywołaj losową Istotę o koszcie zależnym od wydanego złota."
+    "effectPl": "Wydajesz całe swoje złoto. Przywołujesz losową istotę, a jej koszt jest zależny od ilości wydanego złota."
   },
   {
     "id": "skill_neutral_arcane_armor",
     "cardNumber": "099",
     "name": "Arcane Armor",
-    "namePl": "Tajemna Zbroja",
+    "namePl": "Arkaniczna Zbroja",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5816,13 +5816,13 @@ window.APP_DATA = {
     "image": "./images/099.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_arcane_armor",
     "effect": "Give Immune to Spells to target character this round.",
-    "effectPl": "Daj Odporność na zaklęcia wybranej postaci w tej rundzie."
+    "effectPl": "Do końca rundy przyznajesz wybranej postaci odporność na zaklęcia. Dobierasz 1 kartę."
   },
   {
     "id": "skill_neutral_minor_recall",
     "cardNumber": "100",
     "name": "Minor Recall",
-    "namePl": "Pomniejsze Przywołanie",
+    "namePl": "Powrót na Krótko",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5839,7 +5839,7 @@ window.APP_DATA = {
     "image": "./images/100.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_minor_recall",
     "effect": "Draw 1 card. Draw a random Might spell from your Graveyard.",
-    "effectPl": "Dobierz 1 kartę. Dobierz losowe zaklęcie Potęgi ze swojego cmentarza."
+    "effectPl": "Dobierasz losowe zaklęcie Mocy ze swojego Cmentarza."
   },
   {
     "id": "skill_neutral_dispel_magic",
@@ -5862,7 +5862,7 @@ window.APP_DATA = {
     "image": "./images/101.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_dispel_magic",
     "effect": "Dispel target creature.",
-    "effectPl": "Rozprosz efekty wybranej istoty."
+    "effectPl": "Rozpraszasz wybraną istotę."
   },
   {
     "id": "skill_neutral_slow",
@@ -5908,13 +5908,13 @@ window.APP_DATA = {
     "image": "./images/103.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_magic_steal",
     "effect": "Dispel target enemy creature. All effects dispelled this way goes to a random friendly creature.",
-    "effectPl": "Rozprosz efekty wybranej wrogiej istoty. Wszystkie rozproszone w ten sposób efekty trafiają do losowej sojuszniczej istoty."
+    "effectPl": "Rozpraszasz wybraną wrogą istotę. Wszystkie rozproszone w ten sposób efekty przechodzą na losową sojuszniczą istotę."
   },
   {
     "id": "skill_neutral_void_ripple",
     "cardNumber": "104",
     "name": "Void Ripple",
-    "namePl": "Zafalowanie Pustki",
+    "namePl": "Fala Pustki",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -5931,7 +5931,7 @@ window.APP_DATA = {
     "image": "./images/104.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_void_ripple",
     "effect": "Banish target creature.",
-    "effectPl": "Wygnaj wybraną istotę."
+    "effectPl": "Przepędzasz wybraną istotę."
   },
   {
     "id": "skill_neutral_time_jump",
@@ -5977,7 +5977,7 @@ window.APP_DATA = {
     "image": "./images/106.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_implosion",
     "effect": "Deal 10 damage to target entity.",
-    "effectPl": "Zadaj 10 pkt. obrażeń wybranemu bytowi."
+    "effectPl": "Zadajesz 10 pkt. obrażeń wybranemu bytowi."
   },
   {
     "id": "skill_neutral_regeneration",
@@ -6000,13 +6000,13 @@ window.APP_DATA = {
     "image": "./images/107.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_regeneration",
     "effect": "Restore 2 Health to target character.",
-    "effectPl": "Przywróć 2 pkt. zdrowia wybranej postaci."
+    "effectPl": "Przywracasz 2 pkt. zdrowia wybranej postaci."
   },
   {
     "id": "skill_neutral_vine_trap",
     "cardNumber": "108",
     "name": "Vine Trap",
-    "namePl": "Pułapka Pnączy",
+    "namePl": "Pułapka Winorośli",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -6023,7 +6023,7 @@ window.APP_DATA = {
     "image": "./images/108.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_vine_trap",
     "effect": "Deal 1 damage to target creature. If it has Fly, it can't attack this round.",
-    "effectPl": "Zadaj 1 pkt. obrażeń wybranej istocie. Jeśli ma Lot, nie może atakować w tej rundzie."
+    "effectPl": "Zadajesz 1 pkt. obrażeń wybranej istocie. Jeśli ma zdolność lotu, nie może atakować do końca tej rundy."
   },
   {
     "id": "skill_neutral_nature_s_fortitude",
@@ -6046,13 +6046,13 @@ window.APP_DATA = {
     "image": "./images/109.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_natures_fortitude",
     "effect": "Give +4 Health to target creature.",
-    "effectPl": "Daj +4 do zdrowia wybranej istocie."
+    "effectPl": "Dodajesz +4 pkt. zdrowia wybranej istocie."
   },
   {
     "id": "skill_neutral_summon_rock_wall",
     "cardNumber": "110",
     "name": "Summon Rock Wall",
-    "namePl": "Przyzwanie Skalnego Muru",
+    "namePl": "Przywołaj Skalną Ścianę",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -6069,7 +6069,7 @@ window.APP_DATA = {
     "image": "./images/110.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_rock_wall",
     "effect": "Summon 2 Rock Wall that can't attack for your opponent.",
-    "effectPl": "Przywołaj 2 Skalne Mury, które nie mogą atakować, dla przeciwnika."
+    "effectPl": "Przywołaj 2 Skalne Ściany, które nie mogą atakować za twojego przeciwnika."
   },
   {
     "id": "skill_neutral_stone_shield",
@@ -6115,7 +6115,7 @@ window.APP_DATA = {
     "image": "./images/112.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_fissure",
     "effect": "Destroy target building, deal 2 damage to adjacent entities.",
-    "effectPl": "Zniszcz wybraną budowlę i zadaj 2 pkt. obrażeń sąsiadującym bytom."
+    "effectPl": "Niszczysz wybrany budynek, zadajesz 2 pkt. obrażeń sąsiednim bytom."
   },
   {
     "id": "skill_neutral_petrification",
@@ -6138,13 +6138,13 @@ window.APP_DATA = {
     "image": "./images/113.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_petrification",
     "effect": "Give Protector and Can't Attack to target creature.",
-    "effectPl": "Daj Obrońcę i brak możliwości ataku wybranej istocie."
+    "effectPl": "Dodajesz wybranej istocie status Obrońca i Nie może atakować."
   },
   {
     "id": "skill_neutral_putrid_dragon_s_breath",
     "cardNumber": "114",
     "name": "Putrid Dragon's Breath",
-    "namePl": "Zgnilizna Smoczego Tchu",
+    "namePl": "Zgniły Oddech Smoka",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -6161,7 +6161,7 @@ window.APP_DATA = {
     "image": "./images/114.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_putrid_dragons_breath",
     "effect": "Set target Creature's Health to 1.",
-    "effectPl": "Ustaw zdrowie wybranej istoty na 1."
+    "effectPl": "Zmieniasz wartość zdrowia wybranej istoty na 1."
   },
   {
     "id": "skill_neutral_stone_spike",
@@ -6184,7 +6184,7 @@ window.APP_DATA = {
     "image": "./images/115.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_stone_spike",
     "effect": "Deal 1 damage to all non-Flying enemy entities.",
-    "effectPl": "Zadaj 1 pkt. obrażeń wszystkim wrogim bytom bez Lotu."
+    "effectPl": "Zadajesz 1 pkt. obrażeń wszystkim wrogim bytom bez umiejętności Lot."
   },
   {
     "id": "skill_neutral_wasp_swarm",
@@ -6207,13 +6207,13 @@ window.APP_DATA = {
     "image": "./images/116.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_wasp_swarm",
     "effect": "Stun target creature. Create a Wasp Swarm in your hand.",
-    "effectPl": "Ogłusz wybraną istotę.Stwórz w ręce Rój Os."
+    "effectPl": "Ogłuszasz wybraną istotę. Tworzysz w swojej ręce Rój Os."
   },
   {
     "id": "skill_neutral_mass_regeneration",
     "cardNumber": "117",
     "name": "Mass Regeneration",
-    "namePl": "Masowa Regeneracja",
+    "namePl": "Regeneracja Masy",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -6230,13 +6230,13 @@ window.APP_DATA = {
     "image": "./images/117.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_mass_regeneration",
     "effect": "Restore 4 Health to target character and adjacent characters.",
-    "effectPl": "Przywróć 4 pkt. zdrowia wybranej postaci i sąsiadującym postaciom."
+    "effectPl": "Przywracasz 4 pkt. zdrowia wybranej postaci i sąsiadującym postaciom."
   },
   {
     "id": "skill_neutral_call_of_the_pack",
     "cardNumber": "118",
     "name": "Call of the Pack",
-    "namePl": "Zew Stada",
+    "namePl": "Zew Sfory",
     "type": "Skill",
     "faction": "Neutral",
     "magicSchools": [
@@ -6253,7 +6253,7 @@ window.APP_DATA = {
     "image": "./images/118.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_call_of_the_pack",
     "effect": "Summon 2 Dire Wolves. Give +1/+1 to all friendly Beasts.",
-    "effectPl": "Przywołaj 2 Olbrzymie Wilki. Daj +1/+1 wszystkim sojuszniczym Bestiom."
+    "effectPl": "Przyzywasz 2 Olbrzymie Wilki. Dodajesz +1/+1 wszystkim sojuszniczym bestiom."
   },
   {
     "id": "skill_neutral_the_might_of_nature",
@@ -6276,7 +6276,7 @@ window.APP_DATA = {
     "image": "./images/119.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_the_might_of_nature",
     "effect": "Double the attack value of friendly creatures until end of round.",
-    "effectPl": "Podwój wartość ataku sojuszniczych istot do końca rundy."
+    "effectPl": "Podwaja wartość ataku sojuszniczych istot do końca rundy."
   },
   {
     "id": "skill_neutral_deep_roots",
@@ -6299,7 +6299,7 @@ window.APP_DATA = {
     "image": "./images/120.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/spell_card_deep_roots",
     "effect": "Target enemy creature can't attack this round. Chain to 2 other characters.",
-    "effectPl": "Wybrana wroga istota nie może atakować w tej rundzie. Przeskakuje na 2 inne postacie."
+    "effectPl": "Wybrana wroga istota nie może atakować w tej rundzie. Ten efekt przenosi się na 2 inne postacie."
   },
   {
     "id": "building_haven_dwarven_smith",
@@ -6929,7 +6929,7 @@ window.APP_DATA = {
     "image": "./images/150.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_tower_of_the_elders",
     "effect": "Activate: Return target friendly creature to your hand.",
-    "effectPl": "Aktywacja: zwróć wybraną sojuszniczą istotę na rękę."
+    "effectPl": "Aktywacja: zabierasz wybraną sojuszniczą istotę do kart w ręce."
   },
   {
     "id": "building_neutral_war_banner",
@@ -6950,7 +6950,7 @@ window.APP_DATA = {
     "image": "./images/151.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_war_banner",
     "effect": "Adjacent characters have +1 Attack.\nActivate: Increase this bonus by 1 until end of round.",
-    "effectPl": "Sąsiadujące postacie mają +1 do ataku.\nAktywacja: zwiększ ten bonus o 1 do końca rundy."
+    "effectPl": "Sąsiadujące postacie mają +1 do ataku.\nAktywacja: zwiększa tę premię o 1 do końca rundy."
   },
   {
     "id": "building_neutral_barricade",
@@ -6971,7 +6971,7 @@ window.APP_DATA = {
     "image": "./images/152.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_barricade",
     "effect": "Deploy & Activate: Give Protector to adjacent creatures.",
-    "effectPl": "Rozstawienie i Aktywacja: daj Obrońcę sąsiadującym istotom."
+    "effectPl": "Rozmieszczenie i aktywacja: przyznajesz Obrońcę sąsiadującym istotom."
   },
   {
     "id": "building_neutral_marketplace",
@@ -6992,7 +6992,7 @@ window.APP_DATA = {
     "image": "./images/153.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_marketplace",
     "effect": "Activate: Shelve 1 card.",
-    "effectPl": "Aktywacja: odłóż 1 kartę."
+    "effectPl": "Aktywacja: odkładasz 1 kartę."
   },
   {
     "id": "building_neutral_prison",
@@ -7034,13 +7034,13 @@ window.APP_DATA = {
     "image": "./images/155.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_temple",
     "effect": "Deploy & Activate: Give +2 Health to adjacent characters.",
-    "effectPl": "Rozstawienie i Aktywacja: daj +2 do zdrowia sąsiadującym postaciom."
+    "effectPl": "Rozmieszczenie i aktywacja: przyznajesz +2 pkt. zdrowia sąsiadującym istotom."
   },
   {
     "id": "building_neutral_training_ground",
     "cardNumber": "156",
     "name": "Training Ground",
-    "namePl": "Plac Treningowy",
+    "namePl": "Plac Ćwiczebny",
     "type": "Building",
     "faction": "Neutral",
     "magicSchools": [],
@@ -7055,13 +7055,13 @@ window.APP_DATA = {
     "image": "./images/156.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_training_ground",
     "effect": "Activate: Give +1/+1 to your Hero.",
-    "effectPl": "Aktywacja: daj swojemu Bohaterowi +1/+1."
+    "effectPl": "Aktywacja: przyznajesz +1/+1 swojemu Bohaterowi."
   },
   {
     "id": "building_neutral_warding_pillars",
     "cardNumber": "157",
     "name": "Warding Pillars",
-    "namePl": "Filary Ochronne",
+    "namePl": "Filary Strażnicze",
     "type": "Building",
     "faction": "Neutral",
     "magicSchools": [],
@@ -7076,7 +7076,7 @@ window.APP_DATA = {
     "image": "./images/157.png",
     "imageUrl": "https://ubistatic-a.ubisoft.com/0184/cards/0/0/building_card_warding_pillars",
     "effect": "Adjacent characters have Immune to Spells.\nActivate: Destroy this building and make the bonus permanent.",
-    "effectPl": "Sąsiadujące postacie mają Odporność na zaklęcia.\nAktywacja: zniszcz tę budowlę i spraw, by bonus był stały."
+    "effectPl": "Sąsiadujące postacie są odporne na zaklęcia.\nAktywacja: niszczysz ten budynek i zyskujesz premię na stałe."
   },
   {
     "id": "unit_haven_zolnierz",
@@ -8447,7 +8447,7 @@ window.APP_DATA = {
     "id": "unit_haven_gryf",
     "cardNumber": "181",
     "name": "Griffin",
-    "namePl": "Gryf",
+    "namePl": "Gryf Cesarski",
     "type": "Unit",
     "faction": "Haven",
     "magicSchools": [],
@@ -9806,7 +9806,7 @@ window.APP_DATA = {
     "image": "./images/457.png",
     "imageUrl": "",
     "effect": "Deploy: For the rest of this game, every creature you draw gains +1/+1.",
-    "effectPl": "Rozmieszczenie: przez resztę tej gry każda istota dobrana przez ciebie zyskuje +1/+1."
+    "effectPl": "Rozmieszczenie: przez resztę tej rozgrywki każda dobrana przez ciebie istota zyskuje +1/+1."
   },
   {
     "id": "unit_inferno_chamber_of_dementia",
@@ -9850,7 +9850,7 @@ window.APP_DATA = {
     "image": "./images/459.png",
     "imageUrl": "",
     "effect": "Deal 1 damage to target enemy creature, then chain to 2 other creatures. Repeat this effect.",
-    "effectPl": "Zadaj 1 pkt. obrażeń wybranej wrogiej istocie, następnie zadaj 2 pkt. obrażeń 2 innym istotom. Powtórz ten efekt."
+    "effectPl": "Zadajesz 1 pkt. obrażeń wybranej wrogiej istocie, następnie efekt przenosi się na 2 inne istoty. Powtarzasz ten efekt."
   }
 ]
 };
