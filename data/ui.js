@@ -53,14 +53,12 @@ function renderTopHeaderBar(leftHtml = '', rightExtraHtml = '') {
 }
 
 // --- DECK ANALYTICS & MODALS ---
-function analyzeDeck(cardIds, hero = null) {
+function analyzeDeck(cardIds) {
   const cards = cardIds.map(id => db.find(c => c.id === id)).filter(Boolean);
   const costCurve = { 0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, '7+': 0 };
   const productionCurve = { 0: 0, 1: 0, 2: 0, '3+': 0 };
   const typeCounts = { Unit: 0, Building: 0, Skill: 0, Artifact: 0 };
   const rarityCounts = { Common: 0, Rare: 0, Epic: 0, Legendary: 0 };
-  let goldProductionCards = 0;
-
   cards.forEach(c => {
     const cost = Number(c.goldCost) || 0;
     const key = cost >= 7 ? '7+' : Math.max(0, cost);
@@ -68,9 +66,6 @@ function analyzeDeck(cardIds, hero = null) {
     if (typeCounts[c.type] !== undefined) typeCounts[c.type]++;
     if (rarityCounts[c.rarity] !== undefined) rarityCounts[c.rarity]++;
     const cardProduction = Number(c.goldProd);
-    if (Number.isFinite(cardProduction) && cardProduction > 0) {
-      goldProductionCards += cardProduction;
-    }
     const production = Number.isFinite(cardProduction) ? Math.max(0, cardProduction) : 0;
     const productionKey = production >= 3 ? '3+' : production;
     productionCurve[productionKey] = (productionCurve[productionKey] || 0) + 1;
@@ -89,10 +84,7 @@ function analyzeDeck(cardIds, hero = null) {
     costCurve,
     typeCounts,
     rarityCounts,
-    productionCurve,
-    goldProductionCards,
-    goldProductionHero: 0,
-    goldProductionTotal: goldProductionCards
+    productionCurve
   };
 }
 
@@ -199,11 +191,10 @@ function openPickedCardsModal(cardIds = null, hero = null) {
   `;
 }
 
-function openDeckStatsModal(cardIds = null, hero = null) {
+function openDeckStatsModal(cardIds = null) {
   const isLiveDraft = !cardIds && Boolean(activeDraft);
   const targetIds = cardIds || (activeDraft ? activeDraft.pickedCardIds : []);
-  const targetHero = resolveLiveCard(hero || (isLiveDraft ? activeDraft.selectedHero : null));
-  const stats = analyzeDeck(targetIds, targetHero);
+  const stats = analyzeDeck(targetIds);
   const maxVal = Math.max(1, ...Object.values(stats.costCurve));
   const maxProductionVal = Math.max(1, ...Object.values(stats.productionCurve));
   const remainingRarities = isLiveDraft ? getRemainingScheduleRarities() : null;
@@ -247,8 +238,6 @@ function openDeckStatsModal(cardIds = null, hero = null) {
           </div>
           <div class="p-3 sm:p-4 rounded-2xl bg-slate-950/85 border border-slate-800 overflow-x-auto">
             <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1">${t('goldProductionCurveTitle')}</h4>
-            <div class="text-2xl font-extrabold text-amber-300 text-center mb-2">${stats.goldProductionTotal}</div>
-            <div class="text-[10px] text-slate-400 text-center mb-2">${t('goldProductionTotal')}</div>
             <div class="grid grid-cols-4 gap-1.5 sm:gap-2 items-end h-36 sm:h-40 pt-2 min-w-[260px]">
               ${Object.entries(stats.productionCurve).map(([production, count]) => {
                 const pct = Math.round((count / maxProductionVal) * 100);
@@ -1049,7 +1038,7 @@ function renderDeckSummaryView(record, isHistoryMode = false) {
         </button>
         <button
           type="button"
-          onclick="openDeckStatsModal(draftHistory[${historyIdx}].cardIds, draftHistory[${historyIdx}].hero)"
+          onclick="openDeckStatsModal(draftHistory[${historyIdx}].cardIds)"
           title="${t('statsBtn')}"
           class="flex items-center gap-2 pl-3 pr-4 py-3.5 rounded-r-2xl bg-slate-900/95 hover:bg-amber-400 text-amber-300 hover:text-slate-950 border-y-2 border-r-2 border-amber-400/70 hover:border-amber-300 shadow-[0_12px_32px_rgba(0,0,0,0.8)] backdrop-blur-md font-display text-xs sm:text-sm font-extrabold tracking-wide transition-all duration-200 hover:pl-5 group">
           <span class="text-base sm:text-lg transition-transform group-hover:scale-110">📊</span>
@@ -1078,7 +1067,7 @@ function renderDeckSummaryView(record, isHistoryMode = false) {
           <span>⬇️</span>
           <span>${t('downloadDeckBtn')}</span>
         </button>
-        <button type="button" onclick="openDeckStatsModal(draftHistory[${historyIdx}].cardIds, draftHistory[${historyIdx}].hero)" title="${t('statsBtn')}" class="w-full py-2.5 px-3 rounded-xl bg-slate-900/95 border border-amber-400/50 text-amber-300 text-xs font-extrabold flex items-center justify-center gap-1.5">
+        <button type="button" onclick="openDeckStatsModal(draftHistory[${historyIdx}].cardIds)" title="${t('statsBtn')}" class="w-full py-2.5 px-3 rounded-xl bg-slate-900/95 border border-amber-400/50 text-amber-300 text-xs font-extrabold flex items-center justify-center gap-1.5">
           <span>📊</span>
           <span>${t('statsBtn')}</span>
         </button>

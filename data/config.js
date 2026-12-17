@@ -194,9 +194,6 @@ const I18N = {
     statsModalSubtitle: 'Łącznie wybranych kart',
     goldCurveTitle: 'Krzywa Kosztu Złota (0 – 7+)',
     goldProductionCurveTitle: 'Produkcja Złota',
-    goldProductionCards: 'Produkcja złota z kart',
-    goldProductionHero: 'Produkcja złota bohatera',
-    goldProductionTotal: 'Łączna produkcja złota',
     remainingRaritiesTitle: 'Pozostałe gwarantowane rzadkości w tym drafcie (picki 1–27)',
 
     stage1Badge: 'Etap 1 • Wybór Bohatera',
@@ -552,9 +549,6 @@ const I18N = {
     statsModalSubtitle: 'Total drafted cards',
     goldCurveTitle: 'Gold Cost Distribution (0 – 7+)',
     goldProductionCurveTitle: 'Gold Production',
-    goldProductionCards: 'Gold production from cards',
-    goldProductionHero: 'Hero gold production',
-    goldProductionTotal: 'Total gold production',
     remainingRaritiesTitle: 'Remaining Guaranteed Rarities in Schedule (Picks 1–27)',
 
     stage1Badge: 'Stage 1 • Hero Selection',

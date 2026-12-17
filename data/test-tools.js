@@ -66,32 +66,22 @@ window.testGoldProductionAnalytics = function testGoldProductionAnalytics() {
     if (!condition) throw new Error(message);
   };
 
-  const empty = analyzeDeck([], null);
-  assert(empty.goldProductionCards === 0, 'Empty deck card production must be 0.');
-  assert(empty.goldProductionHero === 0, 'Empty deck hero production must be 0.');
-  assert(empty.goldProductionTotal === 0, 'Empty deck total production must be 0.');
-  assert(empty.productionCurve[0] === 0, 'Empty production curve must have no zero-production cards.');
+  const empty = analyzeDeck([]);
+  assert(Object.values(empty.productionCurve).every(count => count === 0), 'Empty deck must have no production cards.');
 
-  const oneCopy = analyzeDeck([card.id], null);
-  assert(oneCopy.goldProductionCards === production, 'One copy must contribute its goldProd value.');
+  const oneCopy = analyzeDeck([card.id]);
   const productionKey = production >= 3 ? '3+' : String(production);
   assert(oneCopy.productionCurve[productionKey] === 1, 'Production curve must count the card in the matching bucket.');
 
-  const twoCopies = analyzeDeck([card.id, card.id], null);
-  assert(twoCopies.goldProductionCards === production * 2, 'Two copies must contribute twice the goldProd value.');
-
-  const hero = { ...card, id: 'test_hero_gold_prod', type: 'Hero', goldProd: 1 };
-  const withHero = analyzeDeck([card.id, card.id], hero);
-  assert(withHero.goldProductionHero === 0, 'Hero gold production must not be added to deck production.');
-  assert(withHero.goldProductionTotal === production * 2, 'Only card production must contribute to the deck total.');
+  const twoCopies = analyzeDeck([card.id, card.id]);
+  assert(twoCopies.productionCurve[productionKey] === 2, 'Production curve must count each copy in the matching bucket.');
 
   return {
     cardNumber: card.cardNumber,
     goldProdPerCopy: production,
-    empty,
-    oneCopy: oneCopy.goldProductionCards,
-    twoCopies: twoCopies.goldProductionCards,
-    withHero: withHero.goldProductionTotal
+    empty: empty.productionCurve,
+    oneCopy: oneCopy.productionCurve[productionKey],
+    twoCopies: twoCopies.productionCurve[productionKey]
   };
 };
 
