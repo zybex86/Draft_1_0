@@ -401,6 +401,34 @@ function getCardDisplayName(card, lang = currentLang) {
   return (lang === 'pl' && card.namePl && card.namePl.trim()) ? card.namePl.trim() : (card.name || '');
 }
 
+function getCardHoverName(card, lang = currentLang) {
+  if (!card) return '';
+  if (lang === 'pl' && (card.id === 'unit_neutral_serpentfly' || card.name === 'Serpentfly')) {
+    return 'Wężowa Mucha';
+  }
+  return getCardDisplayName(card, lang);
+}
+
+function swapCardHoverName(element) {
+  if (!element.dataset.cardOriginalName) {
+    element.dataset.cardOriginalName = element.textContent;
+  }
+  element.textContent = 'Wężowa Mucha';
+}
+
+function restoreCardHoverName(element) {
+  if (element.dataset.cardOriginalName) {
+    element.textContent = element.dataset.cardOriginalName;
+  }
+}
+
+function getCardNameHoverAttrs(card) {
+  if (currentLang === 'pl' && card && (card.id === 'unit_neutral_serpentfly' || card.name === 'Serpentfly')) {
+    return 'onmouseenter="swapCardHoverName(this)" onmouseleave="restoreCardHoverName(this)"';
+  }
+  return '';
+}
+
 function getCardDisplayEffect(card, lang = currentLang) {
   if (!card) return '';
   if (lang === 'pl') {

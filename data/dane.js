@@ -7035,7 +7035,7 @@ window.APP_DATA = {
       "id": "unit_neutral_serpentfly",
       "cardNumber": "381",
       "name": "Serpentfly",
-      "namePl": "Wężowa Mucha",
+      "namePl": "Oślizg",
       "type": "Unit",
       "faction": "Neutral",
       "magicSchools": [],

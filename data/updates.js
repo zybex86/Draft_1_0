@@ -11,20 +11,22 @@ const APP_UPDATES = {
       content: {
         pl: [
           'Dodano czaszkę draftu: raz na draft można odrzucić do 3 kart z bieżącej oferty i wylosować zamienniki.',
-          'Statystyki talii pokazują produkcję złota z kart, bohatera i ich łączną wartość.',
+          'Statystyki talii pokazują rozkład produkcji złota kart 0 / 1 / 2 / 3+ oraz jej łączną wartość.',
           'Aktualizacja lokalnej bazy pokazuje nowe, zmienione i usunięte karty, pozwala rozstrzygać konflikty, zachowuje karty użytkownika i tworzy kopię zapasową przed zapisaniem.',
           'Dodano obsługę zewnętrznego adresu grafiki (imageUrl) w rekordach kart, normalizacji i scalaniu danych.',
           'Dodano czytelny ekran pustej lub niekompletnej bazy kart z informacją, czego brakuje i jak przejść do bazy.',
-          'Uzupełniono bazę o nowe karty oraz zaktualizowano polskie tłumaczenia nazw i efektów.',
+          'Zaktualizowano listę kart i uzupełniono ją o nowe pozycje.',
+          'Poprawiono polskie tłumaczenia nazw i efektów kart.',
           'Import i aktualizacja bazy dopasowują karty najpierw po angielskiej nazwie; numer i ID pomagają rozstrzygać duplikaty.'
         ],
         en: [
           'Added the Draft Skull: once per draft, remove up to 3 cards from the current offer and draw replacements.',
-          'Deck statistics now show gold production from cards, from the hero, and the combined total.',
+          'Deck statistics now show the card gold-production distribution 0 / 1 / 2 / 3+ and the combined total.',
           'Local database updates now preview new, changed, and removed cards, allow conflicts to be resolved, preserve user cards, and create a backup before saving.',
           'Added support for an external image URL (imageUrl) in card records, normalization, and data merging.',
           'Added a clear empty or incomplete database screen explaining what is missing and how to open the database.',
-          'Added new cards to the database and updated Polish card names and effects.',
+          'Updated the card list and added new entries.',
+          'Fixed Polish translations for card names and effects.',
           'Imports and database updates match cards by English name first; card number and ID help disambiguate duplicates.'
         ]
       }

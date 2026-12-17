@@ -179,7 +179,7 @@ function openPickedCardsModal(cardIds = null, hero = null) {
                     <div class="w-9 h-9 rounded-xl bg-amber-950/90 border border-amber-400/50 flex items-center justify-center font-extrabold text-amber-300 shrink-0">${card.goldCost ?? 0}</div>
                     <div class="min-w-0">
                       <div class="flex flex-wrap items-center gap-1.5">
-                        <span class="font-semibold text-sm text-slate-100 truncate">${escapeHtml(getCardDisplayName(card))}</span>
+                        <span class="font-semibold text-sm text-slate-100 truncate" ${getCardNameHoverAttrs(card)}>${escapeHtml(getCardDisplayName(card))}</span>
                         <span class="text-[11px] px-2 py-0.5 rounded-full border ${rStyle.badge}">${card.rarity}</span>
                       </div>
                       <div class="text-xs text-slate-400 mt-0.5 truncate">${tType(card.type)} • ${card.type === 'Skill' && card.magicSchools?.length ? card.magicSchools.map(tSchool).join(', ') : tFaction(effFaction)}</div>
@@ -764,7 +764,7 @@ function renderPlayableCard(card, opts = {}) {
           ` : '')}
 
           <div class="min-w-0 flex-1">
-            <h3 class="font-display text-base sm:text-lg font-bold leading-snug break-words ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'} transition" title="${escapeHtml(displayName)}">${escapeHtml(displayName)}</h3>
+            <h3 class="font-display text-base sm:text-lg font-bold leading-snug break-words ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'} transition" ${getCardNameHoverAttrs(card)}>${escapeHtml(displayName)}</h3>
             ${isHidden ? `<span class="inline-flex mt-1 px-1.5 py-0.5 rounded bg-slate-800 text-[9px] font-bold text-slate-400">${t('hiddenCardBadge')}</span>` : ''}
             <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-slate-400 mt-0.5">
               <span class="font-semibold text-slate-300">${tType(card.type)}</span>
@@ -884,7 +884,7 @@ function renderCompactListRow(card, count, historyIdx = null, isDbMode = false) 
         <div class="min-w-0 flex-1">
           <div class="flex items-center gap-1.5 sm:gap-2">
             ${isDbMode && formattedNum ? `<span class="font-mono text-[11px] font-bold text-amber-300/90 shrink-0">#${escapeHtml(formattedNum)}</span>` : ''}
-            <span class="font-display text-sm font-bold truncate transition ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'}">${escapeHtml(displayName)}</span>
+            <span class="font-display text-sm font-bold truncate transition ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'}" ${getCardNameHoverAttrs(card)}>${escapeHtml(displayName)}</span>
             ${isHidden ? `<span class="px-1.5 py-0.5 rounded bg-slate-800 text-[9px] font-bold text-slate-400">${t('hiddenCardBadge')}</span>` : ''}
           </div>
           <div class="text-[11px] text-slate-400 truncate">${tType(card.type)}${card.tribe ? ` • ${escapeHtml(getCardDisplayTribe(card))}` : ''}</div>
@@ -957,7 +957,7 @@ function renderGrid6Card(card, count, historyIdx = null, isDbMode = false) {
         <div class="w-10 h-10">${buildMiniTypeIconSvg(card)}</div>
       </div>
       <div>
-        <div class="font-display text-xs font-bold line-clamp-2 leading-snug min-h-[2rem] ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'}" title="${escapeHtml(displayName)}">${escapeHtml(displayName)}</div>
+        <div class="font-display text-xs font-bold line-clamp-2 leading-snug min-h-[2rem] ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'}" ${getCardNameHoverAttrs(card)}>${escapeHtml(displayName)}</div>
         <div class="mt-1.5 flex flex-wrap items-center gap-1">
           <span class="text-[10px] font-bold px-1.5 py-0.5 rounded-md border ${rStyle.badge}">${card.rarity}</span>
           ${card.type === 'Skill' && schools.length > 0

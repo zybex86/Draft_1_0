@@ -95,6 +95,25 @@ window.testGoldProductionAnalytics = function testGoldProductionAnalytics() {
   };
 };
 
+window.testSerpentflyHoverName = function testSerpentflyHoverName() {
+  const card = db.find(item => item.id === 'unit_neutral_serpentfly');
+  if (!card) throw new Error('Serpentfly card not found.');
+
+  const assert = (condition, message) => {
+    if (!condition) throw new Error(message);
+  };
+
+  assert(getCardDisplayName(card, 'pl') === 'Oślizg', 'Visible Polish name must remain Oślizg.');
+  assert(getCardHoverName(card, 'pl') === 'Wężowa Mucha', 'Polish hover name must be the easter egg.');
+  assert(getCardHoverName(card, 'en') === 'Serpentfly', 'English hover name must remain Serpentfly.');
+
+  return {
+    visibleName: getCardDisplayName(card, 'pl'),
+    polishHoverName: getCardHoverName(card, 'pl'),
+    englishHoverName: getCardHoverName(card, 'en')
+  };
+};
+
 window.testCardDataMatchesEnglishNameFirst = function testCardDataMatchesEnglishNameFirst() {
   const assert = (condition, message) => {
     if (!condition) throw new Error(message);
