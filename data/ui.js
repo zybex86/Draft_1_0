@@ -56,6 +56,7 @@ function renderTopHeaderBar(leftHtml = '', rightExtraHtml = '') {
 function analyzeDeck(cardIds, hero = null) {
   const cards = cardIds.map(id => db.find(c => c.id === id)).filter(Boolean);
   const costCurve = { 0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, '7+': 0 };
+  const productionCurve = { 0: 0, 1: 0, 2: 0, '3+': 0 };
   const typeCounts = { Unit: 0, Building: 0, Skill: 0, Artifact: 0 };
   const rarityCounts = { Common: 0, Rare: 0, Epic: 0, Legendary: 0 };
   let goldProductionCards = 0;
@@ -70,6 +71,9 @@ function analyzeDeck(cardIds, hero = null) {
     if (Number.isFinite(cardProduction) && cardProduction > 0) {
       goldProductionCards += cardProduction;
     }
+    const production = Number.isFinite(cardProduction) ? Math.max(0, cardProduction) : 0;
+    const productionKey = production >= 3 ? '3+' : production;
+    productionCurve[productionKey] = (productionCurve[productionKey] || 0) + 1;
   });
 
   const groupedMap = new Map();
@@ -78,12 +82,6 @@ function analyzeDeck(cardIds, hero = null) {
     groupedMap.get(c.id).count++;
   });
 
-  const resolvedHero = typeof resolveLiveCard === 'function' ? resolveLiveCard(hero) : (hero || null);
-  const heroProductionValue = resolvedHero ? Number(resolvedHero.goldProd) : 0;
-  const goldProductionHero = Number.isFinite(heroProductionValue) && heroProductionValue > 0
-    ? heroProductionValue
-    : 0;
-
   return {
     total: cards.length,
     cards,
@@ -91,9 +89,10 @@ function analyzeDeck(cardIds, hero = null) {
     costCurve,
     typeCounts,
     rarityCounts,
+    productionCurve,
     goldProductionCards,
-    goldProductionHero,
-    goldProductionTotal: goldProductionCards + goldProductionHero
+    goldProductionHero: 0,
+    goldProductionTotal: goldProductionCards
   };
 }
 
@@ -206,6 +205,7 @@ function openDeckStatsModal(cardIds = null, hero = null) {
   const targetHero = resolveLiveCard(hero || (isLiveDraft ? activeDraft.selectedHero : null));
   const stats = analyzeDeck(targetIds, targetHero);
   const maxVal = Math.max(1, ...Object.values(stats.costCurve));
+  const maxProductionVal = Math.max(1, ...Object.values(stats.productionCurve));
   const remainingRarities = isLiveDraft ? getRemainingScheduleRarities() : null;
   const orderedRarities = ['Common', 'Rare', 'Epic', 'Legendary'];
 
@@ -227,35 +227,42 @@ function openDeckStatsModal(cardIds = null, hero = null) {
             </div>
           `).join('')}
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3 mb-4">
-          <div class="p-3 sm:p-3.5 rounded-2xl bg-slate-900/90 border border-amber-400/30 text-center">
-            <div class="text-xl sm:text-2xl font-extrabold text-amber-300">${stats.goldProductionCards}</div>
-            <div class="text-xs text-slate-400 mt-1">${t('goldProductionCards')}</div>
-          </div>
-          <div class="p-3 sm:p-3.5 rounded-2xl bg-slate-900/90 border border-slate-700/70 text-center">
-            <div class="text-xl sm:text-2xl font-extrabold text-white">${stats.goldProductionHero}</div>
-            <div class="text-xs text-slate-400 mt-1">${t('goldProductionHero')}</div>
-          </div>
-          <div class="p-3 sm:p-3.5 rounded-2xl bg-slate-900/90 border border-emerald-400/30 text-center">
-            <div class="text-xl sm:text-2xl font-extrabold text-emerald-300">${stats.goldProductionTotal}</div>
-            <div class="text-xs text-slate-400 mt-1">${t('goldProductionTotal')}</div>
-          </div>
-        </div>
-        <div class="p-3 sm:p-4 rounded-2xl bg-slate-950/85 border border-slate-800 overflow-x-auto">
-          <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-3 sm:mb-4">${t('goldCurveTitle')}</h4>
-          <div class="grid grid-cols-8 gap-1.5 sm:gap-2 items-end h-36 sm:h-40 pt-4 min-w-[280px]">
-            ${Object.entries(stats.costCurve).map(([cost, count]) => {
-              const pct = Math.round((count / maxVal) * 100);
-              return `
-                <div class="flex flex-col items-center h-full justify-end">
-                  <span class="text-xs font-bold text-white mb-1">${count}</span>
-                  <div class="w-full max-w-[36px] bg-slate-800/80 rounded-t-xl flex items-end overflow-hidden" style="height: 92px;">
-                    <div class="w-full bg-white rounded-t-xl transition-all duration-300" style="height: ${pct}%;"></div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 mb-4">
+          <div class="p-3 sm:p-4 rounded-2xl bg-slate-950/85 border border-slate-800 overflow-x-auto">
+            <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-3 sm:mb-4">${t('goldCurveTitle')}</h4>
+            <div class="grid grid-cols-8 gap-1.5 sm:gap-2 items-end h-36 sm:h-40 pt-4 min-w-[280px]">
+              ${Object.entries(stats.costCurve).map(([cost, count]) => {
+                const pct = Math.round((count / maxVal) * 100);
+                return `
+                  <div class="flex flex-col items-center h-full justify-end">
+                    <span class="text-xs font-bold text-white mb-1">${count}</span>
+                    <div class="w-full max-w-[36px] bg-slate-800/80 rounded-t-xl flex items-end overflow-hidden" style="height: 92px;">
+                      <div class="w-full bg-white rounded-t-xl transition-all duration-300" style="height: ${pct}%;"></div>
+                    </div>
+                    <span class="text-xs font-semibold text-slate-300 mt-2">${cost}</span>
                   </div>
-                  <span class="text-xs font-semibold text-slate-300 mt-2">${cost}</span>
-                </div>
-              `;
-            }).join('')}
+                `;
+              }).join('')}
+            </div>
+          </div>
+          <div class="p-3 sm:p-4 rounded-2xl bg-slate-950/85 border border-slate-800 overflow-x-auto">
+            <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1">${t('goldProductionCurveTitle')}</h4>
+            <div class="text-2xl font-extrabold text-amber-300 text-center mb-2">${stats.goldProductionTotal}</div>
+            <div class="text-[10px] text-slate-400 text-center mb-2">${t('goldProductionTotal')}</div>
+            <div class="grid grid-cols-4 gap-1.5 sm:gap-2 items-end h-36 sm:h-40 pt-2 min-w-[260px]">
+              ${Object.entries(stats.productionCurve).map(([production, count]) => {
+                const pct = Math.round((count / maxProductionVal) * 100);
+                return `
+                  <div class="flex flex-col items-center h-full justify-end">
+                    <span class="text-xs font-bold text-white mb-1">${count}</span>
+                    <div class="w-full max-w-[48px] bg-slate-800/80 rounded-t-xl flex items-end overflow-hidden" style="height: 92px;">
+                      <div class="w-full bg-amber-300 rounded-t-xl transition-all duration-300" style="height: ${pct}%;"></div>
+                    </div>
+                    <span class="text-xs font-semibold text-slate-300 mt-2">${production}</span>
+                  </div>
+                `;
+              }).join('')}
+            </div>
           </div>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-4">

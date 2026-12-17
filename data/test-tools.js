@@ -70,17 +70,20 @@ window.testGoldProductionAnalytics = function testGoldProductionAnalytics() {
   assert(empty.goldProductionCards === 0, 'Empty deck card production must be 0.');
   assert(empty.goldProductionHero === 0, 'Empty deck hero production must be 0.');
   assert(empty.goldProductionTotal === 0, 'Empty deck total production must be 0.');
+  assert(empty.productionCurve[0] === 0, 'Empty production curve must have no zero-production cards.');
 
   const oneCopy = analyzeDeck([card.id], null);
   assert(oneCopy.goldProductionCards === production, 'One copy must contribute its goldProd value.');
+  const productionKey = production >= 3 ? '3+' : String(production);
+  assert(oneCopy.productionCurve[productionKey] === 1, 'Production curve must count the card in the matching bucket.');
 
   const twoCopies = analyzeDeck([card.id, card.id], null);
   assert(twoCopies.goldProductionCards === production * 2, 'Two copies must contribute twice the goldProd value.');
 
   const hero = { ...card, id: 'test_hero_gold_prod', type: 'Hero', goldProd: 1 };
   const withHero = analyzeDeck([card.id, card.id], hero);
-  assert(withHero.goldProductionHero === 1, 'Hero gold production must be read as 1.');
-  assert(withHero.goldProductionTotal === production * 2 + 1, 'Hero and card production must be added together.');
+  assert(withHero.goldProductionHero === 0, 'Hero gold production must not be added to deck production.');
+  assert(withHero.goldProductionTotal === production * 2, 'Only card production must contribute to the deck total.');
 
   return {
     cardNumber: card.cardNumber,
