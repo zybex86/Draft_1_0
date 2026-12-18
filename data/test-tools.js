@@ -53,3 +53,88 @@ window.generateRandomDrafts = function generateRandomDrafts(count = 1) {
 
   return generated;
 };
+
+window.testGoldProductionAnalytics = function testGoldProductionAnalytics() {
+  const cardsWithProduction = db.filter(card => Number(card.goldProd) > 0);
+  if (cardsWithProduction.length === 0) {
+    throw new Error('The database has no cards with gold production.');
+  }
+
+  const card = cardsWithProduction[0];
+  const production = Number(card.goldProd);
+  const assert = (condition, message) => {
+    if (!condition) throw new Error(message);
+  };
+
+  const empty = analyzeDeck([]);
+  assert(Object.values(empty.productionCurve).every(count => count === 0), 'Empty deck must have no production cards.');
+
+  const oneCopy = analyzeDeck([card.id]);
+  const productionKey = production >= 3 ? '3+' : String(production);
+  assert(oneCopy.productionCurve[productionKey] === 1, 'Production curve must count the card in the matching bucket.');
+
+  const twoCopies = analyzeDeck([card.id, card.id]);
+  assert(twoCopies.productionCurve[productionKey] === 2, 'Production curve must count each copy in the matching bucket.');
+
+  return {
+    cardNumber: card.cardNumber,
+    goldProdPerCopy: production,
+    empty: empty.productionCurve,
+    oneCopy: oneCopy.productionCurve[productionKey],
+    twoCopies: twoCopies.productionCurve[productionKey]
+  };
+};
+
+window.testSerpentflyHoverName = function testSerpentflyHoverName() {
+  const card = db.find(item => item.id === 'unit_neutral_serpentfly');
+  if (!card) throw new Error('Serpentfly card not found.');
+
+  const assert = (condition, message) => {
+    if (!condition) throw new Error(message);
+  };
+
+  assert(getCardDisplayName(card, 'pl') === 'Oślizg', 'Visible Polish name must remain Oślizg.');
+  assert(getCardHoverName(card, 'pl') === 'Wężowa Mucha', 'Polish hover name must be the easter egg.');
+  assert(getCardHoverName(card, 'en') === 'Serpentfly', 'English hover name must remain Serpentfly.');
+
+  return {
+    visibleName: getCardDisplayName(card, 'pl'),
+    polishHoverName: getCardHoverName(card, 'pl'),
+    englishHoverName: getCardHoverName(card, 'en')
+  };
+};
+
+window.testCardDataMatchesEnglishNameFirst = function testCardDataMatchesEnglishNameFirst() {
+  const assert = (condition, message) => {
+    if (!condition) throw new Error(message);
+  };
+  const cards = [
+    { id: 'reused-id', cardNumber: '250', name: 'Expert Marksman', namePl: 'Strzelec Wyborowy' },
+    { id: 'sharpshooter', cardNumber: '360', name: 'Sharpshooter', namePl: 'Strzelec Wyborowy' },
+    { id: 'mentor-copy-a', cardNumber: '258', name: 'Djinn Mentor' },
+    { id: 'mentor-copy-b', cardNumber: '259', name: 'Djinn Mentor' }
+  ];
+
+  const nameMatch = findCardDataMatchIndex(cards, {
+    id: 'reused-id',
+    name: 'Sharpshooter',
+    namePl: 'Strzelec Wyborowy'
+  }, { cardNumber: '250', id: 'reused-id', allowPolishName: true });
+  assert(nameMatch === 1, 'English name must take priority over a reused ID and conflicting card number.');
+
+  const duplicateNameMatch = findCardDataMatchIndex(cards, {
+    name: 'Djinn Mentor'
+  }, { cardNumber: '259' });
+  assert(duplicateNameMatch === 3, 'Card number must disambiguate duplicate English names.');
+
+  const ambiguousNameMatch = findCardDataMatchIndex(cards, {
+    name: 'Djinn Mentor'
+  }, {});
+  assert(ambiguousNameMatch === -1, 'Ambiguous English names must not select an arbitrary card.');
+
+  return {
+    nameMatch: cards[nameMatch].name,
+    duplicateNameMatch: cards[duplicateNameMatch].cardNumber,
+    ambiguousNameMatch
+  };
+};

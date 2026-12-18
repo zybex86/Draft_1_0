@@ -1,6 +1,36 @@
 const APP_UPDATES = {
-  appVersion: '1.1',
+  appVersion: '1.2',
   entries: [
+    {
+      version: '1.2',
+      date: '2026-12-16',
+      title: {
+        pl: 'Wydanie 1.2',
+        en: 'Release 1.2'
+      },
+      content: {
+        pl: [
+          'Dodano czaszkę draftu: raz na draft można odrzucić do 3 kart z bieżącej oferty i wylosować zamienniki.',
+          'Statystyki talii pokazują liczbę kart o produkcji złota 0 / 1 / 2 / 3+.',
+          'Aktualizacja lokalnej bazy pokazuje nowe, zmienione i usunięte karty, pozwala rozstrzygać konflikty, zachowuje karty użytkownika i tworzy kopię zapasową przed zapisaniem.',
+          'Dodano obsługę zewnętrznego adresu grafiki (imageUrl) w rekordach kart, normalizacji i scalaniu danych.',
+          'Dodano czytelny ekran pustej lub niekompletnej bazy kart z informacją, czego brakuje i jak przejść do bazy.',
+          'Zaktualizowano listę kart i uzupełniono ją o nowe pozycje.',
+          'Poprawiono polskie tłumaczenia nazw i efektów kart.',
+          'Import i aktualizacja bazy dopasowują karty najpierw po angielskiej nazwie; numer i ID pomagają rozstrzygać duplikaty.'
+        ],
+        en: [
+          'Added the Draft Skull: once per draft, remove up to 3 cards from the current offer and draw replacements.',
+          'Deck statistics now show the number of cards in each gold-production category: 0 / 1 / 2 / 3+.',
+          'Local database updates now preview new, changed, and removed cards, allow conflicts to be resolved, preserve user cards, and create a backup before saving.',
+          'Added support for an external image URL (imageUrl) in card records, normalization, and data merging.',
+          'Added a clear empty or incomplete database screen explaining what is missing and how to open the database.',
+          'Updated the card list and added new entries.',
+          'Fixed Polish translations for card names and effects.',
+          'Imports and database updates match cards by English name first; card number and ID help disambiguate duplicates.'
+        ]
+      }
+    },
     {
       version: '1.1',
       date: '2026-12-14',

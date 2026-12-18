@@ -150,13 +150,14 @@ function normalizeCardRecord(raw, idx = 0) {
   const schools = Array.isArray(raw.magicSchools)
     ? raw.magicSchools
     : (Array.isArray(raw.schools) ? raw.schools : (raw.school ? [raw.school] : []));
-  const imgVal = String(raw.image || raw.imageUrl || '').trim();
+  const imageVal = String(raw.image || raw.imageUrl || '').trim();
+  const imageUrlVal = String(raw.imageUrl || '').trim();
   const cardType = CARD_TYPES.includes(raw.type) ? raw.type : 'Unit';
   const tribeEn = String(raw.tribe || '').trim();
   const tribePl = String(raw.tribePl || '').trim() || (TRIBE_PL_MAP[tribeEn] || '');
   const rawNum = raw.cardNumber ?? raw.number ?? raw.code ?? raw.num ?? '';
 
-  return applyCardRulesAndBalance({
+  const normalized = applyCardRulesAndBalance({
     id: raw.id || ('card_' + Date.now() + '_' + idx),
     cardNumber: normalizeCardNumber(rawNum, idx),
     name: String(raw.name || raw.namePl || 'Unnamed Card').trim(),
@@ -172,11 +173,101 @@ function normalizeCardRecord(raw, idx = 0) {
     goldProd: Number(raw.goldProd ?? 0) || 0,
     attack: raw.attack !== undefined && raw.attack !== null && raw.attack !== '' ? Number(raw.attack) : null,
     health: raw.health !== undefined && raw.health !== null && raw.health !== '' ? Number(raw.health) : null,
-    image: imgVal,
-    imageUrl: imgVal,
+    image: imageVal,
+    imageUrl: imageUrlVal,
     effect: String(raw.effect || '').trim(),
-    effectPl: String(raw.effectPl || '').trim()
+    effectPl: String(raw.effectPl || '').trim(),
+    sourceKey: String(raw.sourceKey || '').trim(),
+    sourceRevision: String(raw.sourceRevision || '').trim(),
+    sourceBaseline: raw.sourceBaseline && typeof raw.sourceBaseline === 'object'
+      ? raw.sourceBaseline
+      : null,
+    origin: raw.origin === 'manual' || raw.origin === 'import' ? raw.origin : (raw.origin === 'source' ? 'source' : ''),
+    hidden: Boolean(raw.hidden)
   });
+  return normalized;
+}
+
+function findCardDataMatchIndex(cards, incoming, options = {}) {
+  const excludedIndexes = options.excludedIndexes || new Set();
+  const availableIndexes = cards
+    .map((card, index) => ({ card, index }))
+    .filter(({ index }) => !excludedIndexes.has(index));
+  const englishName = String(incoming.name || '').trim().normalize('NFC').toLowerCase();
+  const polishName = options.allowPolishName
+    ? String(incoming.namePl || '').trim().normalize('NFC').toLowerCase()
+    : '';
+  const requestedCardNumber = Object.prototype.hasOwnProperty.call(options, 'cardNumber')
+    ? options.cardNumber
+    : incoming.cardNumber;
+  const requestedId = Object.prototype.hasOwnProperty.call(options, 'id')
+    ? options.id
+    : incoming.id;
+  const cardNumber = normalizeCardNumber(requestedCardNumber);
+  const incomingId = String(requestedId || '');
+
+  const resolveCandidates = candidates => {
+    if (candidates.length === 1) return candidates[0].index;
+    if (candidates.length === 0) return -1;
+
+    if (cardNumber) {
+      const numberMatches = candidates.filter(({ card }) => normalizeCardNumber(card.cardNumber) === cardNumber);
+      if (numberMatches.length === 1) return numberMatches[0].index;
+    }
+
+    if (incomingId) {
+      const idMatches = candidates.filter(({ card }) => card.id === incomingId);
+      if (idMatches.length === 1) return idMatches[0].index;
+    }
+
+    return -1;
+  };
+
+  if (englishName && englishName !== 'unnamed card') {
+    const nameMatches = availableIndexes.filter(({ card }) =>
+      String(card.name || '').trim().normalize('NFC').toLowerCase() === englishName
+    );
+    if (nameMatches.length > 0) return resolveCandidates(nameMatches);
+  }
+
+  if (cardNumber) {
+    const numberMatches = availableIndexes.filter(({ card }) => normalizeCardNumber(card.cardNumber) === cardNumber);
+    if (numberMatches.length > 0) return resolveCandidates(numberMatches);
+  }
+
+  if (incomingId) {
+    const idMatches = availableIndexes.filter(({ card }) => card.id === incomingId);
+    if (idMatches.length > 0) return resolveCandidates(idMatches);
+  }
+
+  if (polishName) {
+    const polishNameMatches = availableIndexes.filter(({ card }) =>
+      String(card.namePl || '').trim().normalize('NFC').toLowerCase() === polishName
+    );
+    if (polishNameMatches.length > 0) return resolveCandidates(polishNameMatches);
+  }
+
+  return -1;
+}
+
+function getSourceDataRevision() {
+  if (window.CARD_DATA_MANIFEST) {
+    return String(window.CARD_DATA_MANIFEST.revision || window.CARD_DATA_MANIFEST.dataRevision || '').trim();
+  }
+  const source = window.APP_DATA || window.CARDS_DATA || null;
+  if (!source) return '';
+  return String(source.dataRevision || source.revision || source.updatedAt || '').trim();
+}
+
+function getSourceCardNumbers() {
+  if (window.CARD_DATA_MANIFEST && Array.isArray(window.CARD_DATA_MANIFEST.cardNumbers)) {
+    return window.CARD_DATA_MANIFEST.cardNumbers
+      .map(number => normalizeCardNumber(number))
+      .filter(Boolean);
+  }
+  return readCardsFromDaneFile()
+    .map((card, index) => normalizeCardNumber(card.cardNumber ?? card.number ?? card.code ?? card.num ?? '', index))
+    .filter(Boolean);
 }
 
 function readCardsFromDaneFile() {
@@ -188,11 +279,26 @@ function readCardsFromDaneFile() {
   return rawList.filter(item => item && (item.name || item.namePl || item.type || item.cardNumber));
 }
 
+let normalizedSourceCardsForArtwork = null;
+
+function getSourceArtworkUrl(card) {
+  if (!normalizedSourceCardsForArtwork) {
+    normalizedSourceCardsForArtwork = readCardsFromDaneFile()
+      .map((sourceCard, index) => normalizeCardRecord(sourceCard, index));
+  }
+  const sourceIndex = findCardDataMatchIndex(normalizedSourceCardsForArtwork, card, {
+    cardNumber: card.cardNumber,
+    id: card.id
+  });
+  return sourceIndex >= 0 ? normalizedSourceCardsForArtwork[sourceIndex].imageUrl : '';
+}
+
 function initAppState() {
   const loadedCards = loadFromStorage(STORAGE_KEYS.cards, LEGACY_KEYS.cards, null);
   const daneCards = readCardsFromDaneFile();
+  const sourceRevision = getSourceDataRevision();
 
-  if (Array.isArray(loadedCards) && loadedCards.length > 0) {
+  if (Array.isArray(loadedCards)) {
     db = loadedCards.map((c, i) => normalizeCardRecord(c, i));
   } else if (daneCards.length > 0) {
     db = daneCards.map((c, i) => normalizeCardRecord(c, i));
@@ -201,9 +307,58 @@ function initAppState() {
     db = [];
   }
 
+  const normalizedSourceCards = daneCards.map((card, index) => normalizeCardRecord(card, index));
+
+  db = db.map(card => {
+    if (card.sourceKey && card.origin) return card;
+    const sourceIndex = findCardDataMatchIndex(normalizedSourceCards, card, {
+      cardNumber: card.cardNumber,
+      id: card.id
+    });
+    const sourceCard = sourceIndex >= 0 ? normalizedSourceCards[sourceIndex] : null;
+    if (sourceCard) {
+      const key = normalizeCardNumber(sourceCard.cardNumber);
+      return {
+        ...card,
+        sourceKey: key,
+        sourceRevision: '',
+        sourceBaseline: {
+          ...sourceCard,
+          tier: undefined,
+          sourceKey: key,
+          sourceRevision: sourceRevision,
+          sourceBaseline: null,
+          origin: 'source'
+        },
+        origin: 'source'
+      };
+    }
+    return {
+      ...card,
+      sourceKey: '',
+      sourceRevision: '',
+      sourceBaseline: null,
+      origin: card.origin || 'manual'
+    };
+  });
+
+  if (!loadFromStorage(STORAGE_KEYS.cardDataRevision, null, null)) {
+    if (Array.isArray(loadedCards) && loadedCards.length > 0) {
+      saveToStorage(STORAGE_KEYS.cardDataRevision, '');
+    } else if (Array.isArray(loadedCards) && loadedCards.length === 0) {
+      saveToStorage(STORAGE_KEYS.cardDataRevision, '');
+      saveToStorage(STORAGE_KEYS.cardDataNumbers, []);
+    } else if (daneCards.length > 0) {
+      saveToStorage(STORAGE_KEYS.cardDataRevision, sourceRevision);
+      saveToStorage(STORAGE_KEYS.cardDataNumbers, getSourceCardNumbers());
+    }
+  }
+  saveToStorage(STORAGE_KEYS.cards, db);
+
   activeDraft = loadFromStorage(STORAGE_KEYS.activeDraft, LEGACY_KEYS.activeDraft, null);
   if (activeDraft) {
     if (!Array.isArray(activeDraft.bannedCardIds)) activeDraft.bannedCardIds = [];
+    if (typeof activeDraft.skullUsed !== 'boolean') activeDraft.skullUsed = activeDraft.bannedCardIds.length > 0;
     if (typeof activeDraft.refreshUsed !== 'boolean') activeDraft.refreshUsed = false;
     if (typeof activeDraft.upgradeUsed !== 'boolean') activeDraft.upgradeUsed = false;
     if (typeof activeDraft.currentOfferCount !== 'number') {
@@ -244,6 +399,34 @@ function translateFallbackKeywordsToPl(text) {
 function getCardDisplayName(card, lang = currentLang) {
   if (!card) return '';
   return (lang === 'pl' && card.namePl && card.namePl.trim()) ? card.namePl.trim() : (card.name || '');
+}
+
+function getCardHoverName(card, lang = currentLang) {
+  if (!card) return '';
+  if (lang === 'pl' && (card.id === 'unit_neutral_serpentfly' || card.name === 'Serpentfly')) {
+    return 'Wężowa Mucha';
+  }
+  return getCardDisplayName(card, lang);
+}
+
+function swapCardHoverName(element) {
+  if (!element.dataset.cardOriginalName) {
+    element.dataset.cardOriginalName = element.textContent;
+  }
+  element.textContent = 'Wężowa Mucha';
+}
+
+function restoreCardHoverName(element) {
+  if (element.dataset.cardOriginalName) {
+    element.textContent = element.dataset.cardOriginalName;
+  }
+}
+
+function getCardNameHoverAttrs(card) {
+  if (currentLang === 'pl' && card && (card.id === 'unit_neutral_serpentfly' || card.name === 'Serpentfly')) {
+    return 'onmouseenter="swapCardHoverName(this)" onmouseleave="restoreCardHoverName(this)"';
+  }
+  return '';
 }
 
 function getCardDisplayEffect(card, lang = currentLang) {
@@ -452,7 +635,12 @@ function handleFolderImageLoad(imgEl) {
 
 function getCardArtwork(card, overrideColor = null) {
   const displayName = getCardDisplayName(card);
-  const explicitSrc = (card.image || card.imageUrl || '').trim();
+  const storedImageUrl = String(card.imageUrl || '').trim();
+  const sourceImageUrl = getSourceArtworkUrl(card);
+  const storedUrlIsLocalArtwork = /^(?:\.\/)?images\//i.test(storedImageUrl);
+  const explicitSrc = (storedImageUrl && !storedUrlIsLocalArtwork)
+    ? storedImageUrl
+    : (sourceImageUrl || String(card.image || '').trim());
   const cardNum = normalizeCardNumber(card.cardNumber);
   const isHero = card?.type === 'Hero';
   const folderKnownMissing = Boolean(cardNum && missingImageNumbers.has(cardNum));

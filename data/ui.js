@@ -56,15 +56,19 @@ function renderTopHeaderBar(leftHtml = '', rightExtraHtml = '') {
 function analyzeDeck(cardIds) {
   const cards = cardIds.map(id => db.find(c => c.id === id)).filter(Boolean);
   const costCurve = { 0: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, '7+': 0 };
+  const productionCurve = { 0: 0, 1: 0, 2: 0, '3+': 0 };
   const typeCounts = { Unit: 0, Building: 0, Skill: 0, Artifact: 0 };
   const rarityCounts = { Common: 0, Rare: 0, Epic: 0, Legendary: 0 };
-
   cards.forEach(c => {
     const cost = Number(c.goldCost) || 0;
     const key = cost >= 7 ? '7+' : Math.max(0, cost);
     costCurve[key] = (costCurve[key] || 0) + 1;
     if (typeCounts[c.type] !== undefined) typeCounts[c.type]++;
     if (rarityCounts[c.rarity] !== undefined) rarityCounts[c.rarity]++;
+    const cardProduction = Number(c.goldProd);
+    const production = Number.isFinite(cardProduction) ? Math.max(0, cardProduction) : 0;
+    const productionKey = production >= 3 ? '3+' : production;
+    productionCurve[productionKey] = (productionCurve[productionKey] || 0) + 1;
   });
 
   const groupedMap = new Map();
@@ -73,7 +77,15 @@ function analyzeDeck(cardIds) {
     groupedMap.get(c.id).count++;
   });
 
-  return { total: cards.length, cards, grouped: Array.from(groupedMap.values()), costCurve, typeCounts, rarityCounts };
+  return {
+    total: cards.length,
+    cards,
+    grouped: Array.from(groupedMap.values()),
+    costCurve,
+    typeCounts,
+    rarityCounts,
+    productionCurve
+  };
 }
 
 function getRemainingScheduleRarities() {
@@ -87,6 +99,10 @@ function getRemainingScheduleRarities() {
 function closeModal() {
   const modalRoot = document.getElementById('modal-root');
   if (modalRoot) modalRoot.innerHTML = '';
+  if (typeof isCardDataUpdateMode !== 'undefined' && isCardDataUpdateMode) {
+    isCardDataUpdateMode = false;
+    pendingCardDataUpdateRevision = '';
+  }
 }
 
 function openEmptyDatabaseModal(heroCount, cardCount) {
@@ -155,7 +171,7 @@ function openPickedCardsModal(cardIds = null, hero = null) {
                     <div class="w-9 h-9 rounded-xl bg-amber-950/90 border border-amber-400/50 flex items-center justify-center font-extrabold text-amber-300 shrink-0">${card.goldCost ?? 0}</div>
                     <div class="min-w-0">
                       <div class="flex flex-wrap items-center gap-1.5">
-                        <span class="font-semibold text-sm text-slate-100 truncate">${escapeHtml(getCardDisplayName(card))}</span>
+                        <span class="font-semibold text-sm text-slate-100 truncate" ${getCardNameHoverAttrs(card)}>${escapeHtml(getCardDisplayName(card))}</span>
                         <span class="text-[11px] px-2 py-0.5 rounded-full border ${rStyle.badge}">${card.rarity}</span>
                       </div>
                       <div class="text-xs text-slate-400 mt-0.5 truncate">${tType(card.type)} • ${card.type === 'Skill' && card.magicSchools?.length ? card.magicSchools.map(tSchool).join(', ') : tFaction(effFaction)}</div>
@@ -180,6 +196,7 @@ function openDeckStatsModal(cardIds = null) {
   const targetIds = cardIds || (activeDraft ? activeDraft.pickedCardIds : []);
   const stats = analyzeDeck(targetIds);
   const maxVal = Math.max(1, ...Object.values(stats.costCurve));
+  const maxProductionVal = Math.max(1, ...Object.values(stats.productionCurve));
   const remainingRarities = isLiveDraft ? getRemainingScheduleRarities() : null;
   const orderedRarities = ['Common', 'Rare', 'Epic', 'Legendary'];
 
@@ -201,21 +218,40 @@ function openDeckStatsModal(cardIds = null) {
             </div>
           `).join('')}
         </div>
-        <div class="p-3 sm:p-4 rounded-2xl bg-slate-950/85 border border-slate-800 overflow-x-auto">
-          <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-3 sm:mb-4">${t('goldCurveTitle')}</h4>
-          <div class="grid grid-cols-8 gap-1.5 sm:gap-2 items-end h-36 sm:h-40 pt-4 min-w-[280px]">
-            ${Object.entries(stats.costCurve).map(([cost, count]) => {
-              const pct = Math.round((count / maxVal) * 100);
-              return `
-                <div class="flex flex-col items-center h-full justify-end">
-                  <span class="text-xs font-bold text-white mb-1">${count}</span>
-                  <div class="w-full max-w-[36px] bg-slate-800/80 rounded-t-xl flex items-end overflow-hidden" style="height: 92px;">
-                    <div class="w-full bg-white rounded-t-xl transition-all duration-300" style="height: ${pct}%;"></div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 mb-4">
+          <div class="p-3 sm:p-4 rounded-2xl bg-slate-950/85 border border-slate-800 overflow-x-auto">
+            <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-3 sm:mb-4">${t('goldCurveTitle')}</h4>
+            <div class="grid grid-cols-8 gap-1.5 sm:gap-2 items-end h-36 sm:h-40 pt-4 min-w-[280px]">
+              ${Object.entries(stats.costCurve).map(([cost, count]) => {
+                const pct = Math.round((count / maxVal) * 100);
+                return `
+                  <div class="flex flex-col items-center h-full justify-end">
+                    <span class="text-xs font-bold text-white mb-1">${count}</span>
+                    <div class="w-full max-w-[36px] bg-slate-800/80 rounded-t-xl flex items-end overflow-hidden" style="height: 92px;">
+                      <div class="w-full bg-white rounded-t-xl transition-all duration-300" style="height: ${pct}%;"></div>
+                    </div>
+                    <span class="text-xs font-semibold text-slate-300 mt-2">${cost}</span>
                   </div>
-                  <span class="text-xs font-semibold text-slate-300 mt-2">${cost}</span>
-                </div>
-              `;
-            }).join('')}
+                `;
+              }).join('')}
+            </div>
+          </div>
+          <div class="p-3 sm:p-4 rounded-2xl bg-slate-950/85 border border-slate-800 overflow-x-auto">
+            <h4 class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1">${t('goldProductionCurveTitle')}</h4>
+            <div class="grid grid-cols-4 gap-1.5 sm:gap-2 items-end h-36 sm:h-40 pt-2 min-w-[260px]">
+              ${Object.entries(stats.productionCurve).map(([production, count]) => {
+                const pct = Math.round((count / maxProductionVal) * 100);
+                return `
+                  <div class="flex flex-col items-center h-full justify-end">
+                    <span class="text-xs font-bold text-white mb-1">${count}</span>
+                    <div class="w-full max-w-[48px] bg-slate-800/80 rounded-t-xl flex items-end overflow-hidden" style="height: 92px;">
+                      <div class="w-full bg-amber-300 rounded-t-xl transition-all duration-300" style="height: ${pct}%;"></div>
+                    </div>
+                    <span class="text-xs font-semibold text-slate-300 mt-2">${production}</span>
+                  </div>
+                `;
+              }).join('')}
+            </div>
           </div>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-4">
@@ -253,6 +289,15 @@ function renderMenu() {
   const hasHistory = draftHistory.length > 0;
   const heroesCount = getHeroesFromDb().length;
   const cardsCount = getNonHeroCardsFromDb().length;
+  const cardDataStatus = getCardDataUpdateStatus();
+  const cardDataStatusLabel = cardDataStatus.state === 'current'
+    ? t('cardDataStatusCurrent')
+    : cardDataStatus.state === 'empty'
+      ? t('cardDataStatusEmpty')
+      : t('cardDataStatusOld');
+  const cardDataStatusClass = cardDataStatus.state === 'current'
+    ? 'border-emerald-300/40 bg-emerald-950/50 text-emerald-200'
+    : 'border-amber-300/50 bg-amber-950/50 text-amber-200';
   const liveActiveHero = activeDraft ? resolveLiveCard(activeDraft.selectedHero) : null;
   const liveLastHistoryHero = hasHistory ? resolveLiveCard(draftHistory[0].hero) : null;
 
@@ -264,6 +309,10 @@ function renderMenu() {
           <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-300 to-amber-500 drop-shadow">${t('mainTitle')}</h1>
           <span class="px-2.5 py-1 rounded-full border border-amber-300/30 bg-slate-950/40 text-xs sm:text-sm font-bold tracking-wide text-amber-200">v${APP_UPDATES.appVersion}</span>
         </div>
+        <button onclick="uiState.view='database'; uiState.dbTab='json'; render();" class="mt-2 inline-flex items-center gap-2 px-3 py-1 rounded-full border ${cardDataStatusClass} text-xs font-bold">
+          <span>${cardDataStatusLabel}</span>
+          ${cardDataStatus.state !== 'current' ? `<span class="text-[11px] opacity-80">${t('cardDataOpenDbHint')} →</span>` : ''}
+        </button>
         <p class="text-slate-400 max-w-xl mx-auto mt-2.5 sm:mt-3 text-xs sm:text-base">${t('heroTagline')}</p>
       </div>
       <div class="mb-7 sm:mb-10">
@@ -568,6 +617,7 @@ function renderDraft() {
     const canRefresh = !activeDraft.refreshUsed;
     const isAlreadyLegend = activeDraft.currentOfferRarity === 'Legendary';
     const canUpgrade = !activeDraft.upgradeUsed && !isAlreadyLegend;
+    const canUseDraftSkull = !activeDraft.skullUsed;
     const offerLen = activeDraft.currentOffer.length;
     const gridColsClass = offerLen === 2 ? 'md:grid-cols-2 max-w-4xl mx-auto' : 'md:grid-cols-3';
 
@@ -606,6 +656,18 @@ function renderDraft() {
               </svg>
               <span class="absolute -bottom-1.5 -right-1.5 px-1 rounded bg-slate-950 border border-slate-700 text-[9px] font-extrabold leading-tight ${canUpgrade ? 'text-amber-300' : 'text-slate-500'}">${!activeDraft.upgradeUsed ? '1/1' : '0/1'}</span>
             </button>
+
+            <button
+              onclick="openDraftSkullModal()"
+              ${!canUseDraftSkull ? 'disabled' : ''}
+              title="${t('skullTitle')}"
+              class="relative w-11 h-11 rounded-xl border flex items-center justify-center transition ${canUseDraftSkull ? 'bg-slate-900/95 hover:bg-rose-950/90 border-rose-400/60 hover:border-rose-300 text-rose-300 shadow-lg cursor-pointer' : 'bg-slate-950/60 border-slate-800 text-slate-600 opacity-45 cursor-not-allowed'}">
+              <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/>
+                <path d="M8 20a4 4 0 0 1 8 0"/><path d="M7 17a8 8 0 1 1 10 0"/>
+              </svg>
+              <span class="absolute -bottom-1.5 -right-1.5 px-1 rounded bg-slate-950 border border-slate-700 text-[9px] font-extrabold leading-tight ${canUseDraftSkull ? 'text-rose-300' : 'text-slate-500'}">${canUseDraftSkull ? '1/1' : '0/1'}</span>
+            </button>
           </div>
         </div>
 
@@ -618,7 +680,7 @@ function renderDraft() {
           <div class="grid grid-cols-1 ${gridColsClass} gap-4 sm:gap-6 items-stretch">
             ${activeDraft.currentOffer.map(rawCard => renderPlayableCard(resolveLiveCard(rawCard) || rawCard, {
               interactive: true,
-              showSkullBan: true,
+              showSkullBan: false,
               showTierSquare: true,
               showCardNumberBadge: false
             })).join('')}
@@ -662,13 +724,15 @@ function renderPlayableCard(card, opts = {}) {
   const hasAtk = card.attack !== null && card.attack !== undefined;
   const hasHp = card.health !== null && card.health !== undefined;
   const formattedNum = normalizeCardNumber(card.cardNumber);
+  const isDbMode = showCardNumberBadge;
+  const isHidden = isDbMode && Boolean(card.hidden);
   const goldProdVal = Number(card.goldProd) || 0;
   const hasGoldProd = goldProdVal !== 0;
   const goldProdDisplay = goldProdVal > 0 ? `+${goldProdVal}` : `${goldProdVal}`;
   const hasRightHeaderItems = Boolean(hasGoldProd || checklistInfo || copyBadgeCount !== null || (showCardNumberBadge && formattedNum));
 
   return `
-    <div ${interactive ? `onclick="pickCard('${card.id}')"` : ''} class="${interactive ? 'cursor-pointer' : ''} ${isChecked ? 'opacity-55' : ''} glass-card rounded-[20px] border-2 rarity-${card.rarity} overflow-hidden flex flex-col justify-between relative group h-full">
+    <div ${interactive ? `onclick="pickCard('${card.id}')"` : ''} class="${interactive ? 'cursor-pointer' : ''} ${isChecked ? 'opacity-55' : ''} ${isHidden ? 'opacity-50 grayscale' : ''} glass-card rounded-[20px] border-2 rarity-${card.rarity} overflow-hidden flex flex-col justify-between relative group h-full">
       <div class="p-3.5 sm:p-4 flex items-start justify-between gap-2 bg-gradient-to-r ${headerGrad} border-b border-slate-700/70">
         <div class="flex items-start gap-2.5 min-w-0 flex-1">
           ${card.type !== 'Hero' ? `
@@ -689,7 +753,8 @@ function renderPlayableCard(card, opts = {}) {
           ` : '')}
 
           <div class="min-w-0 flex-1">
-            <h3 class="font-display text-base sm:text-lg font-bold leading-snug break-words ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'} transition" title="${escapeHtml(displayName)}">${escapeHtml(displayName)}</h3>
+            <h3 class="font-display text-base sm:text-lg font-bold leading-snug break-words ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'} transition" ${getCardNameHoverAttrs(card)}>${escapeHtml(displayName)}</h3>
+            ${isHidden ? `<span class="inline-flex mt-1 px-1.5 py-0.5 rounded bg-slate-800 text-[9px] font-bold text-slate-400">${t('hiddenCardBadge')}</span>` : ''}
             <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-slate-400 mt-0.5">
               <span class="font-semibold text-slate-300">${tType(card.type)}</span>
               ${displayTribe ? `<span>• ${escapeHtml(displayTribe)}</span>` : ''}
@@ -786,9 +851,10 @@ function renderCompactListRow(card, count, historyIdx = null, isDbMode = false) 
   const heroFactionColor = isHero ? (FACTION_STYLES[effFaction]?.color || FACTION_STYLES.Neutral.color) : null;
   const goldProdVal = Number(card.goldProd) || 0;
   const goldProdDisplay = goldProdVal > 0 ? `+${goldProdVal}` : `${goldProdVal}`;
+  const isHidden = isDbMode && Boolean(card.hidden);
 
   return `
-    <div onclick="openCardInspectModal('${card.id}')" class="cursor-pointer flex flex-wrap sm:flex-nowrap items-center justify-between gap-2.5 sm:gap-3 px-3 sm:px-3.5 py-2 rounded-xl border transition group ${isChecked ? 'bg-slate-950/60 border-emerald-500/30 opacity-55' : 'bg-slate-900/90 hover:bg-slate-800/95 border-slate-700/75 hover:border-amber-400/60'}">
+    <div onclick="openCardInspectModal('${card.id}')" class="cursor-pointer flex flex-wrap sm:flex-nowrap items-center justify-between gap-2.5 sm:gap-3 px-3 sm:px-3.5 py-2 rounded-xl border transition group ${isHidden ? 'bg-slate-950/50 border-slate-800 opacity-50 grayscale' : (isChecked ? 'bg-slate-950/60 border-emerald-500/30 opacity-55' : 'bg-slate-900/90 hover:bg-slate-800/95 border-slate-700/75 hover:border-amber-400/60')}">
       <div class="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
         ${!isDbMode && historyIdx !== null ? `
           <button
@@ -807,7 +873,8 @@ function renderCompactListRow(card, count, historyIdx = null, isDbMode = false) 
         <div class="min-w-0 flex-1">
           <div class="flex items-center gap-1.5 sm:gap-2">
             ${isDbMode && formattedNum ? `<span class="font-mono text-[11px] font-bold text-amber-300/90 shrink-0">#${escapeHtml(formattedNum)}</span>` : ''}
-            <span class="font-display text-sm font-bold truncate transition ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'}">${escapeHtml(displayName)}</span>
+            <span class="font-display text-sm font-bold truncate transition ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'}" ${getCardNameHoverAttrs(card)}>${escapeHtml(displayName)}</span>
+            ${isHidden ? `<span class="px-1.5 py-0.5 rounded bg-slate-800 text-[9px] font-bold text-slate-400">${t('hiddenCardBadge')}</span>` : ''}
           </div>
           <div class="text-[11px] text-slate-400 truncate">${tType(card.type)}${card.tribe ? ` • ${escapeHtml(getCardDisplayTribe(card))}` : ''}</div>
         </div>
@@ -830,7 +897,7 @@ function renderCompactListRow(card, count, historyIdx = null, isDbMode = false) 
         ${count !== null ? `<span class="px-2 py-0.5 rounded-lg bg-amber-400 text-slate-950 font-extrabold text-xs">x${count}</span>` : ''}
         ${isDbMode ? `
           <button onclick="event.stopPropagation(); openCardFormModal('${card.id}')" title="${t('editCardBtn')}" class="px-2 py-1 rounded-lg bg-slate-800 hover:bg-sky-600 border border-slate-600 text-xs font-semibold text-slate-200 hover:text-white transition">✏️</button>
-          <button onclick="event.stopPropagation(); deleteCardFromDb('${card.id}')" title="${t('deleteCardBtn')}" class="px-2 py-1 rounded-lg bg-slate-800 hover:bg-rose-600 border border-slate-600 text-xs font-semibold text-slate-300 hover:text-white transition">🗑️</button>
+          <button onclick="event.stopPropagation(); toggleCardHidden('${card.id}')" title="${t(isHidden ? 'showCardBtn' : 'hideCardBtn')}" class="px-2 py-1 rounded-lg bg-slate-800 hover:bg-amber-500 border border-slate-600 text-xs font-semibold text-slate-300 hover:text-slate-950 transition">${isHidden ? '↗' : '⊘'}</button>
         ` : ''}
       </div>
     </div>
@@ -850,9 +917,10 @@ function renderGrid6Card(card, count, historyIdx = null, isDbMode = false) {
   const heroFactionColor = isHero ? (FACTION_STYLES[effFaction]?.color || FACTION_STYLES.Neutral.color) : null;
   const goldProdVal = Number(card.goldProd) || 0;
   const goldProdDisplay = goldProdVal > 0 ? `+${goldProdVal}` : `${goldProdVal}`;
+  const isHidden = isDbMode && Boolean(card.hidden);
 
   return `
-    <div onclick="openCardInspectModal('${card.id}')" class="cursor-pointer glass-card rounded-2xl border-2 rarity-${card.rarity} p-2.5 flex flex-col justify-between gap-2 group ${isChecked ? 'opacity-50' : ''}">
+    <div onclick="openCardInspectModal('${card.id}')" class="cursor-pointer glass-card rounded-2xl border-2 rarity-${card.rarity} p-2.5 flex flex-col justify-between gap-2 group ${isHidden ? 'opacity-50 grayscale' : (isChecked ? 'opacity-50' : '')}">
       <div class="flex items-center justify-between gap-1">
         ${!isHero
           ? `<span title="${t('fieldGoldCost')}: ${card.goldCost ?? 0}" class="w-6 h-6 rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 text-slate-950 font-extrabold text-xs flex items-center justify-center shrink-0">${card.goldCost ?? 0}</span>`
@@ -871,13 +939,14 @@ function renderGrid6Card(card, count, historyIdx = null, isDbMode = false) {
           `}
           ${count !== null ? `<span class="px-1.5 py-0.5 rounded-md bg-amber-400 text-slate-950 font-extrabold text-[11px] shrink-0">x${count}</span>` : ''}
           ${isDbMode && formattedNum ? `<span class="px-1.5 py-0.5 rounded bg-slate-950 border border-slate-700 font-mono text-[10px] font-bold text-amber-300 shrink-0">#${escapeHtml(formattedNum)}</span>` : ''}
+          ${isHidden ? `<span class="px-1.5 py-0.5 rounded bg-slate-800 text-[9px] font-bold text-slate-400">${t('hiddenCardBadge')}</span>` : ''}
         </div>
       </div>
       <div style="${isHero ? `border-color: ${heroFactionColor}80;` : ''}" class="h-12 w-full rounded-xl bg-slate-950/90 border border-slate-800/80 flex items-center justify-center overflow-hidden p-1">
         <div class="w-10 h-10">${buildMiniTypeIconSvg(card)}</div>
       </div>
       <div>
-        <div class="font-display text-xs font-bold line-clamp-2 leading-snug min-h-[2rem] ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'}" title="${escapeHtml(displayName)}">${escapeHtml(displayName)}</div>
+        <div class="font-display text-xs font-bold line-clamp-2 leading-snug min-h-[2rem] ${isChecked ? 'line-through text-slate-400' : 'text-white group-hover:text-amber-300'}" ${getCardNameHoverAttrs(card)}>${escapeHtml(displayName)}</div>
         <div class="mt-1.5 flex flex-wrap items-center gap-1">
           <span class="text-[10px] font-bold px-1.5 py-0.5 rounded-md border ${rStyle.badge}">${card.rarity}</span>
           ${card.type === 'Skill' && schools.length > 0
@@ -891,7 +960,7 @@ function renderGrid6Card(card, count, historyIdx = null, isDbMode = false) {
       ${isDbMode ? `
         <div class="grid grid-cols-2 gap-1 pt-1">
           <button onclick="event.stopPropagation(); openCardFormModal('${card.id}')" class="py-1 rounded-lg bg-slate-800 hover:bg-sky-600 border border-slate-700 text-[11px] font-semibold text-slate-200 hover:text-white transition">✏️</button>
-          <button onclick="event.stopPropagation(); deleteCardFromDb('${card.id}')" class="py-1 rounded-lg bg-slate-800 hover:bg-rose-600 border border-slate-700 text-[11px] font-semibold text-slate-300 hover:text-white transition">🗑️</button>
+          <button onclick="event.stopPropagation(); toggleCardHidden('${card.id}')" title="${t(isHidden ? 'showCardBtn' : 'hideCardBtn')}" class="py-1 rounded-lg bg-slate-800 hover:bg-amber-500 border border-slate-700 text-[11px] font-semibold text-slate-300 hover:text-slate-950 transition">${isHidden ? '↗' : '⊘'}</button>
         </div>
       ` : ''}
     </div>
@@ -1454,7 +1523,7 @@ function buildDatabaseBrowseResultsHtml(filtered) {
           </div>
           <div class="grid grid-cols-2 gap-2 mt-2 shrink-0">
             <button onclick="openCardFormModal('${card.id}')" class="py-2 rounded-xl bg-slate-800/90 hover:bg-sky-600 border border-slate-700 text-xs font-semibold text-slate-200 hover:text-white transition">${t('editCardBtn')}</button>
-            <button onclick="deleteCardFromDb('${card.id}')" class="py-2 rounded-xl bg-slate-800/90 hover:bg-rose-600 border border-slate-700 text-xs font-semibold text-slate-300 hover:text-white transition">${t('deleteCardBtn')}</button>
+            <button onclick="toggleCardHidden('${card.id}')" class="py-2 rounded-xl bg-slate-800/90 hover:bg-amber-500 border border-slate-700 text-xs font-semibold text-slate-300 hover:text-slate-950 transition">${t(card.hidden ? 'showCardBtn' : 'hideCardBtn')}</button>
           </div>
         </div>
       `).join('')}
@@ -1553,6 +1622,20 @@ function renderDatabaseView() {
 
 function renderJsonImportExportPanel() {
   const { sideBackButtonHtml, mobileBackRowHtml } = renderBackToCollectionNav("uiState.dbTab='browse'; render();");
+  const updateStatus = getCardDataUpdateStatus();
+  const updateStatusText = updateStatus.state === 'current'
+    ? t('cardUpdateStatusCurrent')
+    : updateStatus.state === 'old'
+      ? t('cardUpdateStatusOld')
+      : updateStatus.state === 'empty'
+        ? t('cardUpdateStatusEmpty')
+        : t('cardUpdateStatusUnknown');
+  const updateStatusClass = updateStatus.state === 'current'
+    ? 'border-emerald-500/40 bg-emerald-950/30 text-emerald-200'
+    : 'border-amber-500/40 bg-amber-950/30 text-amber-200';
+  const updateButtonText = updateStatus.state === 'current'
+    ? t('cardUpdateCheckBtn')
+    : t('cardUpdateBtn');
   return `
     ${sideBackButtonHtml}
     <div class="max-w-3xl mx-auto glass-panel rounded-[24px] p-4 sm:p-7 border border-amber-400/30 space-y-5">
@@ -1560,6 +1643,16 @@ function renderJsonImportExportPanel() {
       <div>
         <h2 class="font-display text-xl sm:text-2xl font-bold text-white">${t('jsonPanelTitle')}</h2>
         <p class="text-xs sm:text-sm text-slate-400 mt-1">${t('jsonPanelDesc')}</p>
+      </div>
+      <div class="rounded-2xl border ${updateStatusClass} p-4 space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <div class="text-sm font-bold">${escapeHtml(updateStatusText)}</div>
+            <p class="text-xs opacity-80 mt-1">${t('cardUpdateExplanation')}</p>
+            <p class="text-[11px] opacity-70 mt-1">${t('cardUpdateRevision')}: ${escapeHtml(updateStatus.localRevision || (currentLang === 'pl' ? 'nieznana' : 'unknown'))} → ${escapeHtml(updateStatus.sourceRevision || '—')}</p>
+          </div>
+          <button onclick="prepareCardDataUpdate()" class="shrink-0 px-4 py-2.5 rounded-xl ${updateStatus.state === 'current' ? 'bg-slate-700 hover:bg-slate-600 text-white' : 'bg-amber-400 hover:bg-amber-300 text-slate-950'} text-xs font-extrabold">${updateButtonText}</button>
+        </div>
       </div>
       <div class="flex flex-col sm:flex-row flex-wrap gap-2.5 sm:gap-3">
         <button onclick="openExportWizardModal()" class="px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold transition">${t('exportJsonBtn')}</button>
@@ -1653,7 +1746,7 @@ function openCardFormModal(cardId, importContext = null) {
             <div class="inline-flex items-center gap-1.5 shrink-0">
               <label for="f-card-number" title="${t('fieldCardNumber')}" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-slate-950 border border-amber-400/50 text-amber-300 font-mono text-xs sm:text-sm font-bold shrink-0">
                 <span class="text-amber-400/80">#</span>
-                <input id="f-card-number" type="text" required value="${escapeHtml(displayCardNum)}" placeholder="001" aria-label="${t('fieldCardNumber')}" ${isImportEdit ? `oninput="handleImportFormCardNumberInput('${importContext.importUid}', this.value)" onblur="handleImportFormCardNumberBlur('${importContext.importUid}', this)"` : ''} class="w-14 bg-transparent focus:outline-none font-mono text-xs sm:text-sm font-bold text-amber-300" />
+                <input id="f-card-number" type="text" required value="${escapeHtml(displayCardNum)}" placeholder="001" aria-label="${t('fieldCardNumber')}" ${isCardDataUpdateMode ? 'readonly' : ''} ${isImportEdit && !isCardDataUpdateMode ? `oninput="handleImportFormCardNumberInput('${importContext.importUid}', this.value)" onblur="handleImportFormCardNumberBlur('${importContext.importUid}', this)"` : ''} class="w-14 bg-transparent focus:outline-none font-mono text-xs sm:text-sm font-bold text-amber-300" />
               </label>
               ${isImportEdit ? `
                 <button type="button"
@@ -1752,6 +1845,7 @@ function openCardFormModal(cardId, importContext = null) {
           </div>
 
           <div class="flex flex-col-reverse sm:flex-row justify-end gap-2.5 sm:gap-3 pt-3 border-t border-slate-800">
+            ${isEdit && !isImportEdit ? `<button type="button" onclick="toggleCardHidden('${existing.id}')" class="px-4 py-2.5 rounded-xl ${existing.hidden ? 'bg-emerald-700 hover:bg-emerald-600 text-white' : 'bg-slate-800 hover:bg-amber-500 text-slate-300 hover:text-slate-950'} text-xs font-bold">${t(existing.hidden ? 'showCardBtn' : 'hideCardBtn')}</button>` : ''}
             ${isAddNewCardModal ? '' : `<button type="button" onclick="${cancelActionCode}" class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-sm font-semibold">${t('cancelBtn')}</button>`}
             <button type="submit" class="px-6 py-2.5 rounded-xl ${isImportEdit ? 'bg-emerald-400 hover:bg-emerald-300' : 'bg-amber-400 hover:bg-amber-300'} text-slate-950 text-sm font-bold">${saveButtonText}</button>
           </div>
@@ -1787,9 +1881,11 @@ function saveCardFromForm(e, existingId, importUid = null, returnToCompare = fal
   }
 
   const prevCard = isImportEdit ? importItem?.card : (existingId ? db.find(c => c.id === existingId) : null);
-  const keptImage = prevCard ? (prevCard.image || prevCard.imageUrl || '') : '';
+  const keptImage = prevCard ? (prevCard.image || '') : '';
+  const keptImageUrl = prevCard ? (prevCard.imageUrl || '') : '';
 
   const record = applyCardRulesAndBalance({
+    ...(prevCard || {}),
     id: (isImportEdit ? importItem?.card?.id : existingId) || ('card_' + Date.now()),
     cardNumber: finalCardNum,
     name: document.getElementById('f-name').value.trim(),
@@ -1806,7 +1902,7 @@ function saveCardFromForm(e, existingId, importUid = null, returnToCompare = fal
     attack: atkRaw !== '' ? Number(atkRaw) : null,
     health: hpRaw !== '' ? Number(hpRaw) : null,
     image: keptImage,
-    imageUrl: keptImage,
+    imageUrl: keptImageUrl,
     effect: document.getElementById('f-effect').value.trim(),
     effectPl: document.getElementById('f-effect-pl').value.trim()
   });
@@ -1841,48 +1937,13 @@ function saveCardFromForm(e, existingId, importUid = null, returnToCompare = fal
   render();
 }
 
-function deleteCardFromDb(cardId) {
-  openDeleteCardConfirmModal(cardId);
-}
-
-function openDeleteCardConfirmModal(cardId) {
-  const card = db.find(c => c.id === cardId);
+function toggleCardHidden(cardId) {
+  const card = db.find(item => item.id === cardId);
   if (!card) return;
-  const num = normalizeCardNumber(card.cardNumber);
-  const displayName = getCardDisplayName(card);
-  const cardLabel = num ? `#${num} — ${displayName}` : displayName;
-
-  document.getElementById('modal-root').innerHTML = `
-    <div class="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 z-50" onclick="if(event.target===this) closeModal()">
-      <div class="w-full max-w-md glass-panel rounded-[24px] p-6 sm:p-7 border border-rose-500/60 text-center space-y-4">
-        <div class="w-14 h-14 rounded-2xl bg-rose-500/20 border border-rose-400/50 flex items-center justify-center text-2xl mx-auto">🗑️</div>
-        <h3 class="font-display text-xl font-bold text-rose-300">${t('deleteCardConfirmTitle')}</h3>
-        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-          ${t('deleteCardConfirmDesc')}:<br/>
-          <strong class="text-white font-semibold">${escapeHtml(cardLabel)}</strong>?
-        </p>
-        <div class="flex flex-col-reverse sm:flex-row justify-center gap-2.5 pt-2">
-          <button type="button" onclick="closeModal()" class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold transition">${t('cancelBtn')}</button>
-          <button type="button" onclick="executeDeleteCardFromDb('${card.id}')" class="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-extrabold transition">${t('deleteCardConfirmYesBtn')}</button>
-        </div>
-      </div>
-    </div>
-  `;
-}
-
-function executeDeleteCardFromDb(cardId) {
-  const card = db.find(c => c.id === cardId);
-  db = db.filter(c => c.id !== cardId);
+  card.hidden = !card.hidden;
   saveToStorage(STORAGE_KEYS.cards, db);
   closeModal();
-  if (card) {
-    showToast(
-      currentLang === 'pl'
-        ? `Usunięto kartę: ${getCardDisplayName(card)}`
-        : `Deleted card: ${getCardDisplayName(card)}`,
-      'info'
-    );
-  }
+  showToast(t(card.hidden ? 'cardHiddenToast' : 'cardShownToast'), 'info');
   render();
 }
 

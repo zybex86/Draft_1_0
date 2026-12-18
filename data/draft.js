@@ -2,7 +2,7 @@
 // 3. DRAFT ENGINE (DYNAMIC TIER WINDOWS ±1/±2..., NO ALL-F OFFERS, REFRESH/UPGRADE)
 // ============================================================================
 
-const getHeroesFromDb = () => db.filter(c => c.type === 'Hero');
+const getHeroesFromDb = () => db.filter(c => c.type === 'Hero' && !c.hidden);
 const getNonHeroCardsFromDb = () => db.filter(c => c.type !== 'Hero');
 
 function startNewDraft() {
@@ -36,6 +36,7 @@ function startNewDraft() {
     bannedCardIds: [],
     refreshUsed: false,
     upgradeUsed: false,
+    skullUsed: false,
     currentOfferCount: 3,
     currentOffer: [],
     currentOfferRarity: null,
@@ -122,6 +123,7 @@ function getHeroEligiblePool(hero) {
 
   return db.filter(card => {
     if (card.type === 'Hero') return false;
+    if (card.hidden) return false;
     if (bannedSet.has(card.id)) return false;
 
     if (card.type === 'Unit' || card.type === 'Building') {
@@ -287,60 +289,103 @@ function selectCategoryForBonusPick(category) {
   render();
 }
 
-function banAndReplaceCard(cardId) {
-  if (!activeDraft || activeDraft.phase !== 'card_pick') return;
-  const slotIndex = activeDraft.currentOffer.findIndex(c => c.id === cardId);
-  if (slotIndex === -1) return;
+let pendingDraftSkullSelection = new Set();
 
-  if (!activeDraft.bannedCardIds.includes(cardId)) {
-    activeDraft.bannedCardIds.push(cardId);
-  }
+function openDraftSkullModal() {
+  if (!activeDraft || activeDraft.phase !== 'card_pick' || activeDraft.skullUsed) return;
+  pendingDraftSkullSelection = new Set();
+  renderDraftSkullModal();
+}
 
-  let pool = filterByCopyLimit(getHeroEligiblePool(activeDraft.selectedHero));
-  if (activeDraft.pickIndex >= 27 && activeDraft.currentOfferCategory) {
-    pool = pool.filter(c => c.type === activeDraft.currentOfferCategory);
-  }
-
-  const otherCards = activeDraft.currentOffer.filter((_, idx) => idx !== slotIndex);
-  const otherAreAllF = otherCards.length > 0 && otherCards.every(c => normalizeTier(c.tier) === 'F');
-  const currentlyShownIds = new Set(activeDraft.currentOffer.map(c => c.id));
-  const sameRarityCandidates = pool.filter(c => c.rarity === activeDraft.currentOfferRarity && !currentlyShownIds.has(c.id));
-
-  // Szukaj zamiennika rozszerzając stopniowo tolerancję tierów (±1 -> ±2 -> ±3...)
-  let chosenReplacement = null;
-  for (let spread = 1; spread <= TIER_LIST.length; spread++) {
-    const matched = sameRarityCandidates.filter(candidate => {
-      if (otherAreAllF && normalizeTier(candidate.tier) === 'F') return false;
-      if (otherCards.length === 0) return true;
-      const allTiers = [...otherCards.map(c => getTierIndex(c.tier)), getTierIndex(candidate.tier)];
-      return (Math.max(...allTiers) - Math.min(...allTiers)) <= spread;
-    });
-    if (matched.length > 0) {
-      chosenReplacement = shuffleArray(matched)[0];
-      break;
-    }
-  }
-
-  if (!chosenReplacement && sameRarityCandidates.length > 0) {
-    const nonFCandidates = sameRarityCandidates.filter(c => normalizeTier(c.tier) !== 'F');
-    chosenReplacement = shuffleArray(otherAreAllF && nonFCandidates.length > 0 ? nonFCandidates : sameRarityCandidates)[0];
-  }
-
-  if (chosenReplacement) {
-    activeDraft.currentOffer[slotIndex] = chosenReplacement;
-    showToast(t('skullBannedToast'), 'info');
+function toggleDraftSkullSelection(cardId) {
+  if (pendingDraftSkullSelection.has(cardId)) {
+    pendingDraftSkullSelection.delete(cardId);
+  } else if (pendingDraftSkullSelection.size < 3) {
+    pendingDraftSkullSelection.add(cardId);
   } else {
-    const anyRarityCandidates = pool.filter(c => !currentlyShownIds.has(c.id));
-    if (anyRarityCandidates.length > 0) {
-      const nonFAny = anyRarityCandidates.filter(c => normalizeTier(c.tier) !== 'F');
-      activeDraft.currentOffer[slotIndex] = shuffleArray(otherAreAllF && nonFAny.length > 0 ? nonFAny : anyRarityCandidates)[0];
-      showToast(t('skullBannedToast'), 'info');
-    } else {
-      showToast(t('skullNoReplacementToast'), 'warning');
-    }
+    showToast(t('skullSelectLimitToast'), 'warning');
+  }
+  renderDraftSkullModal();
+}
+
+function renderDraftSkullModal() {
+  if (!activeDraft) return;
+  const modalRoot = document.getElementById('modal-root');
+  modalRoot.innerHTML = `
+    <div class="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 z-50" onclick="if(event.target===this) closeModal()">
+      <div class="w-full max-w-xl glass-panel rounded-[24px] p-6 border border-rose-400/50 space-y-4">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h3 class="font-display text-xl font-bold text-rose-300">${t('skullModalTitle')}</h3>
+            <p class="text-xs text-slate-400 mt-1">${t('skullModalDesc')}</p>
+          </div>
+          <button onclick="closeModal()" class="p-2 rounded-xl bg-slate-800 text-slate-300">✕</button>
+        </div>
+        <div class="space-y-2">
+          ${activeDraft.currentOffer.map(card => {
+            const checked = pendingDraftSkullSelection.has(card.id);
+            return `
+              <button type="button" onclick="toggleDraftSkullSelection('${card.id}')" class="w-full flex items-center justify-between gap-3 p-3 rounded-xl border ${checked ? 'border-rose-400 bg-rose-950/40' : 'border-slate-700 bg-slate-950/70'} text-left">
+                <span class="min-w-0">
+                  <span class="font-mono text-xs text-amber-300">#${escapeHtml(normalizeCardNumber(card.cardNumber))}</span>
+                  <span class="ml-2 text-sm font-semibold text-white">${escapeHtml(getCardDisplayName(card))}</span>
+                </span>
+                <span class="w-5 h-5 shrink-0 rounded border ${checked ? 'bg-rose-400 border-rose-300 text-slate-950' : 'border-slate-500'} flex items-center justify-center text-xs font-black">${checked ? '✓' : ''}</span>
+              </button>
+            `;
+          }).join('')}
+        </div>
+        <div class="flex justify-between items-center gap-3 pt-2 border-t border-slate-800">
+          <span class="text-xs text-slate-400">${t('skullSelectedCount')}: ${pendingDraftSkullSelection.size} / ${Math.min(3, activeDraft.currentOffer.length)}</span>
+          <div class="flex gap-2">
+            <button onclick="closeModal()" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-semibold">${t('cancelBtn')}</button>
+            <button onclick="confirmDraftSkullSelection()" ${pendingDraftSkullSelection.size === 0 ? 'disabled' : ''} class="px-4 py-2 rounded-xl bg-rose-500 hover:bg-rose-400 disabled:opacity-40 text-slate-950 text-xs font-extrabold">${t('skullConfirmBtn')}</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function confirmDraftSkullSelection() {
+  if (!activeDraft || activeDraft.phase !== 'card_pick' || activeDraft.skullUsed) return;
+  const selectedIds = [...pendingDraftSkullSelection];
+  if (!selectedIds.length || selectedIds.length > 3) return;
+
+  const currentOffer = [...activeDraft.currentOffer];
+  if (selectedIds.some(id => !currentOffer.some(card => card.id === id))) return;
+  const bannedIds = new Set([...activeDraft.bannedCardIds, ...selectedIds]);
+  let replacementPool = filterByCopyLimit(getHeroEligiblePool(activeDraft.selectedHero))
+    .filter(card => !bannedIds.has(card.id));
+  if (activeDraft.pickIndex >= 27 && activeDraft.currentOfferCategory) {
+    replacementPool = replacementPool.filter(card => card.type === activeDraft.currentOfferCategory);
   }
 
+  const selectedSlots = selectedIds.map(id => currentOffer.findIndex(card => card.id === id));
+  const preservedIds = new Set(currentOffer.filter(card => !selectedIds.includes(card.id)).map(card => card.id));
+  const replacements = [];
+  for (let index = 0; index < selectedSlots.length; index++) {
+    const unavailable = new Set([...preservedIds, ...replacements.map(card => card.id)]);
+    const available = replacementPool.filter(card => !unavailable.has(card.id));
+    const sameRarity = available.filter(card => card.rarity === activeDraft.currentOfferRarity);
+    const candidates = sameRarity.length ? sameRarity : available;
+    if (!candidates.length) {
+      showToast(t('skullNoReplacementToast'), 'warning');
+      return;
+    }
+    replacements.push(shuffleArray(candidates)[0]);
+  }
+
+  selectedSlots.forEach((slot, index) => {
+    currentOffer[slot] = replacements[index];
+  });
+  activeDraft.currentOffer = currentOffer;
+  activeDraft.bannedCardIds.push(...selectedIds.filter(id => !activeDraft.bannedCardIds.includes(id)));
+  activeDraft.skullUsed = true;
+  pendingDraftSkullSelection.clear();
   saveToStorage(STORAGE_KEYS.activeDraft, activeDraft);
+  closeModal();
+  showToast(t('skullBannedToast'), 'info');
   render();
 }
 
